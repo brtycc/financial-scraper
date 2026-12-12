@@ -1,0 +1,65 @@
+name: Actualizar y publicar catálogo
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # lunes 13:00 UTC (08:00 Lima)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/config/**"]   # al verificar productos en products.yaml
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Pruebas
+        run: python -m unittest discover -s tests
+
+      - name: Generar catálogo (falla si la calidad no pasa)
+        run: python -m src.main
+
+      - name: Guardar datos actualizados en el repo
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "chore: actualizar catálogo ($(date -u +%F))"
+          git push
+
+      - name: Armar sitio
+        run: |
+          mkdir -p _site/api/v1
+          cp data/catalog/catalog.json _site/catalog.json
+          # La app pide GET <base>/catalog (sin extensión)
+          cp data/catalog/catalog.json _site/api/v1/catalog
+          echo "Catálogo financiero. Ver /api/v1/catalog" > _site/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

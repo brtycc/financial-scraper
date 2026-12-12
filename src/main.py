@@ -1,0 +1,27 @@
+"""Punto de entrada.
+
+    python -m src.main                          # descarga de la SBS y publica el catálogo
+    python -m src.main --from-file data/processed/sbs_active_rates.json   # sin red
+    python -m src.main --dry-run                # valida sin escribir archivos
+    python -m src.main --force                  # ignora errores de calidad (con cuidado)
+"""
+
+import argparse
+import sys
+from pathlib import Path
+
+from src.pipeline import RunOptions, run
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description="Genera el catálogo financiero desde la SBS.")
+    parser.add_argument("--from-file", type=Path, help="usa un staging existente en vez de la SBS")
+    parser.add_argument("--dry-run", action="store_true", help="no escribe archivos")
+    parser.add_argument("--force", action="store_true", help="publica aunque haya errores")
+    args = parser.parse_args(argv)
+
+    return run(RunOptions(from_file=args.from_file, dry_run=args.dry_run, force=args.force))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

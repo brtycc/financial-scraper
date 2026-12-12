@@ -1,0 +1,43 @@
+# Equivalencia entre los nombres de la SBS y los ids de la app.
+# Solo se publican las entidades que tengan al menos un producto.
+# `sbs_name` debe coincidir EXACTAMENTE con el encabezado de columna de la SBS.
+#
+# Para agregar una entidad (por ejemplo Mibanco o Falabella): añade un bloque
+# nuevo con su `sbs_name` y su sitio oficial.
+entities:
+  bcp:
+    sbs_name: "Crédito"
+    name: "Banco de Crédito del Perú"
+    short_name: "BCP"
+    kind: bank
+    url: "https://www.viabcp.com"
+  bbva:
+    sbs_name: "BBVA"
+    name: "BBVA Perú"
+    short_name: "BBVA"
+    kind: bank
+    url: "https://www.bbva.pe"
+  interbank:
+    sbs_name: "Interbank"
+    name: "Interbank"
+    short_name: "Interbank"
+    kind: bank
+    url: "https://interbank.pe"
+  scotiabank:
+    sbs_name: "Scotiabank"
+    name: "Scotiabank Perú"
+    short_name: "Scotiabank"
+    kind: bank
+    url: "https://www.scotiabank.com.pe"
+  pichincha:
+    sbs_name: "Pichincha"
+    name: "Banco Pichincha"
+    short_name: "Pichincha"
+    kind: bank
+    url: "https://www.pichincha.pe"
+  ripley:
+    sbs_name: "Ripley"
+    name: "Banco Ripley"
+    short_name: "Ripley"
+    kind: bank
+    url: "https://www.bancoripley.com.pe"

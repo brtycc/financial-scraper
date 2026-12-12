@@ -1,0 +1,98 @@
+# Plantillas de producto y capa manual verificada.
+#
+# La SBS entrega UNA sola cosa: la TEA promedio de cartera por entidad y tipo
+# de crédito. Todo lo demás (rangos de monto y plazo, seguro, comisiones,
+# requisitos) NO sale de la SBS y se define aquí.
+#
+# !!! Los valores de `product_types` son SUPUESTOS GENÉRICOS, no verificados
+# !!! con ninguna entidad. Mientras un producto no tenga `terms_verified_at`
+# !!! en `overrides`, el catálogo lo publica con verifiedAt = null, la app lo
+# !!! marca "Desactualizado" y sus condiciones lo advierten.
+#
+# La app evalúa la compatibilidad solo con los requisitos de cada producto. Si
+# `requirements` está vacío, un producto aparece como "Compatible" aunque el
+# banco exija ingresos mínimos. Por eso estas plantillas llevan una condición
+# visible que lo aclara hasta que se carguen requisitos reales.
+
+product_types:
+  personal_corto:
+    category: personal            # id de categoría de la app
+    name: "Préstamo personal (hasta 12 meses)"
+    sbs:
+      category: "Consumo"
+      credit_type: "Préstamos no Revolventes para libre disponibilidad hasta 360 días"
+    amount_range: { PEN: [500, 50000], USD: [200, 15000] }
+    month_range: [1, 12]
+    monthly_insurance_percent: 0.045
+    monthly_fee: 0
+    upfront_fee: 0
+    conditions:
+      - "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses."
+
+  personal_largo:
+    category: personal
+    name: "Préstamo personal (más de 12 meses)"
+    sbs:
+      category: "Consumo"
+      credit_type: "Préstamos no Revolventes para libre disponibilidad a más de 360 días"
+    amount_range: { PEN: [1000, 100000], USD: [300, 30000] }
+    month_range: [13, 60]
+    monthly_insurance_percent: 0.045
+    monthly_fee: 0
+    upfront_fee: 0
+    conditions: []
+
+  vehicular:
+    category: vehicle
+    name: "Financiamiento vehicular"
+    sbs:
+      category: "Consumo"
+      credit_type: "Préstamos no Revolventes para automóviles"
+    amount_range: { PEN: [10000, 300000], USD: [3000, 90000] }
+    month_range: [12, 72]
+    monthly_insurance_percent: 0.045
+    monthly_fee: 0
+    upfront_fee: 0
+    conditions: []
+
+  hipotecario:
+    category: mortgage
+    name: "Crédito hipotecario para vivienda"
+    sbs:
+      category: "Hipotecarios"
+      credit_type: "Préstamos hipotecarios para vivienda"
+    amount_range: { PEN: [50000, 1000000], USD: [15000, 300000] }
+    month_range: [60, 300]
+    monthly_insurance_percent: 0.045
+    monthly_fee: 0
+    upfront_fee: 0
+    conditions: []
+
+# Capa manual: una entrada por producto, clave igual al id del producto: "<entidad>-<tipo>" y, en dólares, "<entidad>-<tipo>-usd" (ej. bcp-personal-largo).
+# Cuando verifiques un producto contra la web oficial, agrégalo aquí. Campos
+# opcionales (todos sobrescriben la plantilla):
+#
+#   enabled: false                  # oculta el producto
+#   terms_verified_at: "2026-12-11" # fecha en que verificaste los términos
+#   product_url: "https://..."      # URL exacta del producto en el sitio del banco
+#   amount_range: [1000, 80000]     # rango del producto (en su moneda)
+#   month_range: [6, 60]
+#   monthly_insurance_percent: 0.03
+#   monthly_fee: 0
+#   upfront_fee: 0
+#   published_tcea: 24.5            # TCEA publicada por el banco
+#   simulator_url: "https://..."
+#   conditions: ["..."]             # reemplaza las condiciones de la plantilla
+#   requirements:
+#     - { field: income, operator: min, value: 2000,
+#         label: "Ingreso neto mínimo: S/ 2000", severity: required }
+#
+# Ejemplo:
+#   bcp-personal-largo:
+#     terms_verified_at: "2026-12-11"
+#     product_url: "https://www.viabcp.com/..."
+#     amount_range: [1000, 90000]
+#     requirements:
+#       - { field: income, operator: min, value: 2000,
+#           label: "Ingreso neto mínimo: S/ 2000", severity: required }
+overrides: {}

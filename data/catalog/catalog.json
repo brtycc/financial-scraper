@@ -1,0 +1,1118 @@
+{
+  "version": 1,
+  "meta": {
+    "reportDate": "2026-12-11",
+    "collectedAt": "2026-12-12",
+    "source": "SBS"
+  },
+  "entities": [
+    {
+      "id": "bcp",
+      "name": "Banco de Crédito del Perú",
+      "shortName": "BCP",
+      "kind": "bank",
+      "url": "https://www.viabcp.com"
+    },
+    {
+      "id": "bbva",
+      "name": "BBVA Perú",
+      "shortName": "BBVA",
+      "kind": "bank",
+      "url": "https://www.bbva.pe"
+    },
+    {
+      "id": "interbank",
+      "name": "Interbank",
+      "shortName": "Interbank",
+      "kind": "bank",
+      "url": "https://interbank.pe"
+    },
+    {
+      "id": "scotiabank",
+      "name": "Scotiabank Perú",
+      "shortName": "Scotiabank",
+      "kind": "bank",
+      "url": "https://www.scotiabank.com.pe"
+    },
+    {
+      "id": "pichincha",
+      "name": "Banco Pichincha",
+      "shortName": "Pichincha",
+      "kind": "bank",
+      "url": "https://www.pichincha.pe"
+    },
+    {
+      "id": "ripley",
+      "name": "Banco Ripley",
+      "shortName": "Ripley",
+      "kind": "bank",
+      "url": "https://www.bancoripley.com.pe"
+    }
+  ],
+  "credits": [
+    {
+      "id": "bbva-hipotecario",
+      "entityId": "bbva",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "PEN",
+      "tea": 7.68,
+      "minAmount": 50000,
+      "maxAmount": 1000000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bbva-hipotecario-usd",
+      "entityId": "bbva",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "USD",
+      "tea": 7.66,
+      "minAmount": 15000,
+      "maxAmount": 300000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bbva-personal-corto",
+      "entityId": "bbva",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "PEN",
+      "tea": 21.09,
+      "minAmount": 500,
+      "maxAmount": 50000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bbva-personal-corto-usd",
+      "entityId": "bbva",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "USD",
+      "tea": 5.56,
+      "minAmount": 200,
+      "maxAmount": 15000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bbva-personal-largo",
+      "entityId": "bbva",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "PEN",
+      "tea": 17.24,
+      "minAmount": 1000,
+      "maxAmount": 100000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bbva-personal-largo-usd",
+      "entityId": "bbva",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "USD",
+      "tea": 7.32,
+      "minAmount": 300,
+      "maxAmount": 30000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bbva-vehicular",
+      "entityId": "bbva",
+      "name": "Financiamiento vehicular",
+      "currency": "PEN",
+      "tea": 11.85,
+      "minAmount": 10000,
+      "maxAmount": 300000,
+      "minMonths": 12,
+      "maxMonths": 72,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "vehicle",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bbva-vehicular-usd",
+      "entityId": "bbva",
+      "name": "Financiamiento vehicular",
+      "currency": "USD",
+      "tea": 8.59,
+      "minAmount": 3000,
+      "maxAmount": 90000,
+      "minMonths": 12,
+      "maxMonths": 72,
+      "conditions": [
+        "Tasa: promedio de cartera de BBVA para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "vehicle",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-hipotecario",
+      "entityId": "bcp",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "PEN",
+      "tea": 8.09,
+      "minAmount": 50000,
+      "maxAmount": 1000000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-hipotecario-usd",
+      "entityId": "bcp",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "USD",
+      "tea": 7.36,
+      "minAmount": 15000,
+      "maxAmount": 300000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-personal-corto",
+      "entityId": "bcp",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "PEN",
+      "tea": 90.97,
+      "minAmount": 500,
+      "maxAmount": 50000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-personal-corto-usd",
+      "entityId": "bcp",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "USD",
+      "tea": 5.2,
+      "minAmount": 200,
+      "maxAmount": 15000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-personal-largo",
+      "entityId": "bcp",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "PEN",
+      "tea": 22.5,
+      "minAmount": 1000,
+      "maxAmount": 100000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-personal-largo-usd",
+      "entityId": "bcp",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "USD",
+      "tea": 5.35,
+      "minAmount": 300,
+      "maxAmount": 30000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-vehicular",
+      "entityId": "bcp",
+      "name": "Financiamiento vehicular",
+      "currency": "PEN",
+      "tea": 11.15,
+      "minAmount": 10000,
+      "maxAmount": 300000,
+      "minMonths": 12,
+      "maxMonths": 72,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "vehicle",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "bcp-vehicular-usd",
+      "entityId": "bcp",
+      "name": "Financiamiento vehicular",
+      "currency": "USD",
+      "tea": 9.23,
+      "minAmount": 3000,
+      "maxAmount": 90000,
+      "minMonths": 12,
+      "maxMonths": 72,
+      "conditions": [
+        "Tasa: promedio de cartera de BCP para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "vehicle",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "interbank-hipotecario",
+      "entityId": "interbank",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "PEN",
+      "tea": 7.6,
+      "minAmount": 50000,
+      "maxAmount": 1000000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de Interbank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "interbank-hipotecario-usd",
+      "entityId": "interbank",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "USD",
+      "tea": 7.67,
+      "minAmount": 15000,
+      "maxAmount": 300000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de Interbank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "interbank-personal-corto",
+      "entityId": "interbank",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "PEN",
+      "tea": 28.51,
+      "minAmount": 500,
+      "maxAmount": 50000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de Interbank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "interbank-personal-corto-usd",
+      "entityId": "interbank",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "USD",
+      "tea": 11.67,
+      "minAmount": 200,
+      "maxAmount": 15000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de Interbank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "interbank-personal-largo",
+      "entityId": "interbank",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "PEN",
+      "tea": 17.86,
+      "minAmount": 1000,
+      "maxAmount": 100000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de Interbank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "interbank-personal-largo-usd",
+      "entityId": "interbank",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "USD",
+      "tea": 7.11,
+      "minAmount": 300,
+      "maxAmount": 30000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de Interbank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "pichincha-hipotecario",
+      "entityId": "pichincha",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "PEN",
+      "tea": 7.99,
+      "minAmount": 50000,
+      "maxAmount": 1000000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de Pichincha para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "pichincha-personal-corto",
+      "entityId": "pichincha",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "PEN",
+      "tea": 13.83,
+      "minAmount": 500,
+      "maxAmount": 50000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de Pichincha para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "pichincha-personal-largo",
+      "entityId": "pichincha",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "PEN",
+      "tea": 13.49,
+      "minAmount": 1000,
+      "maxAmount": 100000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de Pichincha para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "ripley-personal-corto",
+      "entityId": "ripley",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "PEN",
+      "tea": 60.19,
+      "minAmount": 500,
+      "maxAmount": 50000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de Ripley para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "ripley-personal-largo",
+      "entityId": "ripley",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "PEN",
+      "tea": 34.88,
+      "minAmount": 1000,
+      "maxAmount": 100000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de Ripley para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "scotiabank-hipotecario",
+      "entityId": "scotiabank",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "PEN",
+      "tea": 7.37,
+      "minAmount": 50000,
+      "maxAmount": 1000000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de Scotiabank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "scotiabank-hipotecario-usd",
+      "entityId": "scotiabank",
+      "name": "Crédito hipotecario para vivienda",
+      "currency": "USD",
+      "tea": 6.91,
+      "minAmount": 15000,
+      "maxAmount": 300000,
+      "minMonths": 60,
+      "maxMonths": 300,
+      "conditions": [
+        "Tasa: promedio de cartera de Scotiabank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "mortgage",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "scotiabank-personal-corto",
+      "entityId": "scotiabank",
+      "name": "Préstamo personal (hasta 12 meses)",
+      "currency": "PEN",
+      "tea": 24.92,
+      "minAmount": 500,
+      "maxAmount": 50000,
+      "minMonths": 1,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de cartera de Scotiabank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "scotiabank-personal-largo",
+      "entityId": "scotiabank",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "PEN",
+      "tea": 18.45,
+      "minAmount": 1000,
+      "maxAmount": 100000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de Scotiabank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "scotiabank-personal-largo-usd",
+      "entityId": "scotiabank",
+      "name": "Préstamo personal (más de 12 meses)",
+      "currency": "USD",
+      "tea": 8.81,
+      "minAmount": 300,
+      "maxAmount": 30000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de cartera de Scotiabank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "personal",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "scotiabank-vehicular",
+      "entityId": "scotiabank",
+      "name": "Financiamiento vehicular",
+      "currency": "PEN",
+      "tea": 6.95,
+      "minAmount": 10000,
+      "maxAmount": 300000,
+      "minMonths": 12,
+      "maxMonths": 72,
+      "conditions": [
+        "Tasa: promedio de cartera de Scotiabank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "vehicle",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    },
+    {
+      "id": "scotiabank-vehicular-usd",
+      "entityId": "scotiabank",
+      "name": "Financiamiento vehicular",
+      "currency": "USD",
+      "tea": 5.67,
+      "minAmount": 3000,
+      "maxAmount": 90000,
+      "minMonths": 12,
+      "maxMonths": 72,
+      "conditions": [
+        "Tasa: promedio de cartera de Scotiabank para este tipo de crédito según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-11",
+        "collectedAt": "2026-12-12",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "category": "vehicle",
+      "publishedTcea": null,
+      "monthlyInsurancePercent": 0.045,
+      "monthlyFee": 0,
+      "upfrontFee": 0,
+      "requirements": [],
+      "simulatorUrl": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": null
+    }
+  ],
+  "savings": []
+}
