@@ -13,6 +13,8 @@ Reglas:
 from src.collectors.sbs_active import SBS_ACTIVE_URL
 
 CURRENCY_MAP = {"PEN": "PEN", "FOREIGN": "USD"}
+# Identificador heredado (la app lo valida): en realidad son promedios de las operaciones
+# de los últimos 30 días útiles, no de la cartera total. Solo cambia el texto visible.
 RATE_BASIS = "sbs_portfolio_average"
 
 
@@ -33,7 +35,9 @@ def _spanish_date(iso: str) -> str:
     return f"{day}/{month}/{year}"
 
 
-def build_catalog(records, report_date, collected_at, entities_cfg, products_cfg):
+def build_catalog(
+    records, report_date, collected_at, entities_cfg, products_cfg, savings=None, savings_meta=None
+):
     """Construye el catálogo con el formato exacto que valida la app."""
     rates = _index_rates(records)
     overrides = products_cfg.get("overrides", {})
@@ -72,9 +76,10 @@ def build_catalog(records, report_date, collected_at, entities_cfg, products_cfg
                 )
                 conditions.insert(
                     0,
-                    f"Tasa: promedio de cartera de {entity['short_name']} para este tipo de "
-                    f"crédito según la SBS al {_spanish_date(report_date)}. No es una oferta "
-                    "personalizada ni una tasa publicada por la entidad.",
+                    f"Tasa: promedio de las operaciones de {entity['short_name']} de los últimos "
+                    f"30 días útiles para este tipo de crédito, según la SBS al "
+                    f"{_spanish_date(report_date)}. No es una oferta personalizada ni una tasa "
+                    "publicada por la entidad.",
                 )
                 if not terms_verified_at:
                     conditions.append(
@@ -121,6 +126,9 @@ def build_catalog(records, report_date, collected_at, entities_cfg, products_cfg
                 credits.append(product)
                 used_entities.add(entity_id)
 
+    savings = savings or []
+    used_entities |= {p["entityId"] for p in savings}
+
     entities = [
         {
             "id": eid,
@@ -135,8 +143,13 @@ def build_catalog(records, report_date, collected_at, entities_cfg, products_cfg
 
     return {
         "version": 1,
-        "meta": {"reportDate": report_date, "collectedAt": collected_at, "source": "SBS"},
+        "meta": {
+            "reportDate": report_date,
+            "collectedAt": collected_at,
+            "source": "SBS",
+            **({"savings": savings_meta} if savings_meta else {}),
+        },
         "entities": entities,
         "credits": sorted(credits, key=lambda p: p["id"]),
-        "savings": [],  # Fase 2: tasas pasivas
+        "savings": savings,
     }

@@ -20,3 +20,9 @@ def load_products() -> dict:
     data["overrides"] = data["overrides"] or {}
     data["product_links"] = data.get("product_links") or {}
     return data
+
+
+def load_savings() -> dict:
+    data = load_yaml("savings.yaml")
+    data["overrides"] = data.get("overrides") or {}
+    return data

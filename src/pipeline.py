@@ -8,13 +8,14 @@ from pathlib import Path
 from typing import Optional
 
 from src.analytics.statistics import generate_sbs_summary
-from src.collectors import sbs_active
-from src.config import load_entities, load_products
+from src.collectors import sbs_active, sbs_passive
+from src.config import load_entities, load_products, load_savings
 from src.mapping.to_catalog import build_catalog
+from src.mapping.to_savings import build_savings
 from src.models.catalog import validate_catalog
 from src.processors.normalizer import normalize_sbs_records
 from src.publish.exporter import export_json
-from src.quality.checks import check_catalog, check_staging
+from src.quality.checks import check_catalog, check_passive, check_staging
 from src.utils.dates import to_iso_date
 from src.validators.catalog import validate_sbs_records
 
@@ -22,6 +23,7 @@ STAGING_PATH = Path("data/processed/sbs_active_rates.json")
 STATS_PATH = Path("data/catalog/sbs_statistics.json")
 CATALOG_PATH = Path("data/catalog/catalog.json")
 RAW_PATH = Path("data/raw/sbs_active_latest.html.gz")
+PASSIVE_STAGING_PATH = Path("data/processed/sbs_passive_rates.json")
 
 
 @dataclass
@@ -30,6 +32,8 @@ class RunOptions:
     force: bool = False                # publica aunque haya errores de calidad
     dry_run: bool = False              # no escribe archivos
     collected_at: Optional[str] = None # fecha de corrida (ISO); por defecto hoy UTC
+    passive_banks: Optional[Path] = None  # HTML guardado de tasas pasivas (bancos)
+    passive_cajas: Optional[Path] = None  # HTML guardado de tasas pasivas (cajas)
 
 
 def _load_json(path: Path):
@@ -53,6 +57,42 @@ def _collect(options: RunOptions):
     return normalize_sbs_records(raw_records), report_date, html
 
 
+def _collect_passive(options: RunOptions, previous=None):
+    """Tasas pasivas -> (datos, html crudo, advertencias).
+
+    datos = {"banks": {...}, "cajas": {...}}; html crudo = {clave: html} (solo en vivo).
+
+    Prioridad: HTML guardado (--passive-*) > staging previo (con --from-file) > SBS en vivo.
+    """
+    files = {"banks": options.passive_banks, "cajas": options.passive_cajas}
+    if any(files.values()):
+        return {
+            key: sbs_passive.parse_html(Path(path).read_text(encoding="utf-8"))
+            for key, path in files.items()
+            if path
+        }, {}, []
+    if options.from_file:
+        return (_load_json(PASSIVE_STAGING_PATH) or {}), {}, []
+
+    passive, raws, warnings = {}, {}, []
+    for key, url in sbs_passive.SOURCES.items():
+        print(f"Conectando con la SBS (tasas pasivas, {key})...")
+        try:
+            raws[key] = sbs_passive.fetch_html(url)
+            passive[key] = sbs_passive.parse_html(raws[key])
+        except Exception as exc:  # red, bloqueo o cambio de estructura
+            raws.pop(key, None)
+            if previous and key in previous:
+                passive[key] = previous[key]
+                warnings.append(
+                    f"[{key}] No se pudo leer la SBS ({type(exc).__name__}: {exc}). "
+                    f"Se reutilizan los últimos datos guardados ({previous[key]['period']['label']})."
+                )
+            else:
+                raise
+    return passive, raws, warnings
+
+
 def _report(title, items):
     if items:
         print(f"\n{title}")
@@ -70,6 +110,7 @@ def run(options: RunOptions) -> int:
     previous_records = previous_staging["records"] if previous_staging else None
     previous_catalog = _load_json(CATALOG_PATH)
 
+    previous_passive = _load_json(PASSIVE_STAGING_PATH)
     records, report_date, html = _collect(options)
     print(f"Fecha del reporte SBS: {report_date} | registros: {len(records)}")
 
@@ -77,8 +118,18 @@ def run(options: RunOptions) -> int:
 
     errors, warnings = check_staging(records, previous_records)
 
+    passive, passive_raws, passive_notes = _collect_passive(options, previous_passive)
+    for key, report in passive.items():
+        print(f"Tasas pasivas [{key}]: {report['period']['label']} | registros: {len(report['records'])}")
+    p_errors, p_warnings = check_passive(passive, previous_passive, collected_at)
+    errors += p_errors
+    warnings += passive_notes + p_warnings
+
+    entities_cfg = load_entities()
+    savings = build_savings(passive, collected_at, entities_cfg, load_savings())
+    savings_meta = {key: report["period"]["as_of"] for key, report in passive.items()} or None
     catalog = build_catalog(
-        records, report_date, collected_at, load_entities(), load_products()
+        records, report_date, collected_at, entities_cfg, load_products(), savings, savings_meta
     )
     schema_errors = validate_catalog(catalog)
     if schema_errors:
@@ -108,6 +159,11 @@ def run(options: RunOptions) -> int:
         RAW_PATH.parent.mkdir(parents=True, exist_ok=True)
         RAW_PATH.write_bytes(gzip.compress(html.encode("utf-8")))
 
+    for key, raw in passive_raws.items():
+        path = RAW_PATH.with_name(f"sbs_passive_{key}_latest.html.gz")
+        path.write_bytes(gzip.compress(raw.encode("utf-8")))
+    if passive:
+        export_json(passive, PASSIVE_STAGING_PATH)
     export_json(
         {"source": "SBS", "report_date": report_date, "records": records}, STAGING_PATH
     )

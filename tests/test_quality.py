@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from src.models.catalog import validate_catalog
-from src.quality.checks import check_catalog, check_staging
+from src.quality.checks import check_catalog, check_passive, check_staging
 
 
 def rec(entity, rate, credit_type="X"):
@@ -44,6 +44,39 @@ class QualityTest(unittest.TestCase):
     def test_empty_catalog_is_error(self):
         errors, _ = check_catalog({"credits": [], "savings": []}, None)
         self.assertTrue(errors)
+
+    def _passive(self, rates, kind="30_dias_utiles", as_of="2026-12-11"):
+        records = [
+            {"currency": "PEN", "entity": f"E{i}", "product": "ahorro", "bucket": None,
+             "annual_rate_percent": r, "is_average": False}
+            for i, r in enumerate(rates)
+        ]
+        return {"banks": {"period": {"kind": kind, "as_of": as_of, "label": "x"}, "records": records}}
+
+    def test_passive_absurd_rate_is_error(self):
+        errors, _ = check_passive(self._passive([1.0, 2.0, 250.0]), None, "2026-12-14")
+        self.assertTrue(any("superan" in e for e in errors))
+
+    def test_passive_record_drop_is_error(self):
+        before = self._passive([1.0] * 10)
+        errors, _ = check_passive(self._passive([1.0] * 5), before, "2026-12-14")
+        self.assertTrue(any("cayeron" in e for e in errors))
+
+    def test_passive_staleness_depends_on_period_kind(self):
+        # Un mes con 44 días de rezago es normal; una ventana de 30 días útiles con 44 días, no.
+        _, w_month = check_passive(self._passive([1.0], "mes", "2026-10-31"), None, "2026-12-14")
+        _, w_window = check_passive(self._passive([1.0], "30_dias_utiles", "2026-10-31"), None, "2026-12-14")
+        self.assertEqual(w_month, [])
+        self.assertTrue(any("antigüedad" in w for w in w_window))
+
+    def test_very_stale_passive_data_is_error(self):
+        errors, _ = check_passive(self._passive([1.0], "30_dias_utiles", "2026-09-01"), None, "2026-12-14")
+        self.assertTrue(any("lleva tiempo fallando" in e for e in errors))
+
+    def test_losing_savings_is_error(self):
+        previous = {"credits": [1], "savings": [1, 2]}
+        errors, _ = check_catalog({"credits": [{"tea": 10, "source": {"verifiedAt": "2026-01-01"}}], "savings": []}, previous)
+        self.assertTrue(any("ahorros" in e for e in errors))
 
     def test_validator_rejects_bad_dates_and_orphans(self):
         catalog = json.loads(Path("data/catalog/catalog.json").read_text(encoding="utf-8"))

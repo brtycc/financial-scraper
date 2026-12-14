@@ -1,0 +1,52 @@
+# Plantillas de ahorro.
+#
+# De la SBS salen SOLO las tasas (TEA) por entidad:
+#   - cuenta de ahorro: "Depósitos de Ahorro" (todos los depositantes)
+#   - depósito a plazo: tramos de plazo, PERSONAS NATURALES
+# Todo lo demás (comisión de mantenimiento, saldo mínimo, capitalización,
+# retiro anticipado, renovación) NO lo publica la SBS: son SUPUESTOS no
+# verificados. Mientras un producto no tenga `terms_verified_at` en `overrides`,
+# se publica con verifiedAt = null y una condición visible que lo advierte.
+#
+# Los rangos de monto no afirman un mínimo real: 1 significa "sin mínimo verificado".
+
+account:
+  name: "Cuenta de ahorro"
+  amount_range: { PEN: [1, 10000000], USD: [1, 3000000] }
+  month_range: [1, 360]
+  monthly_fee: 0                 # SUPUESTO: la SBS no publica comisiones
+  min_balance: 0
+  max_remunerated_balance: { PEN: 10000000, USD: 3000000 }
+  capitalization: monthly
+  liquidity: available
+  renewable: false
+  early_withdrawal_tea: 0
+  early_penalty: 0
+
+term:
+  # OJO: las claves van entre comillas. Sin ellas YAML lee 31_90 como el número 3190.
+  # Tramos de plazo de la SBS -> meses que cubre en la app (el formulario llega a 60).
+  # Un mes = 30 días: 1 mes cae en "hasta 30", 3 en "31-90", 6 en "91-180", 12 en "181-360".
+  buckets:
+    "hasta_30": { label: "hasta 30 días",     month_range: [1, 1] }
+    "31_90":    { label: "31 a 90 días",      month_range: [2, 3] }
+    "91_180":   { label: "91 a 180 días",     month_range: [4, 6] }
+    "181_360":  { label: "181 a 360 días",    month_range: [7, 12] }
+    "mas_360":  { label: "más de 360 días",   month_range: [13, 60] }
+  amount_range: { PEN: [1, 10000000], USD: [1, 3000000] }
+  monthly_fee: 0
+  min_balance: 0
+  max_remunerated_balance: { PEN: 10000000, USD: 3000000 }
+  capitalization: maturity
+  liquidity: restricted
+  renewable: true                # SUPUESTO
+  early_withdrawal_tea: 0        # SUPUESTO: no se sabe cuánto paga un retiro anticipado
+  early_penalty: 0
+
+# Capa manual por producto (clave = id: "bbva-ahorro", "bcp-plazo-91-180",
+# y en dólares "-usd"). Campos opcionales que sobrescriben la plantilla:
+#   enabled: false, terms_verified_at: "2026-12-14", product_url: "https://...",
+#   amount_range: [500, 5000000], monthly_fee: 8, min_balance: 100,
+#   capitalization: monthly|quarterly|annual|maturity, renewable: true|false,
+#   early_withdrawal_tea: 0.5, early_penalty: 0, conditions: ["..."]
+overrides: {}

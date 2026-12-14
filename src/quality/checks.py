@@ -52,6 +52,41 @@ def check_staging(records, previous_records):
     return errors, warnings
 
 
+MAX_PASSIVE_TEA = 30.0       # ninguna tasa de depósito razonable pasa de esto
+STALE_DAYS = {"30_dias_utiles": 20, "mes": 75}
+
+
+def check_passive(passive, previous_passive, collected_at):
+    """Controles sobre las tasas pasivas ya parseadas: {"banks": {...}, "cajas": {...}}."""
+    from datetime import date
+
+    errors, warnings = [], []
+    for key, report in passive.items():
+        records = report["records"]
+        rates = [r["annual_rate_percent"] for r in records if r["annual_rate_percent"] is not None]
+        if not rates:
+            errors.append(f"[{key}] La SBS no devolvió ninguna tasa pasiva.")
+            continue
+        too_high = [r for r in records if (r["annual_rate_percent"] or 0) > MAX_PASSIVE_TEA]
+        if too_high:
+            errors.append(f"[{key}] {len(too_high)} tasas pasivas superan {MAX_PASSIVE_TEA:g} %: probable desalineación.")
+
+        before = (previous_passive or {}).get(key)
+        if before and len(records) < len(before["records"]) * (1 - MAX_RECORD_DROP):
+            errors.append(f"[{key}] Los registros pasivos cayeron de {len(before['records'])} a {len(records)}.")
+
+        age = (date.fromisoformat(collected_at) - date.fromisoformat(report["period"]["as_of"])).days
+        limit = STALE_DAYS.get(report["period"]["kind"], 75)
+        if age > limit * 3:
+            errors.append(
+                f"[{key}] Las tasas pasivas tienen {age} días de antigüedad (más de 3 veces lo normal): "
+                "la lectura de la SBS lleva tiempo fallando."
+            )
+        elif age > limit:
+            warnings.append(f"[{key}] Las tasas pasivas tienen {age} días de antigüedad (periodo: {report['period']['label']}).")
+    return errors, warnings
+
+
 def check_catalog(catalog, previous_catalog):
     errors, warnings = [], []
 
@@ -71,6 +106,15 @@ def check_catalog(catalog, previous_catalog):
         warnings.append(
             f"{len(unverified)} de {len(catalog['credits'])} productos tienen los términos "
             "sin verificar (verifiedAt = null); la app los marcará como desactualizados."
+        )
+
+    if previous_catalog and previous_catalog.get("savings") and not catalog["savings"]:
+        errors.append("El catálogo anterior tenía ahorros y el nuevo no: ¿falló la lectura de tasas pasivas?")
+    unverified_sv = [p for p in catalog["savings"] if not p["source"]["verifiedAt"]]
+    if unverified_sv:
+        warnings.append(
+            f"{len(unverified_sv)} de {len(catalog['savings'])} productos de ahorro tienen los términos "
+            "sin verificar (verifiedAt = null)."
         )
 
     for p in catalog["credits"]:

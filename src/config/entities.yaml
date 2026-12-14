@@ -41,3 +41,25 @@ entities:
     short_name: "Ripley"
     kind: bank
     url: "https://www.bancoripley.com.pe"
+
+  # Cajas municipales (aparecen en la página de tasas pasivas tip=C de la SBS).
+  # Solo se listan las que la app ya conoce; para agregar otra, copia un bloque
+  # con su `sbs_name` exacto ("CMAC ...") y su sitio oficial verificado.
+  huancayo:
+    sbs_name: "CMAC Huancayo"
+    name: "Caja Huancayo"
+    short_name: "Caja Huancayo"
+    kind: caja
+    url: "https://www.cajahuancayo.com.pe"
+  arequipa:
+    sbs_name: "CMAC Arequipa"
+    name: "Caja Arequipa"
+    short_name: "Caja Arequipa"
+    kind: caja
+    url: "https://www.cajaarequipa.pe"
+  piura:
+    sbs_name: "CMAC Piura"
+    name: "Caja Piura"
+    short_name: "Caja Piura"
+    kind: caja
+    url: "https://www.cajapiura.pe"

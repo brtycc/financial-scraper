@@ -1,6 +1,7 @@
 # Plantillas de producto y capa manual verificada.
 #
-# La SBS entrega UNA sola cosa: la TEA promedio de cartera por entidad y tipo
+# La SBS entrega UNA sola cosa: la TEA promedio de las operaciones de los últimos
+# 30 días útiles por entidad y tipo
 # de crédito. Todo lo demás (rangos de monto y plazo, seguro, comisiones,
 # requisitos) NO sale de la SBS y se define aquí.
 #
