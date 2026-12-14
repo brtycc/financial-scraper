@@ -1,11 +1,11 @@
 {
   "version": 1,
   "meta": {
-    "reportDate": "2026-12-11",
+    "reportDate": "2026-12-14",
     "collectedAt": "2026-12-14",
     "source": "SBS",
     "savings": {
-      "banks": "2026-12-11",
+      "banks": "2026-12-14",
       "cajas": "2026-10-31"
     }
   },
@@ -80,18 +80,18 @@
       "entityId": "bbva",
       "name": "Crédito hipotecario para vivienda",
       "currency": "PEN",
-      "tea": 7.68,
+      "tea": 7.67,
       "minAmount": 50000,
       "maxAmount": 1000000,
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -111,18 +111,18 @@
       "entityId": "bbva",
       "name": "Crédito hipotecario para vivienda",
       "currency": "USD",
-      "tea": 7.66,
+      "tea": 7.65,
       "minAmount": 15000,
       "maxAmount": 300000,
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -142,19 +142,19 @@
       "entityId": "bbva",
       "name": "Préstamo personal (hasta 12 meses)",
       "currency": "PEN",
-      "tea": 21.09,
+      "tea": 21.12,
       "minAmount": 500,
       "maxAmount": 50000,
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -174,19 +174,19 @@
       "entityId": "bbva",
       "name": "Préstamo personal (hasta 12 meses)",
       "currency": "USD",
-      "tea": 5.56,
+      "tea": 5.5,
       "minAmount": 200,
       "maxAmount": 15000,
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -206,18 +206,18 @@
       "entityId": "bbva",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "PEN",
-      "tea": 17.24,
+      "tea": 17.27,
       "minAmount": 1000,
       "maxAmount": 100000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -237,18 +237,18 @@
       "entityId": "bbva",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "USD",
-      "tea": 7.32,
+      "tea": 7.2,
       "minAmount": 300,
       "maxAmount": 30000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -268,18 +268,18 @@
       "entityId": "bbva",
       "name": "Financiamiento vehicular",
       "currency": "PEN",
-      "tea": 11.85,
+      "tea": 11.9,
       "minAmount": 10000,
       "maxAmount": 300000,
       "minMonths": 12,
       "maxMonths": 72,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -305,12 +305,12 @@
       "minMonths": 12,
       "maxMonths": 72,
       "conditions": [
-        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BBVA de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -330,18 +330,18 @@
       "entityId": "bcp",
       "name": "Crédito hipotecario para vivienda",
       "currency": "PEN",
-      "tea": 8.09,
+      "tea": 8.08,
       "minAmount": 50000,
       "maxAmount": 1000000,
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -361,18 +361,18 @@
       "entityId": "bcp",
       "name": "Crédito hipotecario para vivienda",
       "currency": "USD",
-      "tea": 7.36,
+      "tea": 7.39,
       "minAmount": 15000,
       "maxAmount": 300000,
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -392,19 +392,19 @@
       "entityId": "bcp",
       "name": "Préstamo personal (hasta 12 meses)",
       "currency": "PEN",
-      "tea": 90.97,
+      "tea": 90.94,
       "minAmount": 500,
       "maxAmount": 50000,
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -424,19 +424,19 @@
       "entityId": "bcp",
       "name": "Préstamo personal (hasta 12 meses)",
       "currency": "USD",
-      "tea": 5.2,
+      "tea": 5.38,
       "minAmount": 200,
       "maxAmount": 15000,
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -456,18 +456,18 @@
       "entityId": "bcp",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "PEN",
-      "tea": 22.5,
+      "tea": 22.67,
       "minAmount": 1000,
       "maxAmount": 100000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -487,18 +487,18 @@
       "entityId": "bcp",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "USD",
-      "tea": 5.35,
+      "tea": 5.57,
       "minAmount": 300,
       "maxAmount": 30000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -518,18 +518,18 @@
       "entityId": "bcp",
       "name": "Financiamiento vehicular",
       "currency": "PEN",
-      "tea": 11.15,
+      "tea": 11.18,
       "minAmount": 10000,
       "maxAmount": 300000,
       "minMonths": 12,
       "maxMonths": 72,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -549,18 +549,18 @@
       "entityId": "bcp",
       "name": "Financiamiento vehicular",
       "currency": "USD",
-      "tea": 9.23,
+      "tea": 9.22,
       "minAmount": 3000,
       "maxAmount": 90000,
       "minMonths": 12,
       "maxMonths": 72,
       "conditions": [
-        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de BCP de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -580,18 +580,18 @@
       "entityId": "interbank",
       "name": "Crédito hipotecario para vivienda",
       "currency": "PEN",
-      "tea": 7.6,
+      "tea": 7.61,
       "minAmount": 50000,
       "maxAmount": 1000000,
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -617,12 +617,12 @@
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -642,19 +642,19 @@
       "entityId": "interbank",
       "name": "Préstamo personal (hasta 12 meses)",
       "currency": "PEN",
-      "tea": 28.51,
+      "tea": 28.58,
       "minAmount": 500,
       "maxAmount": 50000,
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -680,13 +680,13 @@
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -706,18 +706,18 @@
       "entityId": "interbank",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "PEN",
-      "tea": 17.86,
+      "tea": 17.89,
       "minAmount": 1000,
       "maxAmount": 100000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -737,18 +737,18 @@
       "entityId": "interbank",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "USD",
-      "tea": 7.11,
+      "tea": 7.42,
       "minAmount": 300,
       "maxAmount": 30000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Interbank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -774,12 +774,12 @@
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de Pichincha de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Pichincha de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -805,13 +805,13 @@
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de Pichincha de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Pichincha de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -831,18 +831,18 @@
       "entityId": "pichincha",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "PEN",
-      "tea": 13.49,
+      "tea": 13.5,
       "minAmount": 1000,
       "maxAmount": 100000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de Pichincha de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Pichincha de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -862,19 +862,19 @@
       "entityId": "ripley",
       "name": "Préstamo personal (hasta 12 meses)",
       "currency": "PEN",
-      "tea": 60.19,
+      "tea": 60.44,
       "minAmount": 500,
       "maxAmount": 50000,
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de Ripley de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Ripley de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -894,18 +894,18 @@
       "entityId": "ripley",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "PEN",
-      "tea": 34.88,
+      "tea": 34.6,
       "minAmount": 1000,
       "maxAmount": 100000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de Ripley de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Ripley de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -931,12 +931,12 @@
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -962,12 +962,12 @@
       "minMonths": 60,
       "maxMonths": 300,
       "conditions": [
-        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -987,19 +987,19 @@
       "entityId": "scotiabank",
       "name": "Préstamo personal (hasta 12 meses)",
       "currency": "PEN",
-      "tea": 24.92,
+      "tea": 24.79,
       "minAmount": 500,
       "maxAmount": 50000,
       "minMonths": 1,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "La SBS promedia aquí todos los préstamos de libre disponibilidad de hasta 360 días, incluidos productos de muy corto plazo: la tasa puede ser muy superior a la de un préstamo a 12 meses.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1019,18 +1019,18 @@
       "entityId": "scotiabank",
       "name": "Préstamo personal (más de 12 meses)",
       "currency": "PEN",
-      "tea": 18.45,
+      "tea": 18.51,
       "minAmount": 1000,
       "maxAmount": 100000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1056,12 +1056,12 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1081,18 +1081,18 @@
       "entityId": "scotiabank",
       "name": "Financiamiento vehicular",
       "currency": "PEN",
-      "tea": 6.95,
+      "tea": 6.92,
       "minAmount": 10000,
       "maxAmount": 300000,
       "minMonths": 12,
       "maxMonths": 72,
       "conditions": [
-        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1118,12 +1118,12 @@
       "minMonths": 12,
       "maxMonths": 72,
       "conditions": [
-        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 11/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
+        "Tasa: promedio de las operaciones de Scotiabank de los últimos 30 días útiles para este tipo de crédito, según la SBS al 14/12/2026. No es una oferta personalizada ni una tasa publicada por la entidad.",
         "Rangos de monto y plazo, seguro, comisiones y requisitos NO están verificados con la entidad: la compatibilidad se evalúa solo por monto y plazo."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1143,27 +1143,29 @@
     {
       "id": "arequipa-ahorro",
       "entityId": "arequipa",
-      "name": "Cuenta de ahorro",
+      "name": "Cuenta de ahorro (Ahorro Rentable)",
       "currency": "PEN",
-      "tea": 1.49,
-      "minAmount": 1,
+      "tea": 0.3,
+      "minAmount": 0,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa de la cuenta «Ahorro Rentable», la de mayor número de clientes de Caja Arequipa, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 100.",
+        "Comisión de mantenimiento: S/ 3 al mes.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
-        "publishedAt": "2026-10-31",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
       "kind": "account",
-      "monthlyFee": 0,
-      "minBalance": 0,
+      "monthlyFee": 3.0,
+      "minBalance": 100.0,
       "maxRemuneratedBalance": 10000000,
       "promoTea": null,
       "promoMonths": 0,
@@ -1172,7 +1174,8 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
-      "rateBasis": "sbs_portfolio_average",
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.cajaarequipa.pe"
     },
     {
@@ -1186,7 +1189,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1207,6 +1210,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
@@ -1219,9 +1223,9 @@
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1242,6 +1246,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
@@ -1256,7 +1261,7 @@
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1277,6 +1282,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
@@ -1291,7 +1297,7 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1312,6 +1318,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
@@ -1326,7 +1333,7 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1347,7 +1354,47 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.cajaarequipa.pe"
+    },
+    {
+      "id": "arequipa-plazo-360",
+      "entityId": "arequipa",
+      "name": "Depósito a plazo (360 días)",
+      "currency": "PEN",
+      "tea": 1.7,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 12,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: tarifa registrada por Caja Arequipa en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Nota de la entidad: TEA máxima aplicable a personas naturales. TEA mínima 1.30%",
+        "Nota de la entidad: Monto máximo. Monto mínimo S/130.00",
+        "Nota de la entidad: Monto máximo. Monto mínimo S/10,130.00",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.cajaarequipa.pe"
     },
     {
@@ -1361,7 +1408,7 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1382,6 +1429,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
@@ -1396,7 +1444,7 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1417,6 +1465,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
@@ -1431,7 +1480,7 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1452,6 +1501,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
@@ -1466,7 +1516,7 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Arequipa para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -1487,33 +1537,36 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajaarequipa.pe"
     },
     {
       "id": "bbva-ahorro",
       "entityId": "bbva",
-      "name": "Cuenta de ahorro",
+      "name": "Cuenta de ahorro (Cuenta Ganadora)",
       "currency": "PEN",
-      "tea": 0.19,
-      "minAmount": 1,
+      "tea": 0.0,
+      "minAmount": 0,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de BBVA para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa de la cuenta «Cuenta Ganadora», la de mayor número de clientes de BBVA, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 1,500.",
+        "Comisión de mantenimiento: S/ 8 al mes si el saldo promedio es menor a S/ 1,500; con saldo desde ese monto no se cobra.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
       "kind": "account",
-      "monthlyFee": 0,
-      "minBalance": 0,
+      "monthlyFee": 8.0,
+      "minBalance": 1500.0,
       "maxRemuneratedBalance": 10000000,
       "promoTea": null,
       "promoMonths": 0,
@@ -1522,7 +1575,8 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
-      "rateBasis": "sbs_portfolio_average",
+      "feeWaivedFrom": 1500.0,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.bbva.pe"
     },
     {
@@ -1536,12 +1590,12 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de BBVA para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1557,6 +1611,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1569,14 +1624,14 @@
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1592,6 +1647,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1606,12 +1662,12 @@
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1627,6 +1683,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1635,18 +1692,18 @@
       "entityId": "bbva",
       "name": "Depósito a plazo (31 a 90 días)",
       "currency": "PEN",
-      "tea": 3.26,
+      "tea": 3.28,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1662,6 +1719,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1676,12 +1734,12 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1697,26 +1755,27 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
     {
-      "id": "bbva-plazo-91-180",
+      "id": "bbva-plazo-360",
       "entityId": "bbva",
-      "name": "Depósito a plazo (91 a 180 días)",
+      "name": "Depósito a plazo (360 días)",
       "currency": "PEN",
-      "tea": 3.49,
+      "tea": 3.5,
       "minAmount": 1,
       "maxAmount": 10000000,
-      "minMonths": 4,
-      "maxMonths": 6,
+      "minMonths": 12,
+      "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa registrada por BBVA en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1732,6 +1791,43 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://www.bbva.pe"
+    },
+    {
+      "id": "bbva-plazo-91-180",
+      "entityId": "bbva",
+      "name": "Depósito a plazo (91 a 180 días)",
+      "currency": "PEN",
+      "tea": 3.5,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 4,
+      "maxMonths": 6,
+      "conditions": [
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1740,18 +1836,18 @@
       "entityId": "bbva",
       "name": "Depósito a plazo (91 a 180 días)",
       "currency": "USD",
-      "tea": 1.96,
+      "tea": 1.98,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1767,6 +1863,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1775,18 +1872,18 @@
       "entityId": "bbva",
       "name": "Depósito a plazo (hasta 30 días)",
       "currency": "PEN",
-      "tea": 2.1,
+      "tea": 2.15,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1802,6 +1899,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1816,12 +1914,12 @@
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1837,6 +1935,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1851,12 +1950,12 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1872,6 +1971,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
@@ -1886,12 +1986,12 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BBVA para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1907,33 +2007,37 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bbva.pe"
     },
     {
       "id": "bcp-ahorro",
       "entityId": "bcp",
-      "name": "Cuenta de ahorro",
+      "name": "Cuenta de ahorro (Cuenta Premio)",
       "currency": "PEN",
-      "tea": 0.02,
-      "minAmount": 1,
+      "tea": 0.25,
+      "minAmount": 0,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de BCP para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa de la cuenta «Cuenta Premio», la de mayor número de clientes de BCP, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "La tasa depende del saldo (desde S/ 0: 0 %; desde S/ 1,500: 0.25 %; desde S/ 10,000: 0.5 %; desde S/ 50,000: 0.75 %; desde S/ 150,000: 1 %). Se muestra la del tramo de S/ 1,500, la más baja que ya rinde: con saldos mayores puede ser más alta.",
+        "Solo rinde intereses con un saldo desde S/ 1,500.",
+        "Comisión de mantenimiento: S/ 10 al mes si el saldo promedio es menor a S/ 1,000; con saldo desde ese monto no se cobra.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
       "kind": "account",
-      "monthlyFee": 0,
-      "minBalance": 0,
+      "monthlyFee": 10.0,
+      "minBalance": 1500.0,
       "maxRemuneratedBalance": 10000000,
       "promoTea": null,
       "promoMonths": 0,
@@ -1942,7 +2046,8 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
-      "rateBasis": "sbs_portfolio_average",
+      "feeWaivedFrom": 1000.0,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.viabcp.com"
     },
     {
@@ -1956,12 +2061,12 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de BCP para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -1977,6 +2082,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -1985,18 +2091,18 @@
       "entityId": "bcp",
       "name": "Depósito a plazo (181 a 360 días)",
       "currency": "PEN",
-      "tea": 2.94,
+      "tea": 3.03,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2012,6 +2118,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2026,12 +2133,12 @@
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2047,6 +2154,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2055,18 +2163,18 @@
       "entityId": "bcp",
       "name": "Depósito a plazo (31 a 90 días)",
       "currency": "PEN",
-      "tea": 3.24,
+      "tea": 3.25,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2082,6 +2190,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2090,18 +2199,18 @@
       "entityId": "bcp",
       "name": "Depósito a plazo (31 a 90 días)",
       "currency": "USD",
-      "tea": 2.35,
+      "tea": 2.37,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2117,6 +2226,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2131,12 +2241,12 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2152,6 +2262,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2166,12 +2277,12 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2187,6 +2298,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2195,18 +2307,18 @@
       "entityId": "bcp",
       "name": "Depósito a plazo (hasta 30 días)",
       "currency": "PEN",
-      "tea": 3.34,
+      "tea": 3.33,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2222,6 +2334,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2230,18 +2343,18 @@
       "entityId": "bcp",
       "name": "Depósito a plazo (hasta 30 días)",
       "currency": "USD",
-      "tea": 1.73,
+      "tea": 1.83,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2257,6 +2370,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2265,18 +2379,18 @@
       "entityId": "bcp",
       "name": "Depósito a plazo (más de 360 días)",
       "currency": "PEN",
-      "tea": 3.0,
+      "tea": 3.01,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2292,6 +2406,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2300,18 +2415,18 @@
       "entityId": "bcp",
       "name": "Depósito a plazo (más de 360 días)",
       "currency": "USD",
-      "tea": 1.64,
+      "tea": 1.65,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de BCP para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2327,6 +2442,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.viabcp.com"
     },
@@ -2341,7 +2457,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2362,6 +2478,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2376,7 +2493,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2397,6 +2514,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2409,9 +2527,9 @@
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2432,6 +2550,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2446,7 +2565,7 @@
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2467,6 +2586,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2481,7 +2601,7 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2502,6 +2622,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2516,7 +2637,7 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2537,7 +2658,46 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.cajahuancayo.com.pe"
+    },
+    {
+      "id": "huancayo-plazo-360",
+      "entityId": "huancayo",
+      "name": "Depósito a plazo (360 días)",
+      "currency": "PEN",
+      "tea": 2.85,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 12,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: tarifa registrada por Caja Huancayo en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Nota de la entidad: Para aperturas en ventanilla. tasa sin campaña.",
+        "Nota de la entidad: Monto total sin descuento de ITF",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
     {
@@ -2551,7 +2711,7 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2572,6 +2732,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2586,7 +2747,7 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2607,6 +2768,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2621,7 +2783,7 @@
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2642,6 +2804,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2656,7 +2819,7 @@
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2677,6 +2840,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2691,7 +2855,7 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2712,6 +2876,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
@@ -2726,7 +2891,7 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Huancayo para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -2747,33 +2912,37 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajahuancayo.com.pe"
     },
     {
       "id": "interbank-ahorro",
       "entityId": "interbank",
-      "name": "Cuenta de ahorro",
+      "name": "Cuenta de ahorro (Cuenta Millonaria)",
       "currency": "PEN",
-      "tea": 0.07,
-      "minAmount": 1,
+      "tea": 0.5,
+      "minAmount": 1500.0,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Interbank para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa de la cuenta «Cuenta Millonaria», la de mayor número de clientes de Interbank, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 1,500.",
+        "Monto mínimo de apertura: S/ 1,500.",
+        "Sin comisión de mantenimiento según su tarifa.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
       "kind": "account",
       "monthlyFee": 0,
-      "minBalance": 0,
+      "minBalance": 1500.0,
       "maxRemuneratedBalance": 10000000,
       "promoTea": null,
       "promoMonths": 0,
@@ -2782,7 +2951,8 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
-      "rateBasis": "sbs_portfolio_average",
+      "feeWaivedFrom": 1500.0,
+      "rateBasis": "published_tariff",
       "productUrl": "https://interbank.pe"
     },
     {
@@ -2796,12 +2966,12 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Interbank para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2817,6 +2987,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -2829,14 +3000,14 @@
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2852,6 +3023,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -2866,12 +3038,12 @@
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2887,6 +3059,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -2895,18 +3068,18 @@
       "entityId": "interbank",
       "name": "Depósito a plazo (31 a 90 días)",
       "currency": "PEN",
-      "tea": 3.84,
+      "tea": 3.83,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2922,6 +3095,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -2936,12 +3110,12 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2957,26 +3131,27 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
     {
-      "id": "interbank-plazo-91-180",
+      "id": "interbank-plazo-360",
       "entityId": "interbank",
-      "name": "Depósito a plazo (91 a 180 días)",
+      "name": "Depósito a plazo (360 días)",
       "currency": "PEN",
-      "tea": 3.82,
+      "tea": 0.5,
       "minAmount": 1,
       "maxAmount": 10000000,
-      "minMonths": 4,
-      "maxMonths": 6,
+      "minMonths": 12,
+      "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa registrada por Interbank en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -2992,6 +3167,43 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://interbank.pe"
+    },
+    {
+      "id": "interbank-plazo-91-180",
+      "entityId": "interbank",
+      "name": "Depósito a plazo (91 a 180 días)",
+      "currency": "PEN",
+      "tea": 3.82,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 4,
+      "maxMonths": 6,
+      "conditions": [
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -3000,18 +3212,18 @@
       "entityId": "interbank",
       "name": "Depósito a plazo (91 a 180 días)",
       "currency": "USD",
-      "tea": 2.87,
+      "tea": 2.86,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3027,6 +3239,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -3041,12 +3254,12 @@
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3062,6 +3275,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -3076,12 +3290,12 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3097,6 +3311,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
@@ -3111,12 +3326,12 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Interbank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3132,33 +3347,36 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://interbank.pe"
     },
     {
       "id": "pichincha-ahorro",
       "entityId": "pichincha",
-      "name": "Cuenta de ahorro",
+      "name": "Cuenta de ahorro (Ahorro Simple)",
       "currency": "PEN",
-      "tea": 2.88,
-      "minAmount": 1,
+      "tea": 0.0,
+      "minAmount": 0,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Pichincha para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa de la cuenta «Ahorro Simple», la de mayor número de clientes de Pichincha, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 100.",
+        "Comisión de mantenimiento: S/ 10 al mes.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
       "kind": "account",
-      "monthlyFee": 0,
-      "minBalance": 0,
+      "monthlyFee": 10.0,
+      "minBalance": 100.0,
       "maxRemuneratedBalance": 10000000,
       "promoTea": null,
       "promoMonths": 0,
@@ -3167,7 +3385,8 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
-      "rateBasis": "sbs_portfolio_average",
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.pichincha.pe"
     },
     {
@@ -3175,18 +3394,18 @@
       "entityId": "pichincha",
       "name": "Cuenta de ahorro",
       "currency": "USD",
-      "tea": 2.51,
+      "tea": 2.52,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Pichincha para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Pichincha para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3202,6 +3421,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.pichincha.pe"
     },
@@ -3214,14 +3434,14 @@
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3237,6 +3457,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.pichincha.pe"
     },
@@ -3251,12 +3472,12 @@
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3272,6 +3493,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.pichincha.pe"
     },
@@ -3286,12 +3508,12 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3307,6 +3529,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.pichincha.pe"
     },
@@ -3321,12 +3544,12 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3342,26 +3565,27 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.pichincha.pe"
     },
     {
-      "id": "pichincha-plazo-91-180",
+      "id": "pichincha-plazo-360",
       "entityId": "pichincha",
-      "name": "Depósito a plazo (91 a 180 días)",
+      "name": "Depósito a plazo (360 días)",
       "currency": "PEN",
-      "tea": 4.23,
+      "tea": 3.75,
       "minAmount": 1,
       "maxAmount": 10000000,
-      "minMonths": 4,
-      "maxMonths": 6,
+      "minMonths": 12,
+      "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa registrada por Pichincha en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3377,6 +3601,43 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://www.pichincha.pe"
+    },
+    {
+      "id": "pichincha-plazo-91-180",
+      "entityId": "pichincha",
+      "name": "Depósito a plazo (91 a 180 días)",
+      "currency": "PEN",
+      "tea": 4.23,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 4,
+      "maxMonths": 6,
+      "conditions": [
+        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.pichincha.pe"
     },
@@ -3391,12 +3652,12 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3412,41 +3673,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
-      "rateBasis": "sbs_portfolio_average",
-      "productUrl": "https://www.pichincha.pe"
-    },
-    {
-      "id": "pichincha-plazo-mas-360",
-      "entityId": "pichincha",
-      "name": "Depósito a plazo (más de 360 días)",
-      "currency": "PEN",
-      "tea": 4.7,
-      "minAmount": 1,
-      "maxAmount": 10000000,
-      "minMonths": 13,
-      "maxMonths": 60,
-      "conditions": [
-        "Tasa: promedio de Pichincha para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
-      ],
-      "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-14",
-        "verifiedAt": null,
-        "demo": false
-      },
-      "kind": "term",
-      "monthlyFee": 0,
-      "minBalance": 0,
-      "maxRemuneratedBalance": 10000000,
-      "promoTea": null,
-      "promoMonths": 0,
-      "capitalization": "maturity",
-      "liquidity": "restricted",
-      "earlyWithdrawalTea": 0,
-      "earlyPenalty": 0,
-      "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.pichincha.pe"
     },
@@ -3461,7 +3688,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Caja Piura para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3482,6 +3709,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3496,7 +3724,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Caja Piura para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para las cuentas de ahorro (todos los depositantes) según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3517,6 +3745,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3529,9 +3758,9 @@
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3552,6 +3781,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3566,7 +3796,7 @@
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3587,6 +3817,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3601,7 +3832,7 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3622,6 +3853,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3636,7 +3868,7 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3657,7 +3889,46 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.cajapiura.pe"
+    },
+    {
+      "id": "piura-plazo-360",
+      "entityId": "piura",
+      "name": "Depósito a plazo (360 días)",
+      "currency": "PEN",
+      "tea": 3.0,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 12,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: tarifa registrada por Caja Piura en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Nota de la entidad: Interés al vencimiento, con capitalización diaria de intereses.",
+        "Nota de la entidad: Falta descontar ITF 0.005%",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.cajapiura.pe"
     },
     {
@@ -3671,7 +3942,7 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3692,6 +3963,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3706,7 +3978,7 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3727,6 +3999,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3741,7 +4014,7 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3762,6 +4035,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
@@ -3776,7 +4050,7 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Caja Piura para los depósitos a plazo de personas naturales de más de 360 días según la SBS (operaciones del mes de octubre de 2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
@@ -3797,33 +4071,37 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.cajapiura.pe"
     },
     {
       "id": "ripley-ahorro",
       "entityId": "ripley",
-      "name": "Cuenta de ahorro",
+      "name": "Cuenta de ahorro (Ahorro Plus)",
       "currency": "PEN",
-      "tea": 0.11,
-      "minAmount": 1,
+      "tea": 4.5,
+      "minAmount": 500.0,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Ripley para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa de la cuenta «Ahorro Plus», la de mayor número de clientes de Ripley, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 500.",
+        "Monto mínimo de apertura: S/ 500.",
+        "Comisión de mantenimiento: S/ 8 al mes si el saldo promedio es menor a S/ 500; con saldo desde ese monto no se cobra.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
       "kind": "account",
-      "monthlyFee": 0,
-      "minBalance": 0,
+      "monthlyFee": 8.0,
+      "minBalance": 500.0,
       "maxRemuneratedBalance": 10000000,
       "promoTea": null,
       "promoMonths": 0,
@@ -3832,7 +4110,8 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
-      "rateBasis": "sbs_portfolio_average",
+      "feeWaivedFrom": 500.0,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.bancoripley.com.pe"
     },
     {
@@ -3846,12 +4125,12 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Ripley para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Ripley para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3867,6 +4146,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bancoripley.com.pe"
     },
@@ -3879,14 +4159,14 @@
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3902,6 +4182,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bancoripley.com.pe"
     },
@@ -3916,12 +4197,12 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3937,7 +4218,44 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancoripley.com.pe"
+    },
+    {
+      "id": "ripley-plazo-360",
+      "entityId": "ripley",
+      "name": "Depósito a plazo (360 días)",
+      "currency": "PEN",
+      "tea": 4.25,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 12,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: tarifa registrada por Ripley en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.bancoripley.com.pe"
     },
     {
@@ -3951,12 +4269,12 @@
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -3972,6 +4290,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bancoripley.com.pe"
     },
@@ -3986,12 +4305,12 @@
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4007,6 +4326,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bancoripley.com.pe"
     },
@@ -4021,12 +4341,12 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Ripley para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4042,33 +4362,37 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.bancoripley.com.pe"
     },
     {
       "id": "scotiabank-ahorro",
       "entityId": "scotiabank",
-      "name": "Cuenta de ahorro",
+      "name": "Cuenta de ahorro (Cuenta Power)",
       "currency": "PEN",
-      "tea": 1.43,
-      "minAmount": 1,
+      "tea": 0.25,
+      "minAmount": 0,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Scotiabank para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa de la cuenta «Cuenta Power», la de mayor número de clientes de Scotiabank, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 1,500.",
+        "Comisión de mantenimiento: S/ 8 al mes si el saldo promedio es menor a S/ 1,500; con saldo desde ese monto no se cobra.",
+        "Nota de la entidad: TEA mínima por un monto de hasta S/. 9,999.00",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
       "kind": "account",
-      "monthlyFee": 0,
-      "minBalance": 0,
+      "monthlyFee": 8.0,
+      "minBalance": 1500.0,
       "maxRemuneratedBalance": 10000000,
       "promoTea": null,
       "promoMonths": 0,
@@ -4077,7 +4401,8 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
-      "rateBasis": "sbs_portfolio_average",
+      "feeWaivedFrom": 1500.0,
+      "rateBasis": "published_tariff",
       "productUrl": "https://www.scotiabank.com.pe"
     },
     {
@@ -4085,18 +4410,18 @@
       "entityId": "scotiabank",
       "name": "Cuenta de ahorro",
       "currency": "USD",
-      "tea": 0.74,
+      "tea": 0.73,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: promedio de Scotiabank para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4112,6 +4437,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": false,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4120,18 +4446,18 @@
       "entityId": "scotiabank",
       "name": "Depósito a plazo (181 a 360 días)",
       "currency": "PEN",
-      "tea": 3.31,
+      "tea": 3.34,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 7,
-      "maxMonths": 12,
+      "maxMonths": 11,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4147,6 +4473,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4155,18 +4482,18 @@
       "entityId": "scotiabank",
       "name": "Depósito a plazo (181 a 360 días)",
       "currency": "USD",
-      "tea": 2.47,
+      "tea": 2.46,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 7,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4182,6 +4509,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4190,18 +4518,18 @@
       "entityId": "scotiabank",
       "name": "Depósito a plazo (31 a 90 días)",
       "currency": "PEN",
-      "tea": 3.09,
+      "tea": 3.15,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4217,6 +4545,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4231,12 +4560,12 @@
       "minMonths": 2,
       "maxMonths": 3,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4252,26 +4581,28 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
     {
-      "id": "scotiabank-plazo-91-180",
+      "id": "scotiabank-plazo-360",
       "entityId": "scotiabank",
-      "name": "Depósito a plazo (91 a 180 días)",
+      "name": "Depósito a plazo (360 días)",
       "currency": "PEN",
-      "tea": 3.1,
+      "tea": 1.0,
       "minAmount": 1,
       "maxAmount": 10000000,
-      "minMonths": 4,
-      "maxMonths": 6,
+      "minMonths": 12,
+      "maxMonths": 12,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
-        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+        "Tasa: tarifa registrada por Scotiabank en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Nota de la entidad: No se considera ITF",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
-        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4287,6 +4618,43 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://www.scotiabank.com.pe"
+    },
+    {
+      "id": "scotiabank-plazo-91-180",
+      "entityId": "scotiabank",
+      "name": "Depósito a plazo (91 a 180 días)",
+      "currency": "PEN",
+      "tea": 3.08,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 4,
+      "maxMonths": 6,
+      "conditions": [
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-14",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4295,18 +4663,18 @@
       "entityId": "scotiabank",
       "name": "Depósito a plazo (91 a 180 días)",
       "currency": "USD",
-      "tea": 2.28,
+      "tea": 2.29,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 4,
       "maxMonths": 6,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4322,6 +4690,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4330,18 +4699,18 @@
       "entityId": "scotiabank",
       "name": "Depósito a plazo (hasta 30 días)",
       "currency": "PEN",
-      "tea": 1.4,
+      "tea": 1.37,
       "minAmount": 1,
       "maxAmount": 10000000,
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4357,6 +4726,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4365,18 +4735,18 @@
       "entityId": "scotiabank",
       "name": "Depósito a plazo (hasta 30 días)",
       "currency": "USD",
-      "tea": 1.03,
+      "tea": 1.01,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 1,
       "maxMonths": 1,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4392,6 +4762,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4406,12 +4777,12 @@
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4427,6 +4798,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     },
@@ -4435,18 +4807,18 @@
       "entityId": "scotiabank",
       "name": "Depósito a plazo (más de 360 días)",
       "currency": "USD",
-      "tea": 2.45,
+      "tea": 2.44,
       "minAmount": 1,
       "maxAmount": 3000000,
       "minMonths": 13,
       "maxMonths": 60,
       "conditions": [
-        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 11/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto y del cliente.",
+        "Tasa: promedio de Scotiabank para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
         "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
-        "publishedAt": "2026-12-11",
+        "publishedAt": "2026-12-14",
         "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
@@ -4462,6 +4834,7 @@
       "earlyWithdrawalTea": 0,
       "earlyPenalty": 0,
       "renewable": true,
+      "feeWaivedFrom": null,
       "rateBasis": "sbs_portfolio_average",
       "productUrl": "https://www.scotiabank.com.pe"
     }

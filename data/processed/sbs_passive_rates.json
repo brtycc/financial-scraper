@@ -2,8 +2,8 @@
   "banks": {
     "period": {
       "kind": "30_dias_utiles",
-      "as_of": "2026-12-11",
-      "label": "últimos 30 días útiles al 11/12/2026"
+      "as_of": "2026-12-14",
+      "label": "últimos 30 días útiles al 14/12/2026"
     },
     "records": [
       {
@@ -11,7 +11,7 @@
         "entity": "BBVA",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 0.19,
+        "annual_rate_percent": 0.18,
         "is_average": false
       },
       {
@@ -27,7 +27,7 @@
         "entity": "BBVA",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.65,
+        "annual_rate_percent": 3.66,
         "is_average": false
       },
       {
@@ -35,7 +35,7 @@
         "entity": "BBVA",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 3.76,
+        "annual_rate_percent": 3.74,
         "is_average": false
       },
       {
@@ -51,7 +51,7 @@
         "entity": "BBVA",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 3.72,
+        "annual_rate_percent": 3.71,
         "is_average": false
       },
       {
@@ -83,7 +83,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.2,
+        "annual_rate_percent": 3.41,
         "is_average": false
       },
       {
@@ -99,7 +99,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 0.95,
+        "annual_rate_percent": 0.89,
         "is_average": false
       },
       {
@@ -107,7 +107,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 3.48,
+        "annual_rate_percent": 3.49,
         "is_average": false
       },
       {
@@ -115,7 +115,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.3,
+        "annual_rate_percent": 4.36,
         "is_average": false
       },
       {
@@ -123,7 +123,7 @@
         "entity": "Bancom",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.83,
+        "annual_rate_percent": 3.88,
         "is_average": false
       },
       {
@@ -147,7 +147,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.26,
+        "annual_rate_percent": 4.28,
         "is_average": false
       },
       {
@@ -163,7 +163,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 3.91,
+        "annual_rate_percent": 4.3,
         "is_average": false
       },
       {
@@ -171,7 +171,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 3.42,
+        "annual_rate_percent": 3.46,
         "is_average": false
       },
       {
@@ -179,7 +179,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.46,
+        "annual_rate_percent": 4.85,
         "is_average": false
       },
       {
@@ -187,7 +187,7 @@
         "entity": "Crédito",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.25,
+        "annual_rate_percent": 4.27,
         "is_average": false
       },
       {
@@ -203,7 +203,7 @@
         "entity": "Pichincha",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 2.88,
+        "annual_rate_percent": 2.9,
         "is_average": false
       },
       {
@@ -211,7 +211,7 @@
         "entity": "Pichincha",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.3,
+        "annual_rate_percent": 3.32,
         "is_average": false
       },
       {
@@ -243,7 +243,7 @@
         "entity": "Pichincha",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.22,
+        "annual_rate_percent": 4.1,
         "is_average": false
       },
       {
@@ -251,7 +251,7 @@
         "entity": "Pichincha",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.04,
+        "annual_rate_percent": 4.05,
         "is_average": false
       },
       {
@@ -267,7 +267,7 @@
         "entity": "BIF",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 1.62,
+        "annual_rate_percent": 1.65,
         "is_average": false
       },
       {
@@ -275,7 +275,7 @@
         "entity": "BIF",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.5,
+        "annual_rate_percent": 4.52,
         "is_average": false
       },
       {
@@ -283,7 +283,7 @@
         "entity": "BIF",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 4.32,
+        "annual_rate_percent": 4.36,
         "is_average": false
       },
       {
@@ -315,7 +315,7 @@
         "entity": "BIF",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.49,
+        "annual_rate_percent": 4.51,
         "is_average": false
       },
       {
@@ -331,7 +331,7 @@
         "entity": "Scotiabank",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 1.43,
+        "annual_rate_percent": 1.41,
         "is_average": false
       },
       {
@@ -347,7 +347,7 @@
         "entity": "Scotiabank",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.84,
+        "annual_rate_percent": 3.94,
         "is_average": false
       },
       {
@@ -355,7 +355,7 @@
         "entity": "Scotiabank",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 3.35,
+        "annual_rate_percent": 3.34,
         "is_average": false
       },
       {
@@ -371,7 +371,7 @@
         "entity": "Scotiabank",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.18,
+        "annual_rate_percent": 4.54,
         "is_average": false
       },
       {
@@ -379,7 +379,7 @@
         "entity": "Scotiabank",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.77,
+        "annual_rate_percent": 3.78,
         "is_average": false
       },
       {
@@ -387,7 +387,7 @@
         "entity": "Scotiabank",
         "product": "cts",
         "bucket": null,
-        "annual_rate_percent": 1.2,
+        "annual_rate_percent": 1.21,
         "is_average": false
       },
       {
@@ -403,7 +403,7 @@
         "entity": "Citibank",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.08,
+        "annual_rate_percent": 3.07,
         "is_average": false
       },
       {
@@ -411,7 +411,7 @@
         "entity": "Citibank",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.24,
+        "annual_rate_percent": 3.38,
         "is_average": false
       },
       {
@@ -467,7 +467,7 @@
         "entity": "Interbank",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.2,
         "is_average": false
       },
       {
@@ -483,7 +483,7 @@
         "entity": "Interbank",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 4.34,
+        "annual_rate_percent": 4.28,
         "is_average": false
       },
       {
@@ -499,7 +499,7 @@
         "entity": "Interbank",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.35,
+        "annual_rate_percent": 4.36,
         "is_average": false
       },
       {
@@ -531,7 +531,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.27,
+        "annual_rate_percent": 4.29,
         "is_average": false
       },
       {
@@ -539,7 +539,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 4.24,
+        "annual_rate_percent": 4.26,
         "is_average": false
       },
       {
@@ -547,7 +547,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 3.5,
+        "annual_rate_percent": 3.48,
         "is_average": false
       },
       {
@@ -555,7 +555,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 3.55,
+        "annual_rate_percent": 3.54,
         "is_average": false
       },
       {
@@ -563,7 +563,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.58,
+        "annual_rate_percent": 4.57,
         "is_average": false
       },
       {
@@ -571,7 +571,7 @@
         "entity": "Mibanco",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.2,
+        "annual_rate_percent": 4.21,
         "is_average": false
       },
       {
@@ -579,7 +579,7 @@
         "entity": "Mibanco",
         "product": "cts",
         "bucket": null,
-        "annual_rate_percent": 5.06,
+        "annual_rate_percent": 5.05,
         "is_average": false
       },
       {
@@ -611,7 +611,7 @@
         "entity": "GNB",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 4.41,
+        "annual_rate_percent": 4.44,
         "is_average": false
       },
       {
@@ -659,7 +659,7 @@
         "entity": "Falabella",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.52,
+        "annual_rate_percent": 4.53,
         "is_average": false
       },
       {
@@ -667,7 +667,7 @@
         "entity": "Falabella",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 2.99,
+        "annual_rate_percent": 2.96,
         "is_average": false
       },
       {
@@ -723,7 +723,7 @@
         "entity": "Santander",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.95,
+        "annual_rate_percent": 3.96,
         "is_average": false
       },
       {
@@ -731,7 +731,7 @@
         "entity": "Santander",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 4.33,
+        "annual_rate_percent": 4.32,
         "is_average": false
       },
       {
@@ -739,7 +739,7 @@
         "entity": "Santander",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 4.51,
+        "annual_rate_percent": 4.45,
         "is_average": false
       },
       {
@@ -747,7 +747,7 @@
         "entity": "Santander",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 4.67,
+        "annual_rate_percent": 4.63,
         "is_average": false
       },
       {
@@ -763,7 +763,7 @@
         "entity": "Santander",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.0,
+        "annual_rate_percent": 3.99,
         "is_average": false
       },
       {
@@ -779,7 +779,7 @@
         "entity": "Ripley",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 0.11,
+        "annual_rate_percent": 0.1,
         "is_average": false
       },
       {
@@ -827,7 +827,7 @@
         "entity": "Ripley",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.67,
+        "annual_rate_percent": 3.64,
         "is_average": false
       },
       {
@@ -843,7 +843,7 @@
         "entity": "Alfin",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 1.86,
+        "annual_rate_percent": 1.84,
         "is_average": false
       },
       {
@@ -859,7 +859,7 @@
         "entity": "Alfin",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.42,
+        "annual_rate_percent": 3.47,
         "is_average": false
       },
       {
@@ -867,7 +867,7 @@
         "entity": "Alfin",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 4.22,
+        "annual_rate_percent": 4.19,
         "is_average": false
       },
       {
@@ -875,7 +875,7 @@
         "entity": "Alfin",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 4.43,
+        "annual_rate_percent": 4.32,
         "is_average": false
       },
       {
@@ -883,7 +883,7 @@
         "entity": "Alfin",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.34,
+        "annual_rate_percent": 4.45,
         "is_average": false
       },
       {
@@ -891,7 +891,7 @@
         "entity": "Alfin",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.24,
+        "annual_rate_percent": 4.23,
         "is_average": false
       },
       {
@@ -915,7 +915,7 @@
         "entity": "ICBC",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.2,
         "is_average": false
       },
       {
@@ -923,7 +923,7 @@
         "entity": "ICBC",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 4.61,
+        "annual_rate_percent": 4.6,
         "is_average": false
       },
       {
@@ -955,7 +955,7 @@
         "entity": "ICBC",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.23,
+        "annual_rate_percent": 4.22,
         "is_average": false
       },
       {
@@ -1043,7 +1043,7 @@
         "entity": "BCI",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.22,
         "is_average": false
       },
       {
@@ -1083,7 +1083,7 @@
         "entity": "BCI",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.23,
+        "annual_rate_percent": 4.25,
         "is_average": false
       },
       {
@@ -1107,7 +1107,7 @@
         "entity": "Compartamos",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.14,
+        "annual_rate_percent": 4.13,
         "is_average": false
       },
       {
@@ -1131,7 +1131,7 @@
         "entity": "Compartamos",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 5.11,
+        "annual_rate_percent": 5.1,
         "is_average": false
       },
       {
@@ -1163,7 +1163,7 @@
         "entity": "Santander Cons. Bank",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 0.9,
+        "annual_rate_percent": 0.91,
         "is_average": false
       },
       {
@@ -1179,7 +1179,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 4.52,
+        "annual_rate_percent": 4.77,
         "is_average": false
       },
       {
@@ -1187,7 +1187,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 4.34,
+        "annual_rate_percent": 4.54,
         "is_average": false
       },
       {
@@ -1195,7 +1195,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 4.37,
+        "annual_rate_percent": 4.36,
         "is_average": false
       },
       {
@@ -1211,7 +1211,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.23,
+        "annual_rate_percent": 4.32,
         "is_average": false
       },
       {
@@ -1243,7 +1243,7 @@
         "entity": "Efectiva",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 4.59,
+        "annual_rate_percent": 4.61,
         "is_average": false
       },
       {
@@ -1259,7 +1259,7 @@
         "entity": "Efectiva",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 4.97,
+        "annual_rate_percent": 5.0,
         "is_average": false
       },
       {
@@ -1291,7 +1291,7 @@
         "entity": "Promedio",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 0.15,
+        "annual_rate_percent": 0.14,
         "is_average": true
       },
       {
@@ -1299,7 +1299,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.17,
+        "annual_rate_percent": 4.18,
         "is_average": true
       },
       {
@@ -1307,7 +1307,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 4.11,
+        "annual_rate_percent": 4.13,
         "is_average": true
       },
       {
@@ -1315,7 +1315,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 3.9,
+        "annual_rate_percent": 4.01,
         "is_average": true
       },
       {
@@ -1323,7 +1323,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 4.14,
+        "annual_rate_percent": 4.12,
         "is_average": true
       },
       {
@@ -1331,7 +1331,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.01,
+        "annual_rate_percent": 4.08,
         "is_average": true
       },
       {
@@ -1339,7 +1339,7 @@
         "entity": "Promedio",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 4.15,
+        "annual_rate_percent": 4.17,
         "is_average": true
       },
       {
@@ -1355,7 +1355,7 @@
         "entity": "BBVA",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.1,
+        "annual_rate_percent": 2.15,
         "is_average": false
       },
       {
@@ -1363,7 +1363,7 @@
         "entity": "BBVA",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 3.26,
+        "annual_rate_percent": 3.28,
         "is_average": false
       },
       {
@@ -1371,7 +1371,7 @@
         "entity": "BBVA",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 3.49,
+        "annual_rate_percent": 3.5,
         "is_average": false
       },
       {
@@ -1411,7 +1411,7 @@
         "entity": "BBVA",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.47,
+        "annual_rate_percent": 4.48,
         "is_average": false
       },
       {
@@ -1451,7 +1451,7 @@
         "entity": "Bancom",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 1.48,
+        "annual_rate_percent": 1.46,
         "is_average": false
       },
       {
@@ -1467,7 +1467,7 @@
         "entity": "Bancom",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.3,
+        "annual_rate_percent": 4.36,
         "is_average": false
       },
       {
@@ -1475,7 +1475,7 @@
         "entity": "Bancom",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.2,
+        "annual_rate_percent": 3.41,
         "is_average": false
       },
       {
@@ -1491,7 +1491,7 @@
         "entity": "Bancom",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 0.2,
+        "annual_rate_percent": 0.23,
         "is_average": false
       },
       {
@@ -1515,7 +1515,7 @@
         "entity": "Crédito",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.34,
+        "annual_rate_percent": 3.33,
         "is_average": false
       },
       {
@@ -1523,7 +1523,7 @@
         "entity": "Crédito",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 3.24,
+        "annual_rate_percent": 3.25,
         "is_average": false
       },
       {
@@ -1539,7 +1539,7 @@
         "entity": "Crédito",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 2.94,
+        "annual_rate_percent": 3.03,
         "is_average": false
       },
       {
@@ -1547,7 +1547,7 @@
         "entity": "Crédito",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 3.0,
+        "annual_rate_percent": 3.01,
         "is_average": false
       },
       {
@@ -1555,7 +1555,7 @@
         "entity": "Crédito",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.27,
+        "annual_rate_percent": 4.28,
         "is_average": false
       },
       {
@@ -1571,7 +1571,7 @@
         "entity": "Crédito",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.54,
+        "annual_rate_percent": 4.82,
         "is_average": false
       },
       {
@@ -1587,7 +1587,7 @@
         "entity": "Crédito",
         "product": "plazo_juridicas",
         "bucket": "mas_360",
-        "annual_rate_percent": 6.0,
+        "annual_rate_percent": 5.51,
         "is_average": false
       },
       {
@@ -1627,7 +1627,7 @@
         "entity": "Pichincha",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.7,
+        "annual_rate_percent": null,
         "is_average": false
       },
       {
@@ -1635,7 +1635,7 @@
         "entity": "Pichincha",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.3,
+        "annual_rate_percent": 3.32,
         "is_average": false
       },
       {
@@ -1675,7 +1675,7 @@
         "entity": "BIF",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.0,
+        "annual_rate_percent": 2.04,
         "is_average": false
       },
       {
@@ -1699,7 +1699,7 @@
         "entity": "BIF",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 4.42,
+        "annual_rate_percent": 4.43,
         "is_average": false
       },
       {
@@ -1707,7 +1707,7 @@
         "entity": "BIF",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 2.75,
+        "annual_rate_percent": 2.73,
         "is_average": false
       },
       {
@@ -1715,7 +1715,7 @@
         "entity": "BIF",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.5,
+        "annual_rate_percent": 4.52,
         "is_average": false
       },
       {
@@ -1723,7 +1723,7 @@
         "entity": "BIF",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 4.35,
+        "annual_rate_percent": 4.39,
         "is_average": false
       },
       {
@@ -1755,7 +1755,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.4,
+        "annual_rate_percent": 1.37,
         "is_average": false
       },
       {
@@ -1763,7 +1763,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 3.09,
+        "annual_rate_percent": 3.15,
         "is_average": false
       },
       {
@@ -1771,7 +1771,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 3.1,
+        "annual_rate_percent": 3.08,
         "is_average": false
       },
       {
@@ -1779,7 +1779,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 3.31,
+        "annual_rate_percent": 3.34,
         "is_average": false
       },
       {
@@ -1795,7 +1795,7 @@
         "entity": "Scotiabank",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.77,
+        "annual_rate_percent": 3.78,
         "is_average": false
       },
       {
@@ -1803,7 +1803,7 @@
         "entity": "Scotiabank",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.29,
         "is_average": false
       },
       {
@@ -1811,7 +1811,7 @@
         "entity": "Scotiabank",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.2,
         "is_average": false
       },
       {
@@ -1827,7 +1827,7 @@
         "entity": "Scotiabank",
         "product": "plazo_juridicas",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.59,
+        "annual_rate_percent": 4.89,
         "is_average": false
       },
       {
@@ -1875,7 +1875,7 @@
         "entity": "Citibank",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.08,
+        "annual_rate_percent": 3.07,
         "is_average": false
       },
       {
@@ -1883,7 +1883,7 @@
         "entity": "Citibank",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 3.24,
+        "annual_rate_percent": 3.38,
         "is_average": false
       },
       {
@@ -1923,7 +1923,7 @@
         "entity": "Interbank",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 3.84,
+        "annual_rate_percent": 3.83,
         "is_average": false
       },
       {
@@ -1955,7 +1955,7 @@
         "entity": "Interbank",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.2,
         "is_average": false
       },
       {
@@ -1971,7 +1971,7 @@
         "entity": "Interbank",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.62,
+        "annual_rate_percent": 4.64,
         "is_average": false
       },
       {
@@ -1995,7 +1995,7 @@
         "entity": "Mibanco",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.75,
+        "annual_rate_percent": 1.74,
         "is_average": false
       },
       {
@@ -2019,7 +2019,7 @@
         "entity": "Mibanco",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 3.13,
+        "annual_rate_percent": 3.12,
         "is_average": false
       },
       {
@@ -2027,7 +2027,7 @@
         "entity": "Mibanco",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.57,
+        "annual_rate_percent": 4.55,
         "is_average": false
       },
       {
@@ -2035,7 +2035,7 @@
         "entity": "Mibanco",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.28,
+        "annual_rate_percent": 4.3,
         "is_average": false
       },
       {
@@ -2043,7 +2043,7 @@
         "entity": "Mibanco",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 4.48,
+        "annual_rate_percent": 4.5,
         "is_average": false
       },
       {
@@ -2067,7 +2067,7 @@
         "entity": "Mibanco",
         "product": "plazo_juridicas",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.89,
+        "annual_rate_percent": 4.92,
         "is_average": false
       },
       {
@@ -2099,7 +2099,7 @@
         "entity": "GNB",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 4.58,
+        "annual_rate_percent": 4.59,
         "is_average": false
       },
       {
@@ -2107,7 +2107,7 @@
         "entity": "GNB",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 5.15,
+        "annual_rate_percent": 5.2,
         "is_average": false
       },
       {
@@ -2131,7 +2131,7 @@
         "entity": "GNB",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.4,
+        "annual_rate_percent": 4.44,
         "is_average": false
       },
       {
@@ -2163,7 +2163,7 @@
         "entity": "Falabella",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 0.82,
+        "annual_rate_percent": 0.81,
         "is_average": false
       },
       {
@@ -2251,7 +2251,7 @@
         "entity": "Santander",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 4.52,
+        "annual_rate_percent": 4.48,
         "is_average": false
       },
       {
@@ -2275,7 +2275,7 @@
         "entity": "Santander",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.94,
+        "annual_rate_percent": 3.96,
         "is_average": false
       },
       {
@@ -2283,7 +2283,7 @@
         "entity": "Santander",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 4.33,
+        "annual_rate_percent": 4.32,
         "is_average": false
       },
       {
@@ -2291,7 +2291,7 @@
         "entity": "Santander",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.45,
+        "annual_rate_percent": 4.4,
         "is_average": false
       },
       {
@@ -2299,7 +2299,7 @@
         "entity": "Santander",
         "product": "plazo_juridicas",
         "bucket": "181_360",
-        "annual_rate_percent": 4.67,
+        "annual_rate_percent": 4.4,
         "is_average": false
       },
       {
@@ -2403,7 +2403,7 @@
         "entity": "Alfin",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 3.42,
+        "annual_rate_percent": 3.47,
         "is_average": false
       },
       {
@@ -2411,7 +2411,7 @@
         "entity": "Alfin",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 4.22,
+        "annual_rate_percent": 4.19,
         "is_average": false
       },
       {
@@ -2419,7 +2419,7 @@
         "entity": "Alfin",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 4.43,
+        "annual_rate_percent": 4.32,
         "is_average": false
       },
       {
@@ -2427,7 +2427,7 @@
         "entity": "Alfin",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.35,
+        "annual_rate_percent": 4.45,
         "is_average": false
       },
       {
@@ -2515,7 +2515,7 @@
         "entity": "ICBC",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.2,
         "is_average": false
       },
       {
@@ -2523,7 +2523,7 @@
         "entity": "ICBC",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 4.61,
+        "annual_rate_percent": 4.6,
         "is_average": false
       },
       {
@@ -2675,7 +2675,7 @@
         "entity": "BCI",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.19,
+        "annual_rate_percent": 4.22,
         "is_average": false
       },
       {
@@ -2731,7 +2731,7 @@
         "entity": "Compartamos",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 4.93,
+        "annual_rate_percent": 4.92,
         "is_average": false
       },
       {
@@ -2755,7 +2755,7 @@
         "entity": "Compartamos",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.15,
+        "annual_rate_percent": 4.14,
         "is_average": false
       },
       {
@@ -2811,7 +2811,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 4.29,
+        "annual_rate_percent": 4.17,
         "is_average": false
       },
       {
@@ -2819,7 +2819,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 4.05,
+        "annual_rate_percent": 4.04,
         "is_average": false
       },
       {
@@ -2843,7 +2843,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 4.62,
+        "annual_rate_percent": 4.84,
         "is_average": false
       },
       {
@@ -2851,7 +2851,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.8,
+        "annual_rate_percent": 5.1,
         "is_average": false
       },
       {
@@ -2883,7 +2883,7 @@
         "entity": "Efectiva",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 4.59,
+        "annual_rate_percent": 4.61,
         "is_average": false
       },
       {
@@ -2899,7 +2899,7 @@
         "entity": "Efectiva",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 5.18,
+        "annual_rate_percent": 5.19,
         "is_average": false
       },
       {
@@ -2955,7 +2955,7 @@
         "entity": "Promedio",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.35,
+        "annual_rate_percent": 3.34,
         "is_average": true
       },
       {
@@ -2971,7 +2971,7 @@
         "entity": "Promedio",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 3.39,
+        "annual_rate_percent": 3.36,
         "is_average": true
       },
       {
@@ -2987,7 +2987,7 @@
         "entity": "Promedio",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 3.92,
+        "annual_rate_percent": 3.93,
         "is_average": true
       },
       {
@@ -2995,7 +2995,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 4.17,
+        "annual_rate_percent": 4.18,
         "is_average": true
       },
       {
@@ -3003,7 +3003,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 4.37,
+        "annual_rate_percent": 4.38,
         "is_average": true
       },
       {
@@ -3011,7 +3011,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 4.52,
+        "annual_rate_percent": 4.67,
         "is_average": true
       },
       {
@@ -3019,7 +3019,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "181_360",
-        "annual_rate_percent": 4.74,
+        "annual_rate_percent": 4.75,
         "is_average": true
       },
       {
@@ -3027,7 +3027,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "mas_360",
-        "annual_rate_percent": 4.47,
+        "annual_rate_percent": 4.66,
         "is_average": true
       },
       {
@@ -3043,7 +3043,7 @@
         "entity": "BBVA",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.11,
+        "annual_rate_percent": 3.12,
         "is_average": false
       },
       {
@@ -3051,7 +3051,7 @@
         "entity": "BBVA",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 2.95,
+        "annual_rate_percent": 2.96,
         "is_average": false
       },
       {
@@ -3059,7 +3059,7 @@
         "entity": "BBVA",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 2.08,
+        "annual_rate_percent": 2.1,
         "is_average": false
       },
       {
@@ -3067,7 +3067,7 @@
         "entity": "BBVA",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 2.73,
+        "annual_rate_percent": 2.72,
         "is_average": false
       },
       {
@@ -3115,7 +3115,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 1.25,
+        "annual_rate_percent": 1.28,
         "is_average": false
       },
       {
@@ -3123,7 +3123,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 1.41,
+        "annual_rate_percent": 1.4,
         "is_average": false
       },
       {
@@ -3131,7 +3131,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 1.13,
+        "annual_rate_percent": 1.14,
         "is_average": false
       },
       {
@@ -3139,7 +3139,7 @@
         "entity": "Bancom",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 0.47,
+        "annual_rate_percent": 0.52,
         "is_average": false
       },
       {
@@ -3147,7 +3147,7 @@
         "entity": "Bancom",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 0.94,
+        "annual_rate_percent": 0.95,
         "is_average": false
       },
       {
@@ -3171,7 +3171,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.12,
+        "annual_rate_percent": 3.15,
         "is_average": false
       },
       {
@@ -3187,7 +3187,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 2.4,
+        "annual_rate_percent": 2.45,
         "is_average": false
       },
       {
@@ -3195,7 +3195,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 2.2,
+        "annual_rate_percent": 2.21,
         "is_average": false
       },
       {
@@ -3203,7 +3203,7 @@
         "entity": "Crédito",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 1.79,
+        "annual_rate_percent": 1.8,
         "is_average": false
       },
       {
@@ -3211,7 +3211,7 @@
         "entity": "Crédito",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.1,
+        "annual_rate_percent": 3.14,
         "is_average": false
       },
       {
@@ -3227,7 +3227,7 @@
         "entity": "Pichincha",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 2.51,
+        "annual_rate_percent": 2.52,
         "is_average": false
       },
       {
@@ -3243,7 +3243,7 @@
         "entity": "Pichincha",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 2.65,
+        "annual_rate_percent": 2.63,
         "is_average": false
       },
       {
@@ -3291,7 +3291,7 @@
         "entity": "BIF",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 0.77,
+        "annual_rate_percent": 0.78,
         "is_average": false
       },
       {
@@ -3299,7 +3299,7 @@
         "entity": "BIF",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.71,
+        "annual_rate_percent": 2.72,
         "is_average": false
       },
       {
@@ -3307,7 +3307,7 @@
         "entity": "BIF",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.08,
+        "annual_rate_percent": 3.07,
         "is_average": false
       },
       {
@@ -3323,7 +3323,7 @@
         "entity": "BIF",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 3.41,
+        "annual_rate_percent": 3.42,
         "is_average": false
       },
       {
@@ -3339,7 +3339,7 @@
         "entity": "BIF",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 2.73,
+        "annual_rate_percent": 2.74,
         "is_average": false
       },
       {
@@ -3355,7 +3355,7 @@
         "entity": "Scotiabank",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 0.74,
+        "annual_rate_percent": 0.73,
         "is_average": false
       },
       {
@@ -3363,7 +3363,7 @@
         "entity": "Scotiabank",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.94,
+        "annual_rate_percent": 2.97,
         "is_average": false
       },
       {
@@ -3379,7 +3379,7 @@
         "entity": "Scotiabank",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 2.3,
+        "annual_rate_percent": 2.31,
         "is_average": false
       },
       {
@@ -3387,7 +3387,7 @@
         "entity": "Scotiabank",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 2.47,
+        "annual_rate_percent": 2.46,
         "is_average": false
       },
       {
@@ -3395,7 +3395,7 @@
         "entity": "Scotiabank",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 2.3,
+        "annual_rate_percent": 2.29,
         "is_average": false
       },
       {
@@ -3403,7 +3403,7 @@
         "entity": "Scotiabank",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 2.91,
+        "annual_rate_percent": 2.93,
         "is_average": false
       },
       {
@@ -3427,7 +3427,7 @@
         "entity": "Citibank",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.87,
+        "annual_rate_percent": 1.89,
         "is_average": false
       },
       {
@@ -3467,7 +3467,7 @@
         "entity": "Citibank",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 1.87,
+        "annual_rate_percent": 1.89,
         "is_average": false
       },
       {
@@ -3491,7 +3491,7 @@
         "entity": "Interbank",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.21,
+        "annual_rate_percent": 3.22,
         "is_average": false
       },
       {
@@ -3507,7 +3507,7 @@
         "entity": "Interbank",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 2.98,
+        "annual_rate_percent": 2.97,
         "is_average": false
       },
       {
@@ -3523,7 +3523,7 @@
         "entity": "Interbank",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 2.67,
+        "annual_rate_percent": 2.66,
         "is_average": false
       },
       {
@@ -3531,7 +3531,7 @@
         "entity": "Interbank",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.19,
+        "annual_rate_percent": 3.21,
         "is_average": false
       },
       {
@@ -3555,7 +3555,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.54,
+        "annual_rate_percent": 1.59,
         "is_average": false
       },
       {
@@ -3571,7 +3571,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 1.83,
+        "annual_rate_percent": 1.88,
         "is_average": false
       },
       {
@@ -3579,7 +3579,7 @@
         "entity": "Mibanco",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 1.34,
+        "annual_rate_percent": 1.33,
         "is_average": false
       },
       {
@@ -3595,7 +3595,7 @@
         "entity": "Mibanco",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 1.72,
+        "annual_rate_percent": 1.76,
         "is_average": false
       },
       {
@@ -3611,7 +3611,7 @@
         "entity": "GNB",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 2.17,
+        "annual_rate_percent": 2.22,
         "is_average": false
       },
       {
@@ -3619,7 +3619,7 @@
         "entity": "GNB",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.95,
+        "annual_rate_percent": 2.96,
         "is_average": false
       },
       {
@@ -3643,7 +3643,7 @@
         "entity": "GNB",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 4.11,
+        "annual_rate_percent": 4.1,
         "is_average": false
       },
       {
@@ -3691,7 +3691,7 @@
         "entity": "Falabella",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 2.02,
+        "annual_rate_percent": 2.04,
         "is_average": false
       },
       {
@@ -3763,7 +3763,7 @@
         "entity": "Santander",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 3.63,
+        "annual_rate_percent": 3.64,
         "is_average": false
       },
       {
@@ -3779,7 +3779,7 @@
         "entity": "Santander",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 3.69,
+        "annual_rate_percent": 3.72,
         "is_average": false
       },
       {
@@ -3867,7 +3867,7 @@
         "entity": "Alfin",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 1.22,
+        "annual_rate_percent": 1.19,
         "is_average": false
       },
       {
@@ -3875,7 +3875,7 @@
         "entity": "Alfin",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 0.03,
+        "annual_rate_percent": 0.02,
         "is_average": false
       },
       {
@@ -3891,7 +3891,7 @@
         "entity": "Alfin",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 3.26,
+        "annual_rate_percent": 3.31,
         "is_average": false
       },
       {
@@ -3899,7 +3899,7 @@
         "entity": "Alfin",
         "product": "plazo_todos",
         "bucket": "181_360",
-        "annual_rate_percent": 3.5,
+        "annual_rate_percent": 3.51,
         "is_average": false
       },
       {
@@ -3915,7 +3915,7 @@
         "entity": "Alfin",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.29,
+        "annual_rate_percent": 3.32,
         "is_average": false
       },
       {
@@ -4003,7 +4003,7 @@
         "entity": "Bank of China",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.34,
+        "annual_rate_percent": 3.33,
         "is_average": false
       },
       {
@@ -4011,7 +4011,7 @@
         "entity": "Bank of China",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.42,
+        "annual_rate_percent": 3.49,
         "is_average": false
       },
       {
@@ -4067,7 +4067,7 @@
         "entity": "BCI",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.54,
+        "annual_rate_percent": 3.55,
         "is_average": false
       },
       {
@@ -4075,7 +4075,7 @@
         "entity": "BCI",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.62,
+        "annual_rate_percent": 3.58,
         "is_average": false
       },
       {
@@ -4107,7 +4107,7 @@
         "entity": "BCI",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.54,
+        "annual_rate_percent": 3.56,
         "is_average": false
       },
       {
@@ -4187,7 +4187,7 @@
         "entity": "Santander Cons. Bank",
         "product": "ahorro",
         "bucket": null,
-        "annual_rate_percent": 1.79,
+        "annual_rate_percent": 1.78,
         "is_average": false
       },
       {
@@ -4211,7 +4211,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 1.48,
+        "annual_rate_percent": 1.46,
         "is_average": false
       },
       {
@@ -4227,7 +4227,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 0.96,
+        "annual_rate_percent": 0.95,
         "is_average": false
       },
       {
@@ -4323,7 +4323,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.12,
+        "annual_rate_percent": 3.14,
         "is_average": true
       },
       {
@@ -4331,7 +4331,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "31_90",
-        "annual_rate_percent": 3.13,
+        "annual_rate_percent": 3.12,
         "is_average": true
       },
       {
@@ -4339,7 +4339,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "91_180",
-        "annual_rate_percent": 2.41,
+        "annual_rate_percent": 2.44,
         "is_average": true
       },
       {
@@ -4355,7 +4355,7 @@
         "entity": "Promedio",
         "product": "plazo_todos",
         "bucket": "mas_360",
-        "annual_rate_percent": 2.5,
+        "annual_rate_percent": 2.51,
         "is_average": true
       },
       {
@@ -4363,7 +4363,7 @@
         "entity": "Promedio",
         "product": "plazo_total",
         "bucket": null,
-        "annual_rate_percent": 3.1,
+        "annual_rate_percent": 3.12,
         "is_average": true
       },
       {
@@ -4395,7 +4395,7 @@
         "entity": "BBVA",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 1.96,
+        "annual_rate_percent": 1.98,
         "is_average": false
       },
       {
@@ -4419,7 +4419,7 @@
         "entity": "BBVA",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.11,
+        "annual_rate_percent": 3.12,
         "is_average": false
       },
       {
@@ -4435,7 +4435,7 @@
         "entity": "BBVA",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 3.1,
+        "annual_rate_percent": 3.11,
         "is_average": false
       },
       {
@@ -4443,7 +4443,7 @@
         "entity": "BBVA",
         "product": "plazo_juridicas",
         "bucket": "181_360",
-        "annual_rate_percent": 2.86,
+        "annual_rate_percent": 2.84,
         "is_average": false
       },
       {
@@ -4467,7 +4467,7 @@
         "entity": "Bancom",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 1.55,
+        "annual_rate_percent": 1.58,
         "is_average": false
       },
       {
@@ -4475,7 +4475,7 @@
         "entity": "Bancom",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 1.41,
+        "annual_rate_percent": 1.4,
         "is_average": false
       },
       {
@@ -4491,7 +4491,7 @@
         "entity": "Bancom",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 0.47,
+        "annual_rate_percent": 0.52,
         "is_average": false
       },
       {
@@ -4515,7 +4515,7 @@
         "entity": "Bancom",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 0.5,
+        "annual_rate_percent": null,
         "is_average": false
       },
       {
@@ -4539,7 +4539,7 @@
         "entity": "Crédito",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.73,
+        "annual_rate_percent": 1.83,
         "is_average": false
       },
       {
@@ -4547,7 +4547,7 @@
         "entity": "Crédito",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 2.35,
+        "annual_rate_percent": 2.37,
         "is_average": false
       },
       {
@@ -4571,7 +4571,7 @@
         "entity": "Crédito",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 1.64,
+        "annual_rate_percent": 1.65,
         "is_average": false
       },
       {
@@ -4579,7 +4579,7 @@
         "entity": "Crédito",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.12,
+        "annual_rate_percent": 3.16,
         "is_average": false
       },
       {
@@ -4595,7 +4595,7 @@
         "entity": "Crédito",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 3.21,
+        "annual_rate_percent": 3.31,
         "is_average": false
       },
       {
@@ -4603,7 +4603,7 @@
         "entity": "Crédito",
         "product": "plazo_juridicas",
         "bucket": "181_360",
-        "annual_rate_percent": 3.25,
+        "annual_rate_percent": 3.31,
         "is_average": false
       },
       {
@@ -4667,7 +4667,7 @@
         "entity": "Pichincha",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 2.92,
+        "annual_rate_percent": 2.9,
         "is_average": false
       },
       {
@@ -4699,7 +4699,7 @@
         "entity": "BIF",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.84,
+        "annual_rate_percent": 2.86,
         "is_average": false
       },
       {
@@ -4707,7 +4707,7 @@
         "entity": "BIF",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 3.04,
+        "annual_rate_percent": 3.01,
         "is_average": false
       },
       {
@@ -4723,7 +4723,7 @@
         "entity": "BIF",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 3.45,
+        "annual_rate_percent": 3.46,
         "is_average": false
       },
       {
@@ -4747,7 +4747,7 @@
         "entity": "BIF",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 3.12,
+        "annual_rate_percent": 3.14,
         "is_average": false
       },
       {
@@ -4755,7 +4755,7 @@
         "entity": "BIF",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 3.22,
+        "annual_rate_percent": 3.24,
         "is_average": false
       },
       {
@@ -4779,7 +4779,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.03,
+        "annual_rate_percent": 1.01,
         "is_average": false
       },
       {
@@ -4795,7 +4795,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 2.28,
+        "annual_rate_percent": 2.29,
         "is_average": false
       },
       {
@@ -4803,7 +4803,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 2.47,
+        "annual_rate_percent": 2.46,
         "is_average": false
       },
       {
@@ -4811,7 +4811,7 @@
         "entity": "Scotiabank",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 2.45,
+        "annual_rate_percent": 2.44,
         "is_average": false
       },
       {
@@ -4819,7 +4819,7 @@
         "entity": "Scotiabank",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.95,
+        "annual_rate_percent": 2.97,
         "is_average": false
       },
       {
@@ -4899,7 +4899,7 @@
         "entity": "Citibank",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.87,
+        "annual_rate_percent": 1.89,
         "is_average": false
       },
       {
@@ -4955,7 +4955,7 @@
         "entity": "Interbank",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 2.87,
+        "annual_rate_percent": 2.86,
         "is_average": false
       },
       {
@@ -4979,7 +4979,7 @@
         "entity": "Interbank",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.21,
+        "annual_rate_percent": 3.22,
         "is_average": false
       },
       {
@@ -4987,7 +4987,7 @@
         "entity": "Interbank",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 3.47,
+        "annual_rate_percent": 3.46,
         "is_average": false
       },
       {
@@ -5019,7 +5019,7 @@
         "entity": "Mibanco",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.51,
+        "annual_rate_percent": 1.57,
         "is_average": false
       },
       {
@@ -5027,7 +5027,7 @@
         "entity": "Mibanco",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 1.23,
+        "annual_rate_percent": 1.24,
         "is_average": false
       },
       {
@@ -5035,7 +5035,7 @@
         "entity": "Mibanco",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 1.81,
+        "annual_rate_percent": 1.87,
         "is_average": false
       },
       {
@@ -5043,7 +5043,7 @@
         "entity": "Mibanco",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 1.35,
+        "annual_rate_percent": 1.34,
         "is_average": false
       },
       {
@@ -5059,7 +5059,7 @@
         "entity": "Mibanco",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.59,
+        "annual_rate_percent": 1.61,
         "is_average": false
       },
       {
@@ -5123,7 +5123,7 @@
         "entity": "GNB",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 4.11,
+        "annual_rate_percent": 4.1,
         "is_average": false
       },
       {
@@ -5139,7 +5139,7 @@
         "entity": "GNB",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 2.95,
+        "annual_rate_percent": 2.96,
         "is_average": false
       },
       {
@@ -5187,7 +5187,7 @@
         "entity": "Falabella",
         "product": "plazo_naturales",
         "bucket": "31_90",
-        "annual_rate_percent": 2.02,
+        "annual_rate_percent": 2.04,
         "is_average": false
       },
       {
@@ -5315,7 +5315,7 @@
         "entity": "Santander",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 3.63,
+        "annual_rate_percent": 3.64,
         "is_average": false
       },
       {
@@ -5331,7 +5331,7 @@
         "entity": "Santander",
         "product": "plazo_juridicas",
         "bucket": "mas_360",
-        "annual_rate_percent": 3.67,
+        "annual_rate_percent": 3.7,
         "is_average": false
       },
       {
@@ -5419,7 +5419,7 @@
         "entity": "Alfin",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 0.03,
+        "annual_rate_percent": 0.02,
         "is_average": false
       },
       {
@@ -5435,7 +5435,7 @@
         "entity": "Alfin",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 3.26,
+        "annual_rate_percent": 3.31,
         "is_average": false
       },
       {
@@ -5443,7 +5443,7 @@
         "entity": "Alfin",
         "product": "plazo_naturales",
         "bucket": "181_360",
-        "annual_rate_percent": 3.5,
+        "annual_rate_percent": 3.51,
         "is_average": false
       },
       {
@@ -5619,7 +5619,7 @@
         "entity": "Bank of China",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.34,
+        "annual_rate_percent": 3.33,
         "is_average": false
       },
       {
@@ -5627,7 +5627,7 @@
         "entity": "Bank of China",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 3.42,
+        "annual_rate_percent": 3.49,
         "is_average": false
       },
       {
@@ -5699,7 +5699,7 @@
         "entity": "BCI",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.54,
+        "annual_rate_percent": 3.55,
         "is_average": false
       },
       {
@@ -5707,7 +5707,7 @@
         "entity": "BCI",
         "product": "plazo_juridicas",
         "bucket": "31_90",
-        "annual_rate_percent": 3.62,
+        "annual_rate_percent": 3.58,
         "is_average": false
       },
       {
@@ -5835,7 +5835,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 1.48,
+        "annual_rate_percent": 1.46,
         "is_average": false
       },
       {
@@ -5851,7 +5851,7 @@
         "entity": "Santander Cons. Bank",
         "product": "plazo_naturales",
         "bucket": "mas_360",
-        "annual_rate_percent": 0.96,
+        "annual_rate_percent": 0.95,
         "is_average": false
       },
       {
@@ -5979,7 +5979,7 @@
         "entity": "Promedio",
         "product": "plazo_naturales",
         "bucket": "hasta_30",
-        "annual_rate_percent": 1.88,
+        "annual_rate_percent": 1.98,
         "is_average": true
       },
       {
@@ -5995,7 +5995,7 @@
         "entity": "Promedio",
         "product": "plazo_naturales",
         "bucket": "91_180",
-        "annual_rate_percent": 2.29,
+        "annual_rate_percent": 2.3,
         "is_average": true
       },
       {
@@ -6019,7 +6019,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "hasta_30",
-        "annual_rate_percent": 3.12,
+        "annual_rate_percent": 3.14,
         "is_average": true
       },
       {
@@ -6035,7 +6035,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "91_180",
-        "annual_rate_percent": 3.12,
+        "annual_rate_percent": 3.18,
         "is_average": true
       },
       {
@@ -6043,7 +6043,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "181_360",
-        "annual_rate_percent": 2.95,
+        "annual_rate_percent": 2.94,
         "is_average": true
       },
       {
@@ -6051,7 +6051,7 @@
         "entity": "Promedio",
         "product": "plazo_juridicas",
         "bucket": "mas_360",
-        "annual_rate_percent": 2.2,
+        "annual_rate_percent": 2.19,
         "is_average": true
       }
     ]
