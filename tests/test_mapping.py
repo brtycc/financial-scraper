@@ -93,6 +93,23 @@ class MappingTest(unittest.TestCase):
         self.assertFalse(any("NO están verificados" in c for c in largo["conditions"]))
         self.assertNotIn("bcp-personal-corto", by_id)
 
+    def test_product_url_prefers_product_page_then_entity_site(self):
+        records = RECORDS + [rec("PEN", "Consumo", PERSONAL_LARGO, "Interbank", 20.0)]
+        catalog = build_catalog(
+            records, "2026-12-11", "2026-12-12", load_entities(), load_products()
+        )
+        by_id = {p["id"]: p for p in catalog["credits"]}
+        # BCP tiene página verificada; USD comparte la misma página.
+        self.assertTrue(by_id["bcp-personal-largo"]["productUrl"].startswith("https://www.viabcp.com/"))
+        self.assertEqual(
+            by_id["bcp-personal-largo-usd"]["productUrl"], by_id["bcp-personal-largo"]["productUrl"]
+        )
+        # Interbank no tiene página verificada: cae al sitio de la entidad, nunca a la SBS.
+        self.assertEqual(by_id["interbank-personal-largo"]["productUrl"], "https://interbank.pe")
+        for p in catalog["credits"]:
+            self.assertNotIn("sbs.gob.pe", p["productUrl"])
+            self.assertIn("sbs.gob.pe", p["source"]["url"])
+
     def test_output_satisfies_app_contract(self):
         self.assertEqual(validate_catalog(build()), [])
 

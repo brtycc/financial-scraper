@@ -68,6 +68,20 @@ product_types:
     upfront_fee: 0
     conditions: []
 
+# Enlaces a la página del producto en el sitio del banco (donde se solicita el
+# crédito). Clave "<entidad>:<categoría>"; aplica a todas las variantes del
+# producto (PEN/USD, corto/largo). Si falta, el catálogo usa el sitio oficial de
+# la entidad (entities.yaml). Solo URLs del dominio oficial del banco.
+product_links:
+  # Verificados el 2026-12-12 en el menú / índice oficial de cada banco.
+  "bcp:personal": "https://www.viabcp.com/creditos/credito-efectivo/prestamo-personal-bcp"
+  "bcp:mortgage": "https://www.viabcp.com/creditos/credito-hipotecario"
+  "bcp:vehicle": "https://www.viabcp.com/creditos/credito-vehicular"
+  "bbva:personal": "https://www.bbva.pe/personas/productos/prestamos/personales.html"
+  "bbva:mortgage": "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario.html"
+  "bbva:vehicle": "https://www.bbva.pe/personas/productos/prestamos/credito-vehicular.html"
+  # PENDIENTE: interbank, scotiabank, pichincha y ripley (usan el sitio de la entidad).
+
 # Capa manual: una entrada por producto, clave igual al id del producto: "<entidad>-<tipo>" y, en dólares, "<entidad>-<tipo>-usd" (ej. bcp-personal-largo).
 # Cuando verifiques un producto contra la web oficial, agrégalo aquí. Campos
 # opcionales (todos sobrescriben la plantilla):

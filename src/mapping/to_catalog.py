@@ -37,6 +37,7 @@ def build_catalog(records, report_date, collected_at, entities_cfg, products_cfg
     """Construye el catálogo con el formato exacto que valida la app."""
     rates = _index_rates(records)
     overrides = products_cfg.get("overrides", {})
+    links = products_cfg.get("product_links", {})
     credits = []
     used_entities = set()
 
@@ -109,10 +110,13 @@ def build_catalog(records, report_date, collected_at, entities_cfg, products_cfg
                     "upfrontFee": override.get("upfront_fee", spec["upfront_fee"]),
                     "requirements": override.get("requirements", []),
                     "simulatorUrl": override.get("simulator_url"),
-                    # Campos extra: la app los ignora hoy (Zod descarta claves
-                    # desconocidas); sirven para mostrar la base de la tasa.
+                    # Campos extra opcionales que la app usa para mostrar la base de la
+                    # tasa y el enlace de solicitud (source.url apunta a la SBS).
                     "rateBasis": RATE_BASIS,
-                    "productUrl": override.get("product_url"),
+                    # Dónde solicitarlo: página del producto > sitio oficial de la entidad.
+                    "productUrl": override.get("product_url")
+                    or links.get(f"{entity_id}:{spec['category']}")
+                    or entity["url"],
                 }
                 credits.append(product)
                 used_entities.add(entity_id)

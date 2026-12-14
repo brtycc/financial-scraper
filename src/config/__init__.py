@@ -18,4 +18,5 @@ def load_products() -> dict:
     data = load_yaml("products.yaml")
     data.setdefault("overrides", {})
     data["overrides"] = data["overrides"] or {}
+    data["product_links"] = data.get("product_links") or {}
     return data
