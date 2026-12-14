@@ -2,7 +2,7 @@
   "version": 1,
   "meta": {
     "reportDate": "2026-12-11",
-    "collectedAt": "2026-12-12",
+    "collectedAt": "2026-12-14",
     "source": "SBS"
   },
   "entities": [
@@ -67,7 +67,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -79,7 +79,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario.html"
     },
     {
       "id": "bbva-hipotecario-usd",
@@ -98,7 +98,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -110,7 +110,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario.html"
     },
     {
       "id": "bbva-personal-corto",
@@ -130,7 +130,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -142,7 +142,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/personales.html"
     },
     {
       "id": "bbva-personal-corto-usd",
@@ -162,7 +162,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -174,7 +174,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/personales.html"
     },
     {
       "id": "bbva-personal-largo",
@@ -193,7 +193,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -205,7 +205,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/personales.html"
     },
     {
       "id": "bbva-personal-largo-usd",
@@ -224,7 +224,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -236,7 +236,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/personales.html"
     },
     {
       "id": "bbva-vehicular",
@@ -255,7 +255,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -267,7 +267,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/credito-vehicular.html"
     },
     {
       "id": "bbva-vehicular-usd",
@@ -286,7 +286,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -298,7 +298,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bbva.pe/personas/productos/prestamos/credito-vehicular.html"
     },
     {
       "id": "bcp-hipotecario",
@@ -317,7 +317,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -329,7 +329,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-hipotecario"
     },
     {
       "id": "bcp-hipotecario-usd",
@@ -348,7 +348,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -360,7 +360,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-hipotecario"
     },
     {
       "id": "bcp-personal-corto",
@@ -380,7 +380,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -392,7 +392,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-efectivo/prestamo-personal-bcp"
     },
     {
       "id": "bcp-personal-corto-usd",
@@ -412,7 +412,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -424,7 +424,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-efectivo/prestamo-personal-bcp"
     },
     {
       "id": "bcp-personal-largo",
@@ -443,7 +443,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -455,7 +455,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-efectivo/prestamo-personal-bcp"
     },
     {
       "id": "bcp-personal-largo-usd",
@@ -474,7 +474,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -486,7 +486,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-efectivo/prestamo-personal-bcp"
     },
     {
       "id": "bcp-vehicular",
@@ -505,7 +505,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -517,7 +517,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-vehicular"
     },
     {
       "id": "bcp-vehicular-usd",
@@ -536,7 +536,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -548,7 +548,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.viabcp.com/creditos/credito-vehicular"
     },
     {
       "id": "interbank-hipotecario",
@@ -567,7 +567,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -579,7 +579,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://interbank.pe"
     },
     {
       "id": "interbank-hipotecario-usd",
@@ -598,7 +598,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -610,7 +610,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://interbank.pe"
     },
     {
       "id": "interbank-personal-corto",
@@ -630,7 +630,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -642,7 +642,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://interbank.pe"
     },
     {
       "id": "interbank-personal-corto-usd",
@@ -662,7 +662,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -674,7 +674,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://interbank.pe"
     },
     {
       "id": "interbank-personal-largo",
@@ -693,7 +693,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -705,7 +705,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://interbank.pe"
     },
     {
       "id": "interbank-personal-largo-usd",
@@ -724,7 +724,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -736,7 +736,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://interbank.pe"
     },
     {
       "id": "pichincha-hipotecario",
@@ -755,7 +755,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -767,7 +767,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.pichincha.pe"
     },
     {
       "id": "pichincha-personal-corto",
@@ -787,7 +787,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -799,7 +799,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.pichincha.pe"
     },
     {
       "id": "pichincha-personal-largo",
@@ -818,7 +818,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -830,7 +830,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.pichincha.pe"
     },
     {
       "id": "ripley-personal-corto",
@@ -850,7 +850,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -862,7 +862,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bancoripley.com.pe"
     },
     {
       "id": "ripley-personal-largo",
@@ -881,7 +881,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -893,7 +893,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.bancoripley.com.pe"
     },
     {
       "id": "scotiabank-hipotecario",
@@ -912,7 +912,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -924,7 +924,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.scotiabank.com.pe"
     },
     {
       "id": "scotiabank-hipotecario-usd",
@@ -943,7 +943,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -955,7 +955,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.scotiabank.com.pe"
     },
     {
       "id": "scotiabank-personal-corto",
@@ -975,7 +975,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -987,7 +987,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.scotiabank.com.pe"
     },
     {
       "id": "scotiabank-personal-largo",
@@ -1006,7 +1006,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -1018,7 +1018,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.scotiabank.com.pe"
     },
     {
       "id": "scotiabank-personal-largo-usd",
@@ -1037,7 +1037,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -1049,7 +1049,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.scotiabank.com.pe"
     },
     {
       "id": "scotiabank-vehicular",
@@ -1068,7 +1068,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -1080,7 +1080,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.scotiabank.com.pe"
     },
     {
       "id": "scotiabank-vehicular-usd",
@@ -1099,7 +1099,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-11",
-        "collectedAt": "2026-12-12",
+        "collectedAt": "2026-12-14",
         "verifiedAt": null,
         "demo": false
       },
@@ -1111,7 +1111,7 @@
       "requirements": [],
       "simulatorUrl": null,
       "rateBasis": "sbs_portfolio_average",
-      "productUrl": null
+      "productUrl": "https://www.scotiabank.com.pe"
     }
   ],
   "savings": []
