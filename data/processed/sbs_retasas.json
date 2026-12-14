@@ -1,0 +1,653 @@
+{
+  "accounts": {
+    "consulted_at": "2026-12-14",
+    "items": [
+      {
+        "entity": "BANCO DE CREDITO",
+        "product": "Cuenta Premio",
+        "opening_amount": 0.0,
+        "trea": 0.25,
+        "min_balance": 1500.0,
+        "tea": 0.25,
+        "tea_raw": "Soles: De S/0 a S/ 1,499: 0% anual De S/1,500 a S/ 9,999: 0.25% anual De S/10,000 a S/ 49,999: 0.50% anual De S/50,000 a S/ 149,999: 0.75% anual De S/150,000 a más: 1% anual",
+        "tiers": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1500.0,
+            0.25
+          ],
+          [
+            10000.0,
+            0.5
+          ],
+          [
+            50000.0,
+            0.75
+          ],
+          [
+            150000.0,
+            1.0
+          ]
+        ],
+        "fee": {
+          "amount": 10.0,
+          "waived_from": 1000.0,
+          "raw": "10",
+          "conditional_unparsed": false,
+          "notes": [
+            "Aplica mantenimiento si tienes menos de 1,000 soles en promedio mensual"
+          ]
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "BANCO FALABELLA",
+        "product": "Ahorro Clásico",
+        "opening_amount": 500.0,
+        "trea": 3.75,
+        "min_balance": 500.0,
+        "tea": 3.75,
+        "tea_raw": "3.75",
+        "tiers": [],
+        "fee": {
+          "amount": 10.0,
+          "waived_from": 500.0,
+          "raw": "S/ 10.00 para saldos menores a S/ 500",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "BANCO PICHINCHA",
+        "product": "Ahorro Simple",
+        "opening_amount": 0.0,
+        "trea": 0.0,
+        "min_balance": 100.0,
+        "tea": 0.0,
+        "tea_raw": "0.00",
+        "tiers": [],
+        "fee": {
+          "amount": 10.0,
+          "waived_from": null,
+          "raw": "S/10.00",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "BANCO RIPLEY",
+        "product": "Ahorro Plus",
+        "opening_amount": 500.0,
+        "trea": 4.5,
+        "min_balance": 500.0,
+        "tea": 4.5,
+        "tea_raw": "4.50",
+        "tiers": [],
+        "fee": {
+          "amount": 8.0,
+          "waived_from": 500.0,
+          "raw": "S/ 8.00 para saldos menores a S/ 500",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "BANCOM",
+        "product": "Ahorro Tradicional",
+        "opening_amount": 500.0,
+        "trea": -7.44,
+        "min_balance": 8433.15,
+        "tea": 1.0,
+        "tea_raw": "1.00%",
+        "tiers": [],
+        "fee": {
+          "amount": 7.0,
+          "waived_from": null,
+          "raw": "S/. 7",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "BBVA",
+        "product": "Cuenta Ganadora",
+        "opening_amount": 0.0,
+        "trea": -9.6,
+        "min_balance": 1500.0,
+        "tea": 0.0,
+        "tea_raw": "0.00%",
+        "tiers": [],
+        "fee": {
+          "amount": 8.0,
+          "waived_from": 1500.0,
+          "raw": "8.00",
+          "conditional_unparsed": false,
+          "notes": [
+            "Saldos promedios menores a S/.1500 se cobra S/8.00. De S/1500.00 a más: Sin costo."
+          ]
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "BN. SANTANDER CONS.",
+        "product": "Cuenta Imparable Campaña",
+        "opening_amount": 500.0,
+        "trea": 4.75,
+        "min_balance": 500.0,
+        "tea": 4.75,
+        "tea_raw": "Hasta S/ 499.00 0.50% . Desde S/ 500.00 4.75%",
+        "tiers": [
+          [
+            0.0,
+            0.5
+          ],
+          [
+            500.0,
+            4.75
+          ]
+        ],
+        "fee": {
+          "amount": 8.0,
+          "waived_from": 500.0,
+          "raw": "8.00 para saldo promedio mensual hasta S/ 499.99",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "COMPARTAMOS BANCO",
+        "product": "Cuenta de Ahorro WOW",
+        "opening_amount": 0.0,
+        "trea": 4.0,
+        "min_balance": 300.0,
+        "tea": 4.0,
+        "tea_raw": "4.00",
+        "tiers": [],
+        "fee": {
+          "amount": 6.0,
+          "waived_from": 300.0,
+          "raw": "S/6.0 para saldo promedio mensual menor a S/300.",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "INTERBANK",
+        "product": "Cuenta Millonaria",
+        "opening_amount": 1500.0,
+        "trea": 0.5,
+        "min_balance": 1500.0,
+        "tea": 0.5,
+        "tea_raw": "0.50",
+        "tiers": [],
+        "fee": {
+          "amount": 0.0,
+          "waived_from": 1500.0,
+          "raw": "0.00",
+          "conditional_unparsed": false,
+          "notes": [
+            "No te cobra mantenimiento si mantienes un saldo promedio mensual de S/1,500."
+          ]
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "MIBANCO",
+        "product": "Cuenta Full Ahorro",
+        "opening_amount": 0.0,
+        "trea": 1.0,
+        "min_balance": 1000.0,
+        "tea": 1.0,
+        "tea_raw": "1.00",
+        "tiers": [],
+        "fee": {
+          "amount": 8.0,
+          "waived_from": 1000.0,
+          "raw": "8.00",
+          "conditional_unparsed": false,
+          "notes": [
+            "Se cobrará a las cuentas con saldo promedio mensual menor a S/ 1,000.00 o US$ 150.00. Considerar que el saldo promedio mensual es la suma de los saldos diarios, dividido entre el número de días que tiene el mes."
+          ]
+        },
+        "tea_notes": [
+          "TEA para cuentas con saldo promedio mensual de S/1000.00 y S/4,999.99."
+        ]
+      },
+      {
+        "entity": "SCOTIABANK PERU",
+        "product": "Cuenta Power",
+        "opening_amount": 0.0,
+        "trea": 0.25,
+        "min_balance": 1500.0,
+        "tea": 0.25,
+        "tea_raw": "0.25",
+        "tiers": [],
+        "fee": {
+          "amount": 8.0,
+          "waived_from": 1500.0,
+          "raw": "S/ 8.00 en caso que el cliente tenga menos de S/ 1500.00 como saldo promedio",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": [
+          "TEA mínima por un monto de hasta S/. 9,999.00"
+        ]
+      },
+      {
+        "entity": "FINANC. PROEMPRESA",
+        "product": "Ahorro simple",
+        "opening_amount": 0.0,
+        "trea": 1.0,
+        "min_balance": 1000.0,
+        "tea": 1.0,
+        "tea_raw": "1.00",
+        "tiers": [],
+        "fee": {
+          "amount": 3.0,
+          "waived_from": null,
+          "raw": "3.00",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "FINANCIERA QAPAQ",
+        "product": "Cuenta Insuperable",
+        "opening_amount": 8000.0,
+        "trea": 0.0,
+        "min_balance": 1500.0,
+        "tea": 3.0,
+        "tea_raw": "Hasta S/ 3,999.99 3.00% . De S/ 4,000 a S/ 7,999.99 4.25% . De S/ 8,000 a S/ 499,999.99 6.25% . De S/ 500,000.00 a más 4.00%",
+        "tiers": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            4000.0,
+            4.25
+          ],
+          [
+            8000.0,
+            6.25
+          ],
+          [
+            500000.0,
+            4.0
+          ]
+        ],
+        "fee": {
+          "amount": 5.0,
+          "waived_from": 1500.0,
+          "raw": "S/ 5.00 para cuentas con saldo promedio menor a S/ 1500.00",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "FINANCIERA SURGIR",
+        "product": "Cuenta de Ahorro Gold Select",
+        "opening_amount": 20000.0,
+        "trea": 5.25,
+        "min_balance": 20000.0,
+        "tea": 5.25,
+        "tea_raw": "5.25",
+        "tiers": [],
+        "fee": {
+          "amount": null,
+          "waived_from": null,
+          "raw": "-",
+          "conditional_unparsed": false,
+          "notes": [
+            "SURGIR ha optado por no realizar el cobro de mantenimiento a la Cuenta Gold Select"
+          ]
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "CMAC AREQUIPA",
+        "product": "Ahorro Rentable",
+        "opening_amount": 0.0,
+        "trea": 0.3,
+        "min_balance": 100.0,
+        "tea": 0.3,
+        "tea_raw": "0.30",
+        "tiers": [],
+        "fee": {
+          "amount": 3.0,
+          "waived_from": null,
+          "raw": "S/3",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "CMAC CUSCO",
+        "product": "Cuenta de Ahorros",
+        "opening_amount": 20.0,
+        "trea": 0.3,
+        "min_balance": 20.0,
+        "tea": 0.3,
+        "tea_raw": "0.30",
+        "tiers": [],
+        "fee": {
+          "amount": 3.0,
+          "waived_from": null,
+          "raw": "3.00",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "CMAC ICA",
+        "product": "Cuenta de Ahorro Corriente",
+        "opening_amount": 0.2,
+        "trea": 0.2,
+        "min_balance": 30.01,
+        "tea": 0.2,
+        "tea_raw": "0.20",
+        "tiers": [],
+        "fee": {
+          "amount": 3.0,
+          "waived_from": 30.01,
+          "raw": "3.00, si el saldo promedio mensual de la cuenta es menor o igual a S/ 30.00",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      },
+      {
+        "entity": "CMAC MAYNAS",
+        "product": "Cuenta Soñada",
+        "opening_amount": 10.0,
+        "trea": 0.5,
+        "min_balance": 50.01,
+        "tea": 0.5,
+        "tea_raw": "Menor e igual a 5,000: 0.50%, De 5,000.01 a 15,000:0.75%,De 15,000.01 a 45,000: 1%; De 45,000.01 a 100,000:1.50%; De 100,000.01 a 500,000:2%",
+        "tiers": [
+          [
+            0.0,
+            0.5
+          ],
+          [
+            5000.01,
+            0.75
+          ],
+          [
+            15000.01,
+            1.0
+          ],
+          [
+            45000.01,
+            1.5
+          ],
+          [
+            100000.01,
+            2.0
+          ]
+        ],
+        "fee": {
+          "amount": 3.0,
+          "waived_from": null,
+          "raw": "3.00",
+          "conditional_unparsed": false,
+          "notes": []
+        },
+        "tea_notes": []
+      }
+    ]
+  },
+  "terms": {
+    "consulted_at": "2026-12-14",
+    "items": [
+      {
+        "entity": "ALFIN BANCO",
+        "tea": 1.2,
+        "trea": 1.2,
+        "notes": [
+          "Tasa efectiva anual (TEA) = Tasa de Rendimiento Efectiva Anual (TREA)"
+        ]
+      },
+      {
+        "entity": "BANCO EFECTIVA",
+        "tea": 5.0,
+        "trea": 5.0,
+        "notes": [
+          "Aplica para los depósitos a plazo digitales."
+        ]
+      },
+      {
+        "entity": "BANCO FALABELLA",
+        "tea": 4.0,
+        "trea": 4.0,
+        "notes": []
+      },
+      {
+        "entity": "BANCO GNB",
+        "tea": 1.25,
+        "trea": 1.25,
+        "notes": []
+      },
+      {
+        "entity": "BANCO PICHINCHA",
+        "tea": 3.75,
+        "trea": 3.75,
+        "notes": []
+      },
+      {
+        "entity": "BANCO RIPLEY",
+        "tea": 4.25,
+        "trea": 4.25,
+        "notes": []
+      },
+      {
+        "entity": "BANCOM",
+        "tea": 2.75,
+        "trea": 2.75,
+        "notes": [
+          "Tasa de tarifario aplicable para cuentas nuevas y renovadas en moneda nacional",
+          "Intereses pagados al vencimiento del depósito a plazo",
+          "Tasa efectiva anual es igual a la tasa de rendimiento efectiva anual"
+        ]
+      },
+      {
+        "entity": "BBVA",
+        "tea": 3.5,
+        "trea": 3.5,
+        "notes": []
+      },
+      {
+        "entity": "BN. SANTANDER CONS.",
+        "tea": 2.8,
+        "trea": 2.8,
+        "notes": [
+          "ncluye ITF"
+        ]
+      },
+      {
+        "entity": "COMPARTAMOS BANCO",
+        "tea": 3.3,
+        "trea": 3.3,
+        "notes": [
+          "no incluye cobro de ITF"
+        ]
+      },
+      {
+        "entity": "INTERBANK",
+        "tea": 0.5,
+        "trea": 0.5,
+        "notes": []
+      },
+      {
+        "entity": "MIBANCO",
+        "tea": 1.15,
+        "trea": 1.15,
+        "notes": [
+          "Tasas aplicables para renovaciones automáticas de depósitos en moneda nacional.",
+          "Monto total sin descuento de ITF."
+        ]
+      },
+      {
+        "entity": "SCOTIABANK PERU",
+        "tea": 1.0,
+        "trea": 1.0,
+        "notes": [
+          "No se considera ITF"
+        ]
+      },
+      {
+        "entity": "FINANC. PROEMPRESA",
+        "tea": 1.8,
+        "trea": 1.8,
+        "notes": [
+          "TEA aplicable a personas naturales",
+          "No incluye ITF"
+        ]
+      },
+      {
+        "entity": "FINANCIERA CONFIANZA",
+        "tea": 3.5,
+        "trea": 3.5,
+        "notes": [
+          "No incluye ITF"
+        ]
+      },
+      {
+        "entity": "FINANCIERA QAPAQ",
+        "tea": 3.5,
+        "trea": 3.5,
+        "notes": [
+          "Tasa de interés compensatorio efectiva anual, fija y aplicable para un año de 360 días.",
+          "Interés al vencimiento, con capitalización diaria de interés.",
+          "Monto a retirar no inlcuye ITF",
+          "La Tasa de Rendimiento Efectiva Anual (TREA) de este periodo es igual a la Tasa Efectiva Anual (TEA). Pago de interés al vencimiento"
+        ]
+      },
+      {
+        "entity": "FINANCIERA SURGIR",
+        "tea": 2.8,
+        "trea": 2.8,
+        "notes": []
+      },
+      {
+        "entity": "INFINANCE XP S.A.",
+        "tea": 5.5,
+        "trea": 5.5,
+        "notes": [
+          "Aplica solo para persona natural",
+          "No incluye ITF"
+        ]
+      },
+      {
+        "entity": "CMAC AREQUIPA",
+        "tea": 1.7,
+        "trea": 1.7,
+        "notes": [
+          "TEA máxima aplicable a personas naturales. TEA mínima 1.30%",
+          "Monto máximo. Monto mínimo S/130.00",
+          "Monto máximo. Monto mínimo S/10,130.00",
+          "TREA máxima. TREA mínima según producto 1.30%"
+        ]
+      },
+      {
+        "entity": "CMAC CUSCO",
+        "tea": 2.6,
+        "trea": 2.6,
+        "notes": []
+      },
+      {
+        "entity": "CMAC DEL SANTA",
+        "tea": 2.6,
+        "trea": 2.6,
+        "notes": []
+      },
+      {
+        "entity": "CMAC HUANCAYO",
+        "tea": 2.85,
+        "trea": 2.85,
+        "notes": [
+          "Para aperturas en ventanilla. tasa sin campaña.",
+          "Monto total sin descuento de ITF"
+        ]
+      },
+      {
+        "entity": "CMAC ICA",
+        "tea": 3.0,
+        "trea": 3.0,
+        "notes": [
+          "Interés al final del plazo, con retiro de interés mensual, considerando el 05/06/2020 como fecha de apertura.",
+          "No incluye ITF"
+        ]
+      },
+      {
+        "entity": "CMAC MAYNAS",
+        "tea": 1.75,
+        "trea": 1.75,
+        "notes": [
+          "No incluye ITF."
+        ]
+      },
+      {
+        "entity": "CMAC PIURA",
+        "tea": 3.0,
+        "trea": 3.0,
+        "notes": [
+          "Interés al vencimiento, con capitalización diaria de intereses.",
+          "Falta descontar ITF 0.005%"
+        ]
+      },
+      {
+        "entity": "CMAC TRUJILLO",
+        "tea": 3.55,
+        "trea": 3.55,
+        "notes": [
+          "TEA aplicable a persona natural",
+          "Monto a retirar sin ITF."
+        ]
+      },
+      {
+        "entity": "CMCP LIMA",
+        "tea": 3.4,
+        "trea": 3.4,
+        "notes": [
+          "No incluye el ITF."
+        ]
+      },
+      {
+        "entity": "CRAC CENCOSUD SCOTIA",
+        "tea": 4.0,
+        "trea": 4.0,
+        "notes": []
+      },
+      {
+        "entity": "CRAC LOS ANDES",
+        "tea": 4.0,
+        "trea": 4.0,
+        "notes": [
+          "Año base de 365 días",
+          "Calculado en base a un año de 360 días",
+          "No incluye ITF"
+        ]
+      },
+      {
+        "entity": "CRAC PRYMERA",
+        "tea": 1.6,
+        "trea": 1.6,
+        "notes": []
+      }
+    ]
+  }
+}

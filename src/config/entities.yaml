@@ -7,36 +7,42 @@
 entities:
   bcp:
     sbs_name: "Crédito"
+    retasas_name: "BANCO DE CREDITO"   # nombre en el portal Retasas (tarifas registradas)
     name: "Banco de Crédito del Perú"
     short_name: "BCP"
     kind: bank
     url: "https://www.viabcp.com"
   bbva:
     sbs_name: "BBVA"
+    retasas_name: "BBVA"   # nombre en el portal Retasas (tarifas registradas)
     name: "BBVA Perú"
     short_name: "BBVA"
     kind: bank
     url: "https://www.bbva.pe"
   interbank:
     sbs_name: "Interbank"
+    retasas_name: "INTERBANK"   # nombre en el portal Retasas (tarifas registradas)
     name: "Interbank"
     short_name: "Interbank"
     kind: bank
     url: "https://interbank.pe"
   scotiabank:
     sbs_name: "Scotiabank"
+    retasas_name: "SCOTIABANK PERU"   # nombre en el portal Retasas (tarifas registradas)
     name: "Scotiabank Perú"
     short_name: "Scotiabank"
     kind: bank
     url: "https://www.scotiabank.com.pe"
   pichincha:
     sbs_name: "Pichincha"
+    retasas_name: "BANCO PICHINCHA"   # nombre en el portal Retasas (tarifas registradas)
     name: "Banco Pichincha"
     short_name: "Pichincha"
     kind: bank
     url: "https://www.pichincha.pe"
   ripley:
     sbs_name: "Ripley"
+    retasas_name: "BANCO RIPLEY"   # nombre en el portal Retasas (tarifas registradas)
     name: "Banco Ripley"
     short_name: "Ripley"
     kind: bank
@@ -47,18 +53,21 @@ entities:
   # con su `sbs_name` exacto ("CMAC ...") y su sitio oficial verificado.
   huancayo:
     sbs_name: "CMAC Huancayo"
+    retasas_name: "CMAC HUANCAYO"   # nombre en el portal Retasas (tarifas registradas)
     name: "Caja Huancayo"
     short_name: "Caja Huancayo"
     kind: caja
     url: "https://www.cajahuancayo.com.pe"
   arequipa:
     sbs_name: "CMAC Arequipa"
+    retasas_name: "CMAC AREQUIPA"   # nombre en el portal Retasas (tarifas registradas)
     name: "Caja Arequipa"
     short_name: "Caja Arequipa"
     kind: caja
     url: "https://www.cajaarequipa.pe"
   piura:
     sbs_name: "CMAC Piura"
+    retasas_name: "CMAC PIURA"   # nombre en el portal Retasas (tarifas registradas)
     name: "Caja Piura"
     short_name: "Caja Piura"
     kind: caja

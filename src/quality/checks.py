@@ -87,6 +87,43 @@ def check_passive(passive, previous_passive, collected_at):
     return errors, warnings
 
 
+def check_retasas(staged, previous, collected_at, entities_cfg=None):
+    """Tarifas registradas (Retasas). staged = {"accounts": {"consulted_at", "items"}, "terms": {...}}."""
+    from datetime import date
+
+    errors, warnings = [], []
+    for key, label in (("accounts", "cuentas de ahorro"), ("terms", "depósitos a plazo")):
+        block = (staged or {}).get(key)
+        if not block:
+            continue
+        items = block["items"]
+        if not items:
+            errors.append(f"[retasas] La tabla de {label} no trajo filas.")
+            continue
+        absurd = [i["entity"] for i in items if i.get("tea") is not None and not 0 <= i["tea"] <= MAX_PASSIVE_TEA]
+        if absurd:
+            errors.append(f"[retasas] TEA fuera de 0-{MAX_PASSIVE_TEA:g} % en {label}: {', '.join(absurd)}.")
+        before = ((previous or {}).get(key) or {}).get("items")
+        if before and len(items) < len(before) * (1 - MAX_RECORD_DROP):
+            errors.append(f"[retasas] Las filas de {label} cayeron de {len(before)} a {len(items)}.")
+        age = (date.fromisoformat(collected_at) - date.fromisoformat(block["consulted_at"])).days
+        if age > 90:
+            errors.append(f"[retasas] Los datos de {label} tienen {age} días: la lectura lleva tiempo fallando.")
+        elif age > 30:
+            warnings.append(f"[retasas] Los datos de {label} tienen {age} días de antigüedad.")
+        if key == "accounts":
+            odd = [i["entity"] for i in items if i["fee"]["conditional_unparsed"]]
+            if odd:
+                warnings.append(f"[retasas] Comisión con condición sin interpretar (se cobra siempre): {', '.join(odd)}.")
+        if entities_cfg:
+            names = {i["entity"].strip().upper() for i in items}
+            missing = [e["short_name"] for e in entities_cfg.values()
+                       if e.get("retasas_name") and e["retasas_name"].strip().upper() not in names]
+            if missing:
+                warnings.append(f"[retasas] Sin tarifa registrada de {label} para: {', '.join(missing)} (usan el promedio).")
+    return errors, warnings
+
+
 def check_catalog(catalog, previous_catalog):
     errors, warnings = [], []
 
@@ -110,11 +147,12 @@ def check_catalog(catalog, previous_catalog):
 
     if previous_catalog and previous_catalog.get("savings") and not catalog["savings"]:
         errors.append("El catálogo anterior tenía ahorros y el nuevo no: ¿falló la lectura de tasas pasivas?")
-    unverified_sv = [p for p in catalog["savings"] if not p["source"]["verifiedAt"]]
-    if unverified_sv:
+    averages = [p for p in catalog["savings"] if p.get("rateBasis") != "published_tariff"]
+    tariffs = len(catalog["savings"]) - len(averages)
+    if catalog["savings"]:
         warnings.append(
-            f"{len(unverified_sv)} de {len(catalog['savings'])} productos de ahorro tienen los términos "
-            "sin verificar (verifiedAt = null)."
+            f"Ahorros: {tariffs} con tarifa registrada en la SBS y {len(averages)} con promedio de la SBS; "
+            "ninguno está verificado contra el sitio de la entidad."
         )
 
     for p in catalog["credits"]:

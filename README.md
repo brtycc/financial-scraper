@@ -45,6 +45,35 @@ Para probar sin red: `python -m src.main --from-file data/processed/sbs_active_r
 --passive-banks bancos.html --passive-cajas cajas.html`. Los HTML de ejemplo están
 en `tests/fixtures/`.
 
+## Tarifas registradas (portal Retasas de la SBS) — la fuente preferida para ahorros en soles
+
+Los promedios de las tasas pasivas **no sirven para decidir una cuenta**: mezclan todas las
+cuentas del banco (Ripley: 0.11 % de promedio frente a 4.5 % de su cuenta Ahorro Plus).
+Por eso, para soles, se usan las tarifas que cada entidad registra en la SBS
+(`/download/TipoTasa/files/`):
+
+- `00049_2_15`: la cuenta de ahorro con cobro de mantenimiento **que más clientes tiene**
+  (por entidad). Trae monto de apertura, saldo mínimo para rendir, TEA (a veces por tramos
+  de saldo) y comisión. Se publica el tramo del saldo mínimo (la tasa más baja que ya rinde);
+  los demás tramos se informan en las condiciones.
+- `00091_2_15`: depósito a plazo de S/ 10,000 a 360 días (producto de exactamente 12 meses).
+
+Detalles que importan:
+- **La fecha "Actualizado al" de esos archivos es la de hoy del navegador, no la del dato.**
+  Se guarda la fecha de consulta (`source.collectedAt`) y así se etiqueta.
+- La comisión viene en texto ("S/ 8 para saldos menores a S/ 500") o en una nota al pie; se
+  convierte a `monthlyFee` + `feeWaivedFrom` (saldo desde el cual no se cobra). Si no se
+  entiende la condición, se cobra siempre y se avisa.
+- La TREA puede ser negativa (incluye comisiones sobre un saldo de ejemplo): nunca se usa
+  como tasa; se usa la TEA.
+- Solo cubre la cuenta **con** cobro de mantenimiento (faltan Caja Huancayo y Caja Piura,
+  que usan el promedio) y solo soles. Los archivos están en cp1252, no UTF-8.
+- Si la lectura falla se reutilizan los datos guardados con su fecha original
+  (`data/processed/sbs_retasas.json`); a los 90 días el proceso falla.
+
+Sin red: `--retasas-accounts tests/fixtures/sbs_retasas_ahorros_pen.htm
+--retasas-terms tests/fixtures/sbs_retasas_plazo_pen.htm`.
+
 ## Uso
 
 ```sh
@@ -90,6 +119,7 @@ VITE_CATALOG_API_URL=https://<usuario>.github.io/<repo>/api/v1
 
 ## Pendiente (fases siguientes)
 
+- Cuentas de ahorro SIN cobro de mantenimiento y tablas en dólares de Retasas.
 - Cajas en créditos (la página activa `tip=C` existe) y financieras (`tip=F`).
 - Más cajas: solo están Huancayo, Arequipa y Piura (las de la app).
 - Categorías sin equivalente en la SBS (`improvement`, `agreement`, `other`).

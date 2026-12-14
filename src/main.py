@@ -22,6 +22,8 @@ def main(argv=None) -> int:
     parser.add_argument("--force", action="store_true", help="publica aunque haya errores")
     parser.add_argument("--passive-banks", type=Path, help="HTML guardado de tasas pasivas (bancos)")
     parser.add_argument("--passive-cajas", type=Path, help="HTML guardado de tasas pasivas (cajas)")
+    parser.add_argument("--retasas-accounts", type=Path, help="HTML guardado de Retasas (cuentas de ahorro)")
+    parser.add_argument("--retasas-terms", type=Path, help="HTML guardado de Retasas (depósitos a plazo)")
     args = parser.parse_args(argv)
 
     return run(
@@ -31,6 +33,8 @@ def main(argv=None) -> int:
             force=args.force,
             passive_banks=args.passive_banks,
             passive_cajas=args.passive_cajas,
+            retasas_accounts=args.retasas_accounts,
+            retasas_terms=args.retasas_terms,
         )
     )
 

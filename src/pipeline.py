@@ -8,14 +8,14 @@ from pathlib import Path
 from typing import Optional
 
 from src.analytics.statistics import generate_sbs_summary
-from src.collectors import sbs_active, sbs_passive
+from src.collectors import sbs_active, sbs_passive, sbs_retasas
 from src.config import load_entities, load_products, load_savings
 from src.mapping.to_catalog import build_catalog
 from src.mapping.to_savings import build_savings
 from src.models.catalog import validate_catalog
 from src.processors.normalizer import normalize_sbs_records
 from src.publish.exporter import export_json
-from src.quality.checks import check_catalog, check_passive, check_staging
+from src.quality.checks import check_catalog, check_passive, check_retasas, check_staging
 from src.utils.dates import to_iso_date
 from src.validators.catalog import validate_sbs_records
 
@@ -24,6 +24,7 @@ STATS_PATH = Path("data/catalog/sbs_statistics.json")
 CATALOG_PATH = Path("data/catalog/catalog.json")
 RAW_PATH = Path("data/raw/sbs_active_latest.html.gz")
 PASSIVE_STAGING_PATH = Path("data/processed/sbs_passive_rates.json")
+RETASAS_STAGING_PATH = Path("data/processed/sbs_retasas.json")
 
 
 @dataclass
@@ -34,6 +35,8 @@ class RunOptions:
     collected_at: Optional[str] = None # fecha de corrida (ISO); por defecto hoy UTC
     passive_banks: Optional[Path] = None  # HTML guardado de tasas pasivas (bancos)
     passive_cajas: Optional[Path] = None  # HTML guardado de tasas pasivas (cajas)
+    retasas_accounts: Optional[Path] = None  # HTML guardado de Retasas: cuentas de ahorro
+    retasas_terms: Optional[Path] = None     # HTML guardado de Retasas: depósitos a plazo
 
 
 def _load_json(path: Path):
@@ -93,6 +96,44 @@ def _collect_passive(options: RunOptions, previous=None):
     return passive, raws, warnings
 
 
+_RETASAS_PARSERS = {"accounts": sbs_retasas.parse_accounts, "terms": sbs_retasas.parse_terms}
+
+
+def _collect_retasas(options: RunOptions, collected_at: str, previous=None):
+    """Tarifas registradas -> (staged, html crudo, advertencias).
+
+    staged = {"accounts": {"consulted_at", "items"}, "terms": {...}}. Misma prioridad que las
+    pasivas: HTML guardado > staging previo (con --from-file) > SBS en vivo con respaldo.
+    """
+    files = {"accounts": options.retasas_accounts, "terms": options.retasas_terms}
+    if any(files.values()):
+        return {
+            key: {"consulted_at": collected_at,
+                  "items": _RETASAS_PARSERS[key](sbs_retasas.decode(Path(path).read_bytes()))}
+            for key, path in files.items() if path
+        }, {}, []
+    if options.from_file:
+        return (_load_json(RETASAS_STAGING_PATH) or {}), {}, []
+
+    staged, raws, warnings = {}, {}, []
+    for key, url in sbs_retasas.SOURCES.items():
+        print(f"Conectando con la SBS (tarifas registradas, {key})...")
+        try:
+            raws[key] = sbs_retasas.fetch_html(url)
+            staged[key] = {"consulted_at": collected_at, "items": _RETASAS_PARSERS[key](raws[key])}
+        except Exception as exc:
+            raws.pop(key, None)
+            if previous and key in previous:
+                staged[key] = previous[key]
+                warnings.append(
+                    f"[retasas:{key}] No se pudo leer la SBS ({type(exc).__name__}: {exc}). "
+                    f"Se reutilizan los datos consultados el {previous[key]['consulted_at']}."
+                )
+            else:
+                raise
+    return staged, raws, warnings
+
+
 def _report(title, items):
     if items:
         print(f"\n{title}")
@@ -126,7 +167,19 @@ def run(options: RunOptions) -> int:
     warnings += passive_notes + p_warnings
 
     entities_cfg = load_entities()
-    savings = build_savings(passive, collected_at, entities_cfg, load_savings())
+    previous_retasas = _load_json(RETASAS_STAGING_PATH)
+    retasas, retasas_raws, retasas_notes = _collect_retasas(options, collected_at, previous_retasas)
+    for key, block in retasas.items():
+        print(f"Tarifas registradas [{key}]: {len(block['items'])} filas (consultadas el {block['consulted_at']})")
+    r_errors, r_warnings = check_retasas(retasas, previous_retasas, collected_at, entities_cfg)
+    errors += r_errors
+    warnings += retasas_notes + r_warnings
+    retasas_for_mapping = {
+        "accounts": retasas.get("accounts", {}).get("items", []),
+        "terms": retasas.get("terms", {}).get("items", []),
+        "dates": {k: v["consulted_at"] for k, v in retasas.items()},
+    }
+    savings = build_savings(passive, collected_at, entities_cfg, load_savings(), retasas_for_mapping)
     savings_meta = {key: report["period"]["as_of"] for key, report in passive.items()} or None
     catalog = build_catalog(
         records, report_date, collected_at, entities_cfg, load_products(), savings, savings_meta
@@ -162,6 +215,11 @@ def run(options: RunOptions) -> int:
     for key, raw in passive_raws.items():
         path = RAW_PATH.with_name(f"sbs_passive_{key}_latest.html.gz")
         path.write_bytes(gzip.compress(raw.encode("utf-8")))
+    for key, raw in retasas_raws.items():
+        path = RAW_PATH.with_name(f"sbs_retasas_{key}_latest.html.gz")
+        path.write_bytes(gzip.compress(raw.encode("utf-8")))
+    if retasas:
+        export_json(retasas, RETASAS_STAGING_PATH)
     if passive:
         export_json(passive, PASSIVE_STAGING_PATH)
     export_json(

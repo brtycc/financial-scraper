@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from src.models.catalog import validate_catalog
-from src.quality.checks import check_catalog, check_passive, check_staging
+from src.quality.checks import check_catalog, check_passive, check_retasas, check_staging
 
 
 def rec(entity, rate, credit_type="X"):
@@ -72,6 +72,28 @@ class QualityTest(unittest.TestCase):
     def test_very_stale_passive_data_is_error(self):
         errors, _ = check_passive(self._passive([1.0], "30_dias_utiles", "2026-09-01"), None, "2026-12-14")
         self.assertTrue(any("lleva tiempo fallando" in e for e in errors))
+
+    def _retasas(self, teas, consulted="2026-12-14", unparsed=False):
+        items = [{"entity": f"E{i}", "tea": t, "fee": {"conditional_unparsed": unparsed}} for i, t in enumerate(teas)]
+        return {"accounts": {"consulted_at": consulted, "items": items}}
+
+    def test_retasas_absurd_rate_is_error(self):
+        errors, _ = check_retasas(self._retasas([1.0, 99.0]), None, "2026-12-14")
+        self.assertTrue(any("fuera de 0-" in e for e in errors))
+
+    def test_retasas_row_drop_is_error(self):
+        errors, _ = check_retasas(self._retasas([1.0] * 3), self._retasas([1.0] * 10), "2026-12-14")
+        self.assertTrue(any("cayeron" in e for e in errors))
+
+    def test_retasas_staleness_warns_then_fails(self):
+        _, warn = check_retasas(self._retasas([1.0], "2026-11-01"), None, "2026-12-14")   # 43 días
+        self.assertTrue(any("antigüedad" in w for w in warn))
+        errors, _ = check_retasas(self._retasas([1.0], "2026-08-01"), None, "2026-12-14")  # 135 días
+        self.assertTrue(any("lleva tiempo fallando" in e for e in errors))
+
+    def test_retasas_unparsed_fee_is_reported(self):
+        _, warn = check_retasas(self._retasas([1.0], unparsed=True), None, "2026-12-14")
+        self.assertTrue(any("sin interpretar" in w for w in warn))
 
     def test_losing_savings_is_error(self):
         previous = {"credits": [1], "savings": [1, 2]}

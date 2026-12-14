@@ -131,6 +131,9 @@ def _check_savings(p, where, errors):
         errors.append(f"{where}: capitalization inválida")
     if p.get("liquidity") not in LIQUIDITIES:
         errors.append(f"{where}: liquidity inválida")
+    waived = p.get("feeWaivedFrom")
+    if waived is not None and (not _num(waived) or waived < 0):
+        errors.append(f"{where}: feeWaivedFrom inválido")
     if not isinstance(p.get("renewable"), bool):
         errors.append(f"{where}: renewable debe ser booleano")
 

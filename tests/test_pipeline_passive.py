@@ -3,7 +3,7 @@ from pathlib import Path
 from unittest import mock
 
 from src import pipeline
-from src.collectors import sbs_passive
+from src.collectors import sbs_passive, sbs_retasas
 from src.pipeline import RunOptions
 
 FIX = Path(__file__).parent / "fixtures"
@@ -35,6 +35,30 @@ class PassiveFallbackTest(unittest.TestCase):
         with mock.patch.object(sbs_passive, "fetch_html", side_effect=self._fetch):
             with self.assertRaises(ConnectionError):
                 pipeline._collect_passive(RunOptions(), None)
+
+
+class RetasasFallbackTest(unittest.TestCase):
+    def test_failed_read_reuses_previous_data_with_its_own_date(self):
+        previous = {"accounts": {"consulted_at": "2026-12-01", "items": [{"entity": "X"}]},
+                    "terms": {"consulted_at": "2026-12-01", "items": [{"entity": "X"}]}}
+        terms_html = sbs_retasas.decode((FIX / "sbs_retasas_plazo_pen.htm").read_bytes())
+
+        def fetch(url):
+            if url.endswith("00091_2_15.htm"):
+                return terms_html
+            raise ConnectionError("bloqueado")
+
+        with mock.patch.object(sbs_retasas, "fetch_html", side_effect=fetch):
+            staged, raws, warnings = pipeline._collect_retasas(RunOptions(), "2026-12-14", previous)
+        self.assertEqual(staged["accounts"]["consulted_at"], "2026-12-01")   # conserva SU fecha
+        self.assertEqual(staged["terms"]["consulted_at"], "2026-12-14")
+        self.assertEqual(set(raws), {"terms"})
+        self.assertTrue(any("accounts" in w and "2026-12-01" in w for w in warnings))
+
+    def test_failure_without_previous_data_raises(self):
+        with mock.patch.object(sbs_retasas, "fetch_html", side_effect=ConnectionError("x")):
+            with self.assertRaises(ConnectionError):
+                pipeline._collect_retasas(RunOptions(), "2026-12-14", None)
 
 
 if __name__ == "__main__":
