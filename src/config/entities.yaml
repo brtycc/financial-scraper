@@ -1,4 +1,5 @@
 # Equivalencia entre los nombres de la SBS y los ids de la app.
+# `scopes` (opcional): qué productos se publican de la entidad. Por defecto ["credits", "savings"].
 # Solo se publican las entidades que tengan al menos un producto.
 # `sbs_name` debe coincidir EXACTAMENTE con el encabezado de columna de la SBS.
 #
@@ -72,3 +73,24 @@ entities:
     short_name: "Caja Piura"
     kind: caja
     url: "https://www.cajapiura.pe"
+
+  # Entidades agregadas SOLO para ahorros (tasas de ahorro destacadas en la tabla de la SBS).
+  # Para publicar también sus créditos, quita `scopes` (o añade "credits").
+  falabella:
+    sbs_name: "Falabella"
+    retasas_name: "BANCO FALABELLA"
+    name: "Banco Falabella"
+    short_name: "Falabella"
+    kind: bank
+    url: "https://www.bancofalabella.pe"   # dominio visto en un enlace de prensa: ábrelo y confírmalo
+    scopes: ["savings"]
+  compartamos:
+    sbs_name: "Compartamos"
+    retasas_name: "COMPARTAMOS BANCO"
+    name: "Compartamos Banco"
+    short_name: "Compartamos"
+    kind: bank
+    url: "https://www.compartamos.com.pe"   # verificado en sus documentos oficiales
+    scopes: ["savings"]
+  # PENDIENTE: Santander Consumer (sbs_name "Santander Cons. Bank", retasas_name "BN. SANTANDER CONS.")
+  # y financieras como Surgir (la app solo conoce "bank" y "caja"): falta URL oficial verificada.

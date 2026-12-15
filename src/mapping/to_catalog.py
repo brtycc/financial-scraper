@@ -47,6 +47,8 @@ def build_catalog(
 
     for type_key, spec in products_cfg["product_types"].items():
         for entity_id, entity in entities_cfg.items():
+            if "credits" not in entity.get("scopes", ["credits", "savings"]):
+                continue
             for sbs_currency, currency in CURRENCY_MAP.items():
                 rate = rates.get(
                     (

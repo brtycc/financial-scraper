@@ -107,6 +107,8 @@ class PublishedTariffTest(unittest.TestCase):
         p = self.by_id["ripley-ahorro"]
         self.assertEqual((p["tea"], p["rateBasis"]), (4.5, "published_tariff"))
         self.assertIn("Ahorro Plus", p["name"])
+        # El rótulo aclara que es LA cuenta con más clientes, no "la tasa del banco".
+        self.assertIn("más usada", p["name"])
         self.assertEqual((p["minAmount"], p["minBalance"]), (500.0, 500.0))
         self.assertEqual((p["monthlyFee"], p["feeWaivedFrom"]), (8.0, 500.0))
         # ...pero en dólares no hay tarifa registrada: sigue el promedio.
@@ -152,6 +154,20 @@ class PublishedTariffTest(unittest.TestCase):
         old = dict(RETASAS, dates={"accounts": "2026-10-01", "terms": "2026-10-01"})
         p = {x["id"]: x for x in build(retasas=old)}["ripley-ahorro"]
         self.assertEqual(p["source"]["collectedAt"], "2026-10-01")
+
+    def test_savings_only_entities_get_accounts_but_no_credits(self):
+        # Falabella y Compartamos: entre las mejores tasas de ahorro de la SBS.
+        self.assertEqual((self.by_id["falabella-ahorro"]["tea"], self.by_id["falabella-ahorro"]["rateBasis"]), (3.75, "published_tariff"))
+        self.assertEqual(self.by_id["compartamos-ahorro"]["tea"], 4.0)
+        self.assertEqual(self.by_id["falabella-plazo-360"]["tea"], 4.0)
+        self.assertEqual(self.by_id["compartamos-plazo-360"]["tea"], 3.3)
+        records = [  # un crédito de Falabella en la SBS: no debe publicarse (scopes = solo ahorros)
+            {"currency": "PEN", "category": "Consumo", "row_label": "x", "entity": "Falabella", "is_average": False,
+             "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días", "annual_rate_percent": 30.0},
+        ]
+        catalog = build_catalog(records, "2026-12-11", "2026-12-14", load_entities(), load_products(), build(retasas=RETASAS))
+        self.assertEqual([p for p in catalog["credits"] if p["entityId"] == "falabella"], [])
+        self.assertIn("falabella", {e["id"] for e in catalog["entities"]})
 
     def test_contract(self):
         catalog = build_catalog([], "2026-12-11", "2026-12-14", load_entities(), load_products(), build(retasas=RETASAS))

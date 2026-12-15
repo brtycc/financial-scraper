@@ -120,7 +120,7 @@ def _published_account(entity_id, entity, acc, collected_at, savings_cfg, overri
         conditions.append("La capitalización de intereses y otras condiciones no están verificadas con la entidad.")
 
     product = _base(
-        product_id, entity_id, f"Cuenta de ahorro ({acc['product']})", "PEN", acc["tea"],
+        product_id, entity_id, f"Cuenta de ahorro más usada ({acc['product']})", "PEN", acc["tea"],
         [ov.get("amount_range", [acc["opening_amount"] or 0])[0], tpl["amount_range"]["PEN"][1]],
         tpl["month_range"], conditions,
         {"url": PORTAL_URL, "publishedAt": collected_at, "collectedAt": collected_at,
@@ -176,6 +176,8 @@ def build_savings(passive, collected_at, entities_cfg, savings_cfg, retasas=None
     dates = (retasas or {}).get("dates", {})   # fecha en que se leyó cada tabla (puede ser anterior a hoy)
 
     for entity_id, entity in entities_cfg.items():
+        if "savings" not in entity.get("scopes", ["credits", "savings"]):
+            continue
         source_key = KIND_TO_SOURCE.get(entity["kind"])
         report = (passive or {}).get(source_key)
         rates = _rates(report["records"]) if report else {}
