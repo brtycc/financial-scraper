@@ -2,7 +2,7 @@
   "version": 1,
   "meta": {
     "reportDate": "2026-12-14",
-    "collectedAt": "2026-12-14",
+    "collectedAt": "2026-12-15",
     "source": "SBS",
     "savings": {
       "banks": "2026-12-14",
@@ -72,6 +72,20 @@
       "shortName": "Caja Piura",
       "kind": "caja",
       "url": "https://www.cajapiura.pe"
+    },
+    {
+      "id": "falabella",
+      "name": "Banco Falabella",
+      "shortName": "Falabella",
+      "kind": "bank",
+      "url": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "compartamos",
+      "name": "Compartamos Banco",
+      "shortName": "Compartamos",
+      "kind": "bank",
+      "url": "https://www.compartamos.com.pe"
     }
   ],
   "credits": [
@@ -92,7 +106,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -123,7 +137,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -155,7 +169,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -187,7 +201,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -218,7 +232,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -249,7 +263,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -280,7 +294,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -311,7 +325,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -342,7 +356,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -373,7 +387,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -405,7 +419,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -437,7 +451,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -468,7 +482,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -499,7 +513,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -530,7 +544,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -561,7 +575,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -592,7 +606,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -623,7 +637,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -655,7 +669,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -687,7 +701,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -718,7 +732,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -749,7 +763,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -780,7 +794,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -812,7 +826,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -843,7 +857,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -875,7 +889,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -906,7 +920,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -937,7 +951,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -968,7 +982,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1000,7 +1014,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1031,7 +1045,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1062,7 +1076,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1093,7 +1107,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1124,7 +1138,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1143,7 +1157,7 @@
     {
       "id": "arequipa-ahorro",
       "entityId": "arequipa",
-      "name": "Cuenta de ahorro (Ahorro Rentable)",
+      "name": "Cuenta de ahorro más usada (Ahorro Rentable)",
       "currency": "PEN",
       "tea": 0.3,
       "minAmount": 0,
@@ -1151,15 +1165,15 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: tarifa de la cuenta «Ahorro Rentable», la de mayor número de clientes de Caja Arequipa, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Tasa: tarifa de la cuenta «Ahorro Rentable», la de mayor número de clientes de Caja Arequipa, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
         "Solo rinde intereses con un saldo desde S/ 100.",
         "Comisión de mantenimiento: S/ 3 al mes.",
         "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1195,7 +1209,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1231,7 +1245,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1267,7 +1281,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1303,7 +1317,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1339,7 +1353,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1369,7 +1383,7 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por Caja Arequipa en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por Caja Arequipa en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Nota de la entidad: TEA máxima aplicable a personas naturales. TEA mínima 1.30%",
         "Nota de la entidad: Monto máximo. Monto mínimo S/130.00",
         "Nota de la entidad: Monto máximo. Monto mínimo S/10,130.00",
@@ -1377,8 +1391,8 @@
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1414,7 +1428,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1450,7 +1464,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1486,7 +1500,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1522,7 +1536,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1544,7 +1558,7 @@
     {
       "id": "bbva-ahorro",
       "entityId": "bbva",
-      "name": "Cuenta de ahorro (Cuenta Ganadora)",
+      "name": "Cuenta de ahorro más usada (Cuenta Ganadora)",
       "currency": "PEN",
       "tea": 0.0,
       "minAmount": 0,
@@ -1552,15 +1566,15 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: tarifa de la cuenta «Cuenta Ganadora», la de mayor número de clientes de BBVA, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Tasa: tarifa de la cuenta «Cuenta Ganadora», la de mayor número de clientes de BBVA, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
         "Solo rinde intereses con un saldo desde S/ 1,500.",
         "Comisión de mantenimiento: S/ 8 al mes si el saldo promedio es menor a S/ 1,500; con saldo desde ese monto no se cobra.",
         "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1596,7 +1610,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1632,7 +1646,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1668,7 +1682,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1704,7 +1718,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1740,7 +1754,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1770,13 +1784,13 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por BBVA en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por BBVA en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1812,7 +1826,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1848,7 +1862,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1884,7 +1898,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1920,7 +1934,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1956,7 +1970,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -1992,7 +2006,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2014,7 +2028,7 @@
     {
       "id": "bcp-ahorro",
       "entityId": "bcp",
-      "name": "Cuenta de ahorro (Cuenta Premio)",
+      "name": "Cuenta de ahorro más usada (Cuenta Premio)",
       "currency": "PEN",
       "tea": 0.25,
       "minAmount": 0,
@@ -2022,7 +2036,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: tarifa de la cuenta «Cuenta Premio», la de mayor número de clientes de BCP, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Tasa: tarifa de la cuenta «Cuenta Premio», la de mayor número de clientes de BCP, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
         "La tasa depende del saldo (desde S/ 0: 0 %; desde S/ 1,500: 0.25 %; desde S/ 10,000: 0.5 %; desde S/ 50,000: 0.75 %; desde S/ 150,000: 1 %). Se muestra la del tramo de S/ 1,500, la más baja que ya rinde: con saldos mayores puede ser más alta.",
         "Solo rinde intereses con un saldo desde S/ 1,500.",
         "Comisión de mantenimiento: S/ 10 al mes si el saldo promedio es menor a S/ 1,000; con saldo desde ese monto no se cobra.",
@@ -2030,8 +2044,8 @@
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2067,7 +2081,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2103,7 +2117,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2139,7 +2153,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2175,7 +2189,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2211,7 +2225,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2247,7 +2261,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2283,7 +2297,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2319,7 +2333,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2355,7 +2369,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2391,7 +2405,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2427,7 +2441,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2447,6 +2461,804 @@
       "productUrl": "https://www.viabcp.com"
     },
     {
+      "id": "compartamos-ahorro",
+      "entityId": "compartamos",
+      "name": "Cuenta de ahorro más usada (Cuenta de Ahorro WOW)",
+      "currency": "PEN",
+      "tea": 4.0,
+      "minAmount": 0,
+      "maxAmount": 10000000,
+      "minMonths": 1,
+      "maxMonths": 360,
+      "conditions": [
+        "Tasa: tarifa de la cuenta «Cuenta de Ahorro WOW», la de mayor número de clientes de Compartamos, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 300.",
+        "Comisión de mantenimiento: S/ 6 al mes si el saldo promedio es menor a S/ 300; con saldo desde ese monto no se cobra.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "account",
+      "monthlyFee": 6.0,
+      "minBalance": 300.0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "monthly",
+      "liquidity": "available",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": false,
+      "feeWaivedFrom": 300.0,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-ahorro-usd",
+      "entityId": "compartamos",
+      "name": "Cuenta de ahorro",
+      "currency": "USD",
+      "tea": 0.01,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 1,
+      "maxMonths": 360,
+      "conditions": [
+        "Tasa: promedio de Compartamos para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "account",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "monthly",
+      "liquidity": "available",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": false,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-plazo-181-360",
+      "entityId": "compartamos",
+      "name": "Depósito a plazo (181 a 360 días)",
+      "currency": "PEN",
+      "tea": 5.14,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 7,
+      "maxMonths": 11,
+      "conditions": [
+        "Tasa: promedio de Compartamos para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-plazo-181-360-usd",
+      "entityId": "compartamos",
+      "name": "Depósito a plazo (181 a 360 días)",
+      "currency": "USD",
+      "tea": 0.01,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 7,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de Compartamos para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-plazo-31-90",
+      "entityId": "compartamos",
+      "name": "Depósito a plazo (31 a 90 días)",
+      "currency": "PEN",
+      "tea": 0.53,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 2,
+      "maxMonths": 3,
+      "conditions": [
+        "Tasa: promedio de Compartamos para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-plazo-360",
+      "entityId": "compartamos",
+      "name": "Depósito a plazo (360 días)",
+      "currency": "PEN",
+      "tea": 3.3,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 12,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: tarifa registrada por Compartamos en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Nota de la entidad: no incluye cobro de ITF",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-plazo-91-180",
+      "entityId": "compartamos",
+      "name": "Depósito a plazo (91 a 180 días)",
+      "currency": "PEN",
+      "tea": 4.92,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 4,
+      "maxMonths": 6,
+      "conditions": [
+        "Tasa: promedio de Compartamos para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-plazo-hasta-30",
+      "entityId": "compartamos",
+      "name": "Depósito a plazo (hasta 30 días)",
+      "currency": "PEN",
+      "tea": 0.5,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 1,
+      "maxMonths": 1,
+      "conditions": [
+        "Tasa: promedio de Compartamos para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "compartamos-plazo-mas-360",
+      "entityId": "compartamos",
+      "name": "Depósito a plazo (más de 360 días)",
+      "currency": "PEN",
+      "tea": 5.03,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de Compartamos para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.compartamos.com.pe"
+    },
+    {
+      "id": "falabella-ahorro",
+      "entityId": "falabella",
+      "name": "Cuenta de ahorro más usada (Ahorro Clásico)",
+      "currency": "PEN",
+      "tea": 3.75,
+      "minAmount": 500.0,
+      "maxAmount": 10000000,
+      "minMonths": 1,
+      "maxMonths": 360,
+      "conditions": [
+        "Tasa: tarifa de la cuenta «Ahorro Clásico», la de mayor número de clientes de Falabella, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Solo rinde intereses con un saldo desde S/ 500.",
+        "Monto mínimo de apertura: S/ 500.",
+        "Comisión de mantenimiento: S/ 10 al mes si el saldo promedio es menor a S/ 500; con saldo desde ese monto no se cobra.",
+        "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "account",
+      "monthlyFee": 10.0,
+      "minBalance": 500.0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "monthly",
+      "liquidity": "available",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": false,
+      "feeWaivedFrom": 500.0,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-ahorro-usd",
+      "entityId": "falabella",
+      "name": "Cuenta de ahorro",
+      "currency": "USD",
+      "tea": 1.3,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 1,
+      "maxMonths": 360,
+      "conditions": [
+        "Tasa: promedio de Falabella para las cuentas de ahorro (todos los depositantes) según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "account",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "monthly",
+      "liquidity": "available",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": false,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-181-360",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (181 a 360 días)",
+      "currency": "PEN",
+      "tea": 3.43,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 7,
+      "maxMonths": 11,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-181-360-usd",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (181 a 360 días)",
+      "currency": "USD",
+      "tea": 2.32,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 7,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de 181 a 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-31-90",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (31 a 90 días)",
+      "currency": "PEN",
+      "tea": 0.81,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 2,
+      "maxMonths": 3,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-31-90-usd",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (31 a 90 días)",
+      "currency": "USD",
+      "tea": 2.04,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 2,
+      "maxMonths": 3,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de 31 a 90 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-360",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (360 días)",
+      "currency": "PEN",
+      "tea": 4.0,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 12,
+      "maxMonths": 12,
+      "conditions": [
+        "Tasa: tarifa registrada por Falabella en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "published_tariff",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-91-180",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (91 a 180 días)",
+      "currency": "PEN",
+      "tea": 3.04,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 4,
+      "maxMonths": 6,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-91-180-usd",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (91 a 180 días)",
+      "currency": "USD",
+      "tea": 2.25,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 4,
+      "maxMonths": 6,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de 91 a 180 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-hasta-30",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (hasta 30 días)",
+      "currency": "PEN",
+      "tea": 0.1,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 1,
+      "maxMonths": 1,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-hasta-30-usd",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (hasta 30 días)",
+      "currency": "USD",
+      "tea": 0.1,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 1,
+      "maxMonths": 1,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de hasta 30 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-mas-360",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (más de 360 días)",
+      "currency": "PEN",
+      "tea": 3.84,
+      "minAmount": 1,
+      "maxAmount": 10000000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 10000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
+      "id": "falabella-plazo-mas-360-usd",
+      "entityId": "falabella",
+      "name": "Depósito a plazo (más de 360 días)",
+      "currency": "USD",
+      "tea": 1.92,
+      "minAmount": 1,
+      "maxAmount": 3000000,
+      "minMonths": 13,
+      "maxMonths": 60,
+      "conditions": [
+        "Tasa: promedio de Falabella para los depósitos a plazo de personas naturales de más de 360 días según la SBS (últimos 30 días útiles al 14/12/2026). No es la tarifa publicada por la entidad ni la que te darían: depende del monto, del tipo de cuenta y del cliente.",
+        "Comisión de mantenimiento, saldo mínimo, capitalización y condiciones de retiro anticipado NO están verificados con la entidad."
+      ],
+      "source": {
+        "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
+        "publishedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
+        "verifiedAt": null,
+        "demo": false
+      },
+      "kind": "term",
+      "monthlyFee": 0,
+      "minBalance": 0,
+      "maxRemuneratedBalance": 3000000,
+      "promoTea": null,
+      "promoMonths": 0,
+      "capitalization": "maturity",
+      "liquidity": "restricted",
+      "earlyWithdrawalTea": 0,
+      "earlyPenalty": 0,
+      "renewable": true,
+      "feeWaivedFrom": null,
+      "rateBasis": "sbs_portfolio_average",
+      "productUrl": "https://www.bancofalabella.pe"
+    },
+    {
       "id": "huancayo-ahorro",
       "entityId": "huancayo",
       "name": "Cuenta de ahorro",
@@ -2463,7 +3275,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2499,7 +3311,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2535,7 +3347,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2571,7 +3383,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2607,7 +3419,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2643,7 +3455,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2673,15 +3485,15 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por Caja Huancayo en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por Caja Huancayo en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Nota de la entidad: Para aperturas en ventanilla. tasa sin campaña.",
         "Nota de la entidad: Monto total sin descuento de ITF",
         "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2717,7 +3529,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2753,7 +3565,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2789,7 +3601,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2825,7 +3637,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2861,7 +3673,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2897,7 +3709,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2919,7 +3731,7 @@
     {
       "id": "interbank-ahorro",
       "entityId": "interbank",
-      "name": "Cuenta de ahorro (Cuenta Millonaria)",
+      "name": "Cuenta de ahorro más usada (Cuenta Millonaria)",
       "currency": "PEN",
       "tea": 0.5,
       "minAmount": 1500.0,
@@ -2927,7 +3739,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: tarifa de la cuenta «Cuenta Millonaria», la de mayor número de clientes de Interbank, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Tasa: tarifa de la cuenta «Cuenta Millonaria», la de mayor número de clientes de Interbank, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
         "Solo rinde intereses con un saldo desde S/ 1,500.",
         "Monto mínimo de apertura: S/ 1,500.",
         "Sin comisión de mantenimiento según su tarifa.",
@@ -2935,8 +3747,8 @@
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -2972,7 +3784,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3008,7 +3820,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3044,7 +3856,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3080,7 +3892,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3116,7 +3928,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3146,13 +3958,13 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por Interbank en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por Interbank en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3188,7 +4000,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3224,7 +4036,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3260,7 +4072,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3296,7 +4108,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3332,7 +4144,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3354,7 +4166,7 @@
     {
       "id": "pichincha-ahorro",
       "entityId": "pichincha",
-      "name": "Cuenta de ahorro (Ahorro Simple)",
+      "name": "Cuenta de ahorro más usada (Ahorro Simple)",
       "currency": "PEN",
       "tea": 0.0,
       "minAmount": 0,
@@ -3362,15 +4174,15 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: tarifa de la cuenta «Ahorro Simple», la de mayor número de clientes de Pichincha, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Tasa: tarifa de la cuenta «Ahorro Simple», la de mayor número de clientes de Pichincha, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
         "Solo rinde intereses con un saldo desde S/ 100.",
         "Comisión de mantenimiento: S/ 10 al mes.",
         "La capitalización de intereses y otras condiciones no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3406,7 +4218,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3442,7 +4254,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3478,7 +4290,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3514,7 +4326,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3550,7 +4362,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3580,13 +4392,13 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por Pichincha en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por Pichincha en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3622,7 +4434,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3658,7 +4470,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3694,7 +4506,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3730,7 +4542,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3766,7 +4578,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3802,7 +4614,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3838,7 +4650,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3874,7 +4686,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3904,15 +4716,15 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por Caja Piura en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por Caja Piura en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Nota de la entidad: Interés al vencimiento, con capitalización diaria de intereses.",
         "Nota de la entidad: Falta descontar ITF 0.005%",
         "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3948,7 +4760,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -3984,7 +4796,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4020,7 +4832,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4056,7 +4868,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=C",
         "publishedAt": "2026-10-31",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4078,7 +4890,7 @@
     {
       "id": "ripley-ahorro",
       "entityId": "ripley",
-      "name": "Cuenta de ahorro (Ahorro Plus)",
+      "name": "Cuenta de ahorro más usada (Ahorro Plus)",
       "currency": "PEN",
       "tea": 4.5,
       "minAmount": 500.0,
@@ -4086,7 +4898,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: tarifa de la cuenta «Ahorro Plus», la de mayor número de clientes de Ripley, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Tasa: tarifa de la cuenta «Ahorro Plus», la de mayor número de clientes de Ripley, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
         "Solo rinde intereses con un saldo desde S/ 500.",
         "Monto mínimo de apertura: S/ 500.",
         "Comisión de mantenimiento: S/ 8 al mes si el saldo promedio es menor a S/ 500; con saldo desde ese monto no se cobra.",
@@ -4094,8 +4906,8 @@
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4131,7 +4943,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4167,7 +4979,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4203,7 +5015,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4233,13 +5045,13 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por Ripley en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por Ripley en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4275,7 +5087,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4311,7 +5123,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4347,7 +5159,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4369,7 +5181,7 @@
     {
       "id": "scotiabank-ahorro",
       "entityId": "scotiabank",
-      "name": "Cuenta de ahorro (Cuenta Power)",
+      "name": "Cuenta de ahorro más usada (Cuenta Power)",
       "currency": "PEN",
       "tea": 0.25,
       "minAmount": 0,
@@ -4377,7 +5189,7 @@
       "minMonths": 1,
       "maxMonths": 360,
       "conditions": [
-        "Tasa: tarifa de la cuenta «Cuenta Power», la de mayor número de clientes de Scotiabank, registrada por la entidad en la SBS (consultada el 14/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
+        "Tasa: tarifa de la cuenta «Cuenta Power», la de mayor número de clientes de Scotiabank, registrada por la entidad en la SBS (consultada el 15/12/2026). Otras cuentas de la entidad pueden tener tasas distintas.",
         "Solo rinde intereses con un saldo desde S/ 1,500.",
         "Comisión de mantenimiento: S/ 8 al mes si el saldo promedio es menor a S/ 1,500; con saldo desde ese monto no se cobra.",
         "Nota de la entidad: TEA mínima por un monto de hasta S/. 9,999.00",
@@ -4385,8 +5197,8 @@
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4422,7 +5234,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4458,7 +5270,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4494,7 +5306,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4530,7 +5342,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4566,7 +5378,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4596,14 +5408,14 @@
       "minMonths": 12,
       "maxMonths": 12,
       "conditions": [
-        "Tasa: tarifa registrada por Scotiabank en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 14/12/2026). Otros montos y plazos pueden tener otra tasa.",
+        "Tasa: tarifa registrada por Scotiabank en la SBS para un depósito a plazo de S/ 10,000 a 360 días (consultada el 15/12/2026). Otros montos y plazos pueden tener otra tasa.",
         "Nota de la entidad: No se considera ITF",
         "Condiciones de retiro anticipado y renovación no están verificadas con la entidad."
       ],
       "source": {
         "url": "https://www.sbs.gob.pe/app/retasas/paginas/retasasInicio.aspx",
-        "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "publishedAt": "2026-12-15",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4639,7 +5451,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4675,7 +5487,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4711,7 +5523,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4747,7 +5559,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4783,7 +5595,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
@@ -4819,7 +5631,7 @@
       "source": {
         "url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIPasivaDepositoEmpresa.aspx?tip=B",
         "publishedAt": "2026-12-14",
-        "collectedAt": "2026-12-14",
+        "collectedAt": "2026-12-15",
         "verifiedAt": null,
         "demo": false
       },
