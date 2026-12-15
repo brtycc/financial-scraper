@@ -1,6 +1,6 @@
 {
   "source": "SBS",
-  "report_date": "2026-12-11",
+  "report_date": "2026-12-14",
   "records": [
     {
       "currency": "PEN",
@@ -35,7 +35,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Pichincha",
-      "annual_rate_percent": 5.42,
+      "annual_rate_percent": 5.32,
       "is_average": false
     },
     {
@@ -44,7 +44,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "BIF",
-      "annual_rate_percent": 6.17,
+      "annual_rate_percent": 6.15,
       "is_average": false
     },
     {
@@ -53,7 +53,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 5.83,
+      "annual_rate_percent": 5.92,
       "is_average": false
     },
     {
@@ -71,7 +71,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Interbank",
-      "annual_rate_percent": 6.04,
+      "annual_rate_percent": 6.05,
       "is_average": false
     },
     {
@@ -107,7 +107,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Santander",
-      "annual_rate_percent": 7.95,
+      "annual_rate_percent": 7.91,
       "is_average": false
     },
     {
@@ -125,7 +125,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Alfin",
-      "annual_rate_percent": 9.78,
+      "annual_rate_percent": 10.3,
       "is_average": false
     },
     {
@@ -152,7 +152,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "BCI",
-      "annual_rate_percent": 6.19,
+      "annual_rate_percent": 6.25,
       "is_average": false
     },
     {
@@ -188,7 +188,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Promedio",
-      "annual_rate_percent": 5.44,
+      "annual_rate_percent": 5.47,
       "is_average": true
     },
     {
@@ -197,7 +197,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BBVA",
-      "annual_rate_percent": 5.58,
+      "annual_rate_percent": 5.59,
       "is_average": false
     },
     {
@@ -215,7 +215,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 6.05,
+      "annual_rate_percent": 6.15,
       "is_average": false
     },
     {
@@ -233,7 +233,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 5.5,
+      "annual_rate_percent": 5.33,
       "is_average": false
     },
     {
@@ -242,7 +242,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 5.71,
+      "annual_rate_percent": 5.7,
       "is_average": false
     },
     {
@@ -260,7 +260,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 6.05,
+      "annual_rate_percent": 6.07,
       "is_average": false
     },
     {
@@ -278,7 +278,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "GNB",
-      "annual_rate_percent": 5.95,
+      "annual_rate_percent": 6.35,
       "is_average": false
     },
     {
@@ -296,7 +296,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Santander",
-      "annual_rate_percent": 9.08,
+      "annual_rate_percent": 9.12,
       "is_average": false
     },
     {
@@ -377,7 +377,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 6.01,
+      "annual_rate_percent": 6.05,
       "is_average": true
     },
     {
@@ -386,7 +386,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "BBVA",
-      "annual_rate_percent": 4.93,
+      "annual_rate_percent": 4.94,
       "is_average": false
     },
     {
@@ -404,7 +404,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Crédito",
-      "annual_rate_percent": 4.91,
+      "annual_rate_percent": 4.93,
       "is_average": false
     },
     {
@@ -467,7 +467,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "GNB",
-      "annual_rate_percent": 7.6,
+      "annual_rate_percent": 6.29,
       "is_average": false
     },
     {
@@ -485,7 +485,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Santander",
-      "annual_rate_percent": 7.1,
+      "annual_rate_percent": 7.13,
       "is_average": false
     },
     {
@@ -566,7 +566,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Promedio",
-      "annual_rate_percent": 4.95,
+      "annual_rate_percent": 4.97,
       "is_average": true
     },
     {
@@ -593,7 +593,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.02,
+      "annual_rate_percent": 5.04,
       "is_average": false
     },
     {
@@ -611,7 +611,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BIF",
-      "annual_rate_percent": 5.18,
+      "annual_rate_percent": 5.14,
       "is_average": false
     },
     {
@@ -620,7 +620,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.03,
+      "annual_rate_percent": 6.35,
       "is_average": false
     },
     {
@@ -692,7 +692,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Alfin",
-      "annual_rate_percent": 13.0,
+      "annual_rate_percent": 12.65,
       "is_average": false
     },
     {
@@ -719,7 +719,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BCI",
-      "annual_rate_percent": 5.67,
+      "annual_rate_percent": 5.84,
       "is_average": false
     },
     {
@@ -755,7 +755,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.23,
+      "annual_rate_percent": 5.34,
       "is_average": true
     },
     {
@@ -764,7 +764,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 5.61,
+      "annual_rate_percent": 5.62,
       "is_average": false
     },
     {
@@ -782,7 +782,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.71,
+      "annual_rate_percent": 5.66,
       "is_average": false
     },
     {
@@ -809,7 +809,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.09,
+      "annual_rate_percent": 6.2,
       "is_average": false
     },
     {
@@ -827,7 +827,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Interbank",
-      "annual_rate_percent": 6.09,
+      "annual_rate_percent": 6.13,
       "is_average": false
     },
     {
@@ -845,7 +845,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "GNB",
-      "annual_rate_percent": 6.36,
+      "annual_rate_percent": 6.34,
       "is_average": false
     },
     {
@@ -863,7 +863,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Santander",
-      "annual_rate_percent": 8.54,
+      "annual_rate_percent": 8.55,
       "is_average": false
     },
     {
@@ -908,7 +908,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BCI",
-      "annual_rate_percent": 5.73,
+      "annual_rate_percent": 6.15,
       "is_average": false
     },
     {
@@ -944,7 +944,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 6.13,
+      "annual_rate_percent": 6.15,
       "is_average": true
     },
     {
@@ -971,7 +971,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.27,
+      "annual_rate_percent": 5.23,
       "is_average": false
     },
     {
@@ -989,7 +989,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 5.75,
+      "annual_rate_percent": 5.86,
       "is_average": false
     },
     {
@@ -1133,7 +1133,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.58,
+      "annual_rate_percent": 5.52,
       "is_average": true
     },
     {
@@ -1160,7 +1160,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.52,
+      "annual_rate_percent": 5.53,
       "is_average": false
     },
     {
@@ -1169,7 +1169,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.09,
+      "annual_rate_percent": 7.4,
       "is_average": false
     },
     {
@@ -1178,7 +1178,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 7.0,
+      "annual_rate_percent": 6.95,
       "is_average": false
     },
     {
@@ -1349,7 +1349,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Crédito",
-      "annual_rate_percent": 7.3,
+      "annual_rate_percent": 7.34,
       "is_average": false
     },
     {
@@ -1358,7 +1358,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.38,
+      "annual_rate_percent": 6.3,
       "is_average": false
     },
     {
@@ -1367,7 +1367,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "BIF",
-      "annual_rate_percent": 7.54,
+      "annual_rate_percent": 7.52,
       "is_average": false
     },
     {
@@ -1376,7 +1376,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.54,
+      "annual_rate_percent": 6.57,
       "is_average": false
     },
     {
@@ -1394,7 +1394,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Interbank",
-      "annual_rate_percent": 7.73,
+      "annual_rate_percent": 7.71,
       "is_average": false
     },
     {
@@ -1412,7 +1412,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "GNB",
-      "annual_rate_percent": 6.72,
+      "annual_rate_percent": 6.77,
       "is_average": false
     },
     {
@@ -1430,7 +1430,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Santander",
-      "annual_rate_percent": 8.89,
+      "annual_rate_percent": 8.85,
       "is_average": false
     },
     {
@@ -1448,7 +1448,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Alfin",
-      "annual_rate_percent": 9.14,
+      "annual_rate_percent": 9.15,
       "is_average": false
     },
     {
@@ -1511,7 +1511,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Promedio",
-      "annual_rate_percent": 7.31,
+      "annual_rate_percent": 7.33,
       "is_average": true
     },
     {
@@ -1520,7 +1520,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BBVA",
-      "annual_rate_percent": 8.24,
+      "annual_rate_percent": 8.32,
       "is_average": false
     },
     {
@@ -1538,7 +1538,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 7.45,
+      "annual_rate_percent": 7.4,
       "is_average": false
     },
     {
@@ -1547,7 +1547,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Pichincha",
-      "annual_rate_percent": 7.72,
+      "annual_rate_percent": 7.71,
       "is_average": false
     },
     {
@@ -1556,7 +1556,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 5.91,
+      "annual_rate_percent": 5.94,
       "is_average": false
     },
     {
@@ -1565,7 +1565,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.62,
+      "annual_rate_percent": 6.66,
       "is_average": false
     },
     {
@@ -1583,7 +1583,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 7.91,
+      "annual_rate_percent": 7.95,
       "is_average": false
     },
     {
@@ -1601,7 +1601,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "GNB",
-      "annual_rate_percent": 7.64,
+      "annual_rate_percent": 7.66,
       "is_average": false
     },
     {
@@ -1619,7 +1619,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Santander",
-      "annual_rate_percent": 10.02,
+      "annual_rate_percent": 10.04,
       "is_average": false
     },
     {
@@ -1700,7 +1700,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 7.6,
+      "annual_rate_percent": 7.61,
       "is_average": true
     },
     {
@@ -1709,7 +1709,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "BBVA",
-      "annual_rate_percent": 6.42,
+      "annual_rate_percent": 6.38,
       "is_average": false
     },
     {
@@ -1727,7 +1727,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.4,
+      "annual_rate_percent": 7.47,
       "is_average": false
     },
     {
@@ -1754,7 +1754,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.76,
+      "annual_rate_percent": 6.75,
       "is_average": false
     },
     {
@@ -1772,7 +1772,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Interbank",
-      "annual_rate_percent": 8.02,
+      "annual_rate_percent": 7.65,
       "is_average": false
     },
     {
@@ -1889,7 +1889,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Promedio",
-      "annual_rate_percent": 6.99,
+      "annual_rate_percent": 7.03,
       "is_average": true
     },
     {
@@ -1898,7 +1898,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BBVA",
-      "annual_rate_percent": 7.88,
+      "annual_rate_percent": 7.85,
       "is_average": false
     },
     {
@@ -1916,7 +1916,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.18,
+      "annual_rate_percent": 7.15,
       "is_average": false
     },
     {
@@ -1925,7 +1925,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.94,
+      "annual_rate_percent": 6.97,
       "is_average": false
     },
     {
@@ -1934,7 +1934,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BIF",
-      "annual_rate_percent": 8.88,
+      "annual_rate_percent": 8.93,
       "is_average": false
     },
     {
@@ -1943,7 +1943,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 7.69,
+      "annual_rate_percent": 7.96,
       "is_average": false
     },
     {
@@ -1961,7 +1961,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.47,
+      "annual_rate_percent": 7.43,
       "is_average": false
     },
     {
@@ -1979,7 +1979,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "GNB",
-      "annual_rate_percent": 7.26,
+      "annual_rate_percent": 7.36,
       "is_average": false
     },
     {
@@ -2015,7 +2015,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Alfin",
-      "annual_rate_percent": 8.29,
+      "annual_rate_percent": 8.26,
       "is_average": false
     },
     {
@@ -2078,7 +2078,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 7.47,
+      "annual_rate_percent": 7.48,
       "is_average": true
     },
     {
@@ -2087,7 +2087,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 7.6,
+      "annual_rate_percent": 7.53,
       "is_average": false
     },
     {
@@ -2105,7 +2105,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.22,
+      "annual_rate_percent": 7.18,
       "is_average": false
     },
     {
@@ -2114,7 +2114,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 5.56,
+      "annual_rate_percent": 5.17,
       "is_average": false
     },
     {
@@ -2132,7 +2132,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.85,
+      "annual_rate_percent": 6.8,
       "is_average": false
     },
     {
@@ -2150,7 +2150,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.69,
+      "annual_rate_percent": 7.62,
       "is_average": false
     },
     {
@@ -2186,7 +2186,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Santander",
-      "annual_rate_percent": 7.52,
+      "annual_rate_percent": 7.54,
       "is_average": false
     },
     {
@@ -2267,7 +2267,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 7.3,
+      "annual_rate_percent": 7.24,
       "is_average": true
     },
     {
@@ -2294,7 +2294,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 6.55,
+      "annual_rate_percent": 6.98,
       "is_average": false
     },
     {
@@ -2312,7 +2312,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 7.81,
+      "annual_rate_percent": 7.37,
       "is_average": false
     },
     {
@@ -2375,7 +2375,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Santander",
-      "annual_rate_percent": 8.09,
+      "annual_rate_percent": 8.16,
       "is_average": false
     },
     {
@@ -2456,7 +2456,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 6.9,
+      "annual_rate_percent": 7.23,
       "is_average": true
     },
     {
@@ -2465,7 +2465,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 7.4,
+      "annual_rate_percent": 7.43,
       "is_average": false
     },
     {
@@ -2510,7 +2510,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.02,
+      "annual_rate_percent": 6.03,
       "is_average": false
     },
     {
@@ -2528,7 +2528,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.54,
+      "annual_rate_percent": 7.49,
       "is_average": false
     },
     {
@@ -2645,7 +2645,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 7.05,
+      "annual_rate_percent": 7.06,
       "is_average": true
     },
     {
@@ -2654,7 +2654,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "BBVA",
-      "annual_rate_percent": 11.87,
+      "annual_rate_percent": 11.89,
       "is_average": false
     },
     {
@@ -2672,7 +2672,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Crédito",
-      "annual_rate_percent": 9.01,
+      "annual_rate_percent": 9.0,
       "is_average": false
     },
     {
@@ -2681,7 +2681,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Pichincha",
-      "annual_rate_percent": 7.61,
+      "annual_rate_percent": 7.79,
       "is_average": false
     },
     {
@@ -2690,7 +2690,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "BIF",
-      "annual_rate_percent": 11.54,
+      "annual_rate_percent": 11.6,
       "is_average": false
     },
     {
@@ -2699,7 +2699,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.67,
+      "annual_rate_percent": 8.7,
       "is_average": false
     },
     {
@@ -2717,7 +2717,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Interbank",
-      "annual_rate_percent": 9.24,
+      "annual_rate_percent": 9.23,
       "is_average": false
     },
     {
@@ -2771,7 +2771,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Alfin",
-      "annual_rate_percent": 10.02,
+      "annual_rate_percent": 9.88,
       "is_average": false
     },
     {
@@ -2843,7 +2843,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BBVA",
-      "annual_rate_percent": 9.79,
+      "annual_rate_percent": 9.97,
       "is_average": false
     },
     {
@@ -2861,7 +2861,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 9.66,
+      "annual_rate_percent": 9.71,
       "is_average": false
     },
     {
@@ -2870,7 +2870,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Pichincha",
-      "annual_rate_percent": 10.34,
+      "annual_rate_percent": 10.42,
       "is_average": false
     },
     {
@@ -2879,7 +2879,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 16.38,
+      "annual_rate_percent": 16.35,
       "is_average": false
     },
     {
@@ -2888,7 +2888,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.69,
+      "annual_rate_percent": 8.81,
       "is_average": false
     },
     {
@@ -2906,7 +2906,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 9.46,
+      "annual_rate_percent": 9.49,
       "is_average": false
     },
     {
@@ -2942,7 +2942,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Santander",
-      "annual_rate_percent": 11.2,
+      "annual_rate_percent": 13.06,
       "is_average": false
     },
     {
@@ -3023,7 +3023,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 9.81,
+      "annual_rate_percent": 9.9,
       "is_average": true
     },
     {
@@ -3032,7 +3032,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "BBVA",
-      "annual_rate_percent": 11.4,
+      "annual_rate_percent": 10.92,
       "is_average": false
     },
     {
@@ -3050,7 +3050,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Crédito",
-      "annual_rate_percent": 8.17,
+      "annual_rate_percent": 8.14,
       "is_average": false
     },
     {
@@ -3068,7 +3068,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "BIF",
-      "annual_rate_percent": 10.61,
+      "annual_rate_percent": 10.59,
       "is_average": false
     },
     {
@@ -3077,7 +3077,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 9.04,
+      "annual_rate_percent": 9.13,
       "is_average": false
     },
     {
@@ -3095,7 +3095,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Interbank",
-      "annual_rate_percent": 8.01,
+      "annual_rate_percent": 7.84,
       "is_average": false
     },
     {
@@ -3212,7 +3212,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Promedio",
-      "annual_rate_percent": 8.86,
+      "annual_rate_percent": 8.73,
       "is_average": true
     },
     {
@@ -3221,7 +3221,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BBVA",
-      "annual_rate_percent": 11.63,
+      "annual_rate_percent": 11.6,
       "is_average": false
     },
     {
@@ -3239,7 +3239,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 8.79,
+      "annual_rate_percent": 8.77,
       "is_average": false
     },
     {
@@ -3248,7 +3248,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 5.31,
+      "annual_rate_percent": 5.43,
       "is_average": false
     },
     {
@@ -3257,7 +3257,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BIF",
-      "annual_rate_percent": 11.74,
+      "annual_rate_percent": 11.91,
       "is_average": false
     },
     {
@@ -3266,7 +3266,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.28,
+      "annual_rate_percent": 8.26,
       "is_average": false
     },
     {
@@ -3284,7 +3284,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Interbank",
-      "annual_rate_percent": 9.59,
+      "annual_rate_percent": 9.62,
       "is_average": false
     },
     {
@@ -3338,7 +3338,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Alfin",
-      "annual_rate_percent": 9.36,
+      "annual_rate_percent": 8.5,
       "is_average": false
     },
     {
@@ -3401,7 +3401,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 9.43,
+      "annual_rate_percent": 9.39,
       "is_average": true
     },
     {
@@ -3410,7 +3410,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 11.35,
+      "annual_rate_percent": 11.37,
       "is_average": false
     },
     {
@@ -3428,7 +3428,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 8.63,
+      "annual_rate_percent": 8.55,
       "is_average": false
     },
     {
@@ -3446,7 +3446,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BIF",
-      "annual_rate_percent": 10.06,
+      "annual_rate_percent": 10.13,
       "is_average": false
     },
     {
@@ -3455,7 +3455,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.79,
+      "annual_rate_percent": 8.83,
       "is_average": false
     },
     {
@@ -3473,7 +3473,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Interbank",
-      "annual_rate_percent": 9.5,
+      "annual_rate_percent": 9.57,
       "is_average": false
     },
     {
@@ -3590,7 +3590,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 9.38,
+      "annual_rate_percent": 9.34,
       "is_average": true
     },
     {
@@ -3599,7 +3599,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 11.74,
+      "annual_rate_percent": 11.77,
       "is_average": false
     },
     {
@@ -3617,7 +3617,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 8.86,
+      "annual_rate_percent": 8.8,
       "is_average": false
     },
     {
@@ -3635,7 +3635,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 8.52,
+      "annual_rate_percent": 8.5,
       "is_average": false
     },
     {
@@ -3644,7 +3644,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 9.68,
+      "annual_rate_percent": 9.64,
       "is_average": false
     },
     {
@@ -3662,7 +3662,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 10.84,
+      "annual_rate_percent": 10.88,
       "is_average": false
     },
     {
@@ -3779,7 +3779,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 10.0,
+      "annual_rate_percent": 9.94,
       "is_average": true
     },
     {
@@ -3788,7 +3788,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 12.44,
+      "annual_rate_percent": 12.48,
       "is_average": false
     },
     {
@@ -3806,7 +3806,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 9.47,
+      "annual_rate_percent": 9.77,
       "is_average": false
     },
     {
@@ -3833,7 +3833,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.74,
+      "annual_rate_percent": 8.79,
       "is_average": false
     },
     {
@@ -3851,7 +3851,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 8.45,
+      "annual_rate_percent": 8.4,
       "is_average": false
     },
     {
@@ -3968,7 +3968,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 11.14,
+      "annual_rate_percent": 11.22,
       "is_average": true
     },
     {
@@ -3977,7 +3977,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "BBVA",
-      "annual_rate_percent": 15.74,
+      "annual_rate_percent": 15.75,
       "is_average": false
     },
     {
@@ -3986,7 +3986,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Bancom",
-      "annual_rate_percent": 17.09,
+      "annual_rate_percent": 17.11,
       "is_average": false
     },
     {
@@ -3995,7 +3995,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Crédito",
-      "annual_rate_percent": 19.51,
+      "annual_rate_percent": 19.56,
       "is_average": false
     },
     {
@@ -4013,7 +4013,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "BIF",
-      "annual_rate_percent": 17.13,
+      "annual_rate_percent": 17.31,
       "is_average": false
     },
     {
@@ -4022,7 +4022,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Scotiabank",
-      "annual_rate_percent": 13.46,
+      "annual_rate_percent": 13.52,
       "is_average": false
     },
     {
@@ -4040,7 +4040,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Interbank",
-      "annual_rate_percent": 16.48,
+      "annual_rate_percent": 16.59,
       "is_average": false
     },
     {
@@ -4049,7 +4049,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Mibanco",
-      "annual_rate_percent": 22.67,
+      "annual_rate_percent": 22.74,
       "is_average": false
     },
     {
@@ -4058,7 +4058,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "GNB",
-      "annual_rate_percent": 9.35,
+      "annual_rate_percent": 9.3,
       "is_average": false
     },
     {
@@ -4157,7 +4157,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Promedio",
-      "annual_rate_percent": 18.92,
+      "annual_rate_percent": 19.0,
       "is_average": true
     },
     {
@@ -4166,7 +4166,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BBVA",
-      "annual_rate_percent": 8.88,
+      "annual_rate_percent": 8.9,
       "is_average": false
     },
     {
@@ -4184,7 +4184,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 13.55,
+      "annual_rate_percent": 13.45,
       "is_average": false
     },
     {
@@ -4202,7 +4202,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 17.81,
+      "annual_rate_percent": 17.91,
       "is_average": false
     },
     {
@@ -4211,7 +4211,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 10.19,
+      "annual_rate_percent": 10.16,
       "is_average": false
     },
     {
@@ -4229,7 +4229,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 12.3,
+      "annual_rate_percent": 12.2,
       "is_average": false
     },
     {
@@ -4346,7 +4346,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 13.1,
+      "annual_rate_percent": 13.03,
       "is_average": true
     },
     {
@@ -4355,7 +4355,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "BBVA",
-      "annual_rate_percent": 13.66,
+      "annual_rate_percent": 13.69,
       "is_average": false
     },
     {
@@ -4373,7 +4373,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.53,
+      "annual_rate_percent": 7.52,
       "is_average": false
     },
     {
@@ -4535,7 +4535,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Promedio",
-      "annual_rate_percent": 9.1,
+      "annual_rate_percent": 9.12,
       "is_average": true
     },
     {
@@ -4544,7 +4544,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BBVA",
-      "annual_rate_percent": 15.14,
+      "annual_rate_percent": 15.19,
       "is_average": false
     },
     {
@@ -4562,7 +4562,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 8.34,
+      "annual_rate_percent": 8.38,
       "is_average": false
     },
     {
@@ -4589,7 +4589,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 9.8,
+      "annual_rate_percent": 9.79,
       "is_average": false
     },
     {
@@ -4607,7 +4607,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Interbank",
-      "annual_rate_percent": 12.04,
+      "annual_rate_percent": 12.22,
       "is_average": false
     },
     {
@@ -4616,7 +4616,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 48.07,
+      "annual_rate_percent": 47.79,
       "is_average": false
     },
     {
@@ -4724,7 +4724,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 11.42,
+      "annual_rate_percent": 11.44,
       "is_average": true
     },
     {
@@ -4733,7 +4733,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 13.98,
+      "annual_rate_percent": 14.0,
       "is_average": false
     },
     {
@@ -4751,7 +4751,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 11.06,
+      "annual_rate_percent": 11.01,
       "is_average": false
     },
     {
@@ -4769,7 +4769,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BIF",
-      "annual_rate_percent": 13.07,
+      "annual_rate_percent": 13.03,
       "is_average": false
     },
     {
@@ -4778,7 +4778,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 10.23,
+      "annual_rate_percent": 10.22,
       "is_average": false
     },
     {
@@ -4796,7 +4796,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Interbank",
-      "annual_rate_percent": 11.0,
+      "annual_rate_percent": 10.9,
       "is_average": false
     },
     {
@@ -4805,7 +4805,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 34.22,
+      "annual_rate_percent": 34.24,
       "is_average": false
     },
     {
@@ -4814,7 +4814,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "GNB",
-      "annual_rate_percent": 10.19,
+      "annual_rate_percent": 10.15,
       "is_average": false
     },
     {
@@ -4913,7 +4913,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 15.67,
+      "annual_rate_percent": 15.73,
       "is_average": true
     },
     {
@@ -4922,7 +4922,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 14.54,
+      "annual_rate_percent": 14.65,
       "is_average": false
     },
     {
@@ -4940,7 +4940,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 13.19,
+      "annual_rate_percent": 13.64,
       "is_average": false
     },
     {
@@ -4967,7 +4967,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 10.96,
+      "annual_rate_percent": 10.98,
       "is_average": false
     },
     {
@@ -4985,7 +4985,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 14.86,
+      "annual_rate_percent": 14.05,
       "is_average": false
     },
     {
@@ -4994,7 +4994,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 27.39,
+      "annual_rate_percent": 27.49,
       "is_average": false
     },
     {
@@ -5102,7 +5102,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 23.41,
+      "annual_rate_percent": 23.7,
       "is_average": true
     },
     {
@@ -5111,7 +5111,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 16.28,
+      "annual_rate_percent": 16.29,
       "is_average": false
     },
     {
@@ -5120,7 +5120,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Bancom",
-      "annual_rate_percent": 17.63,
+      "annual_rate_percent": 17.64,
       "is_average": false
     },
     {
@@ -5129,7 +5129,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 22.03,
+      "annual_rate_percent": 22.12,
       "is_average": false
     },
     {
@@ -5156,7 +5156,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 13.99,
+      "annual_rate_percent": 14.1,
       "is_average": false
     },
     {
@@ -5174,7 +5174,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 17.59,
+      "annual_rate_percent": 17.79,
       "is_average": false
     },
     {
@@ -5183,7 +5183,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 21.17,
+      "annual_rate_percent": 21.23,
       "is_average": false
     },
     {
@@ -5291,7 +5291,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 19.64,
+      "annual_rate_percent": 19.74,
       "is_average": true
     },
     {
@@ -5300,7 +5300,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "BBVA",
-      "annual_rate_percent": 20.25,
+      "annual_rate_percent": 20.4,
       "is_average": false
     },
     {
@@ -5318,7 +5318,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Crédito",
-      "annual_rate_percent": 64.04,
+      "annual_rate_percent": 64.02,
       "is_average": false
     },
     {
@@ -5327,7 +5327,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Pichincha",
-      "annual_rate_percent": 12.53,
+      "annual_rate_percent": 12.55,
       "is_average": false
     },
     {
@@ -5336,7 +5336,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "BIF",
-      "annual_rate_percent": 22.46,
+      "annual_rate_percent": 22.25,
       "is_average": false
     },
     {
@@ -5372,7 +5372,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Mibanco",
-      "annual_rate_percent": 56.25,
+      "annual_rate_percent": 56.28,
       "is_average": false
     },
     {
@@ -5453,7 +5453,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Compartamos",
-      "annual_rate_percent": 77.13,
+      "annual_rate_percent": 77.25,
       "is_average": false
     },
     {
@@ -5471,7 +5471,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Efectiva",
-      "annual_rate_percent": 42.02,
+      "annual_rate_percent": 41.95,
       "is_average": false
     },
     {
@@ -5480,7 +5480,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Promedio",
-      "annual_rate_percent": 68.07,
+      "annual_rate_percent": 68.16,
       "is_average": true
     },
     {
@@ -5489,7 +5489,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "BBVA",
-      "annual_rate_percent": 34.53,
+      "annual_rate_percent": 34.54,
       "is_average": false
     },
     {
@@ -5507,7 +5507,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Crédito",
-      "annual_rate_percent": 48.62,
+      "annual_rate_percent": 48.44,
       "is_average": false
     },
     {
@@ -5516,7 +5516,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Pichincha",
-      "annual_rate_percent": 31.53,
+      "annual_rate_percent": 31.82,
       "is_average": false
     },
     {
@@ -5669,7 +5669,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Promedio",
-      "annual_rate_percent": 41.45,
+      "annual_rate_percent": 41.35,
       "is_average": true
     },
     {
@@ -5696,7 +5696,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 24.83,
+      "annual_rate_percent": 24.92,
       "is_average": false
     },
     {
@@ -5714,7 +5714,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 22.46,
+      "annual_rate_percent": 22.25,
       "is_average": false
     },
     {
@@ -5741,7 +5741,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 17.43,
+      "annual_rate_percent": 17.63,
       "is_average": false
     },
     {
@@ -5858,7 +5858,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 22.34,
+      "annual_rate_percent": 22.37,
       "is_average": true
     },
     {
@@ -5939,7 +5939,7 @@
       "credit_type": "Préstamos Revolventes",
       "row_label": "Préstamos Revolventes",
       "entity": "Mibanco",
-      "annual_rate_percent": 55.02,
+      "annual_rate_percent": 55.06,
       "is_average": false
     },
     {
@@ -6020,7 +6020,7 @@
       "credit_type": "Préstamos Revolventes",
       "row_label": "Préstamos Revolventes",
       "entity": "Compartamos",
-      "annual_rate_percent": 37.28,
+      "annual_rate_percent": 37.31,
       "is_average": false
     },
     {
@@ -6047,7 +6047,7 @@
       "credit_type": "Préstamos Revolventes",
       "row_label": "Préstamos Revolventes",
       "entity": "Promedio",
-      "annual_rate_percent": 53.99,
+      "annual_rate_percent": 54.05,
       "is_average": true
     },
     {
@@ -6128,7 +6128,7 @@
       "credit_type": "Préstamos a cuota fija hasta 30 días",
       "row_label": "Préstamos a cuota fija hasta 30 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 72.22,
+      "annual_rate_percent": 84.34,
       "is_average": false
     },
     {
@@ -6236,7 +6236,7 @@
       "credit_type": "Préstamos a cuota fija hasta 30 días",
       "row_label": "Préstamos a cuota fija hasta 30 días",
       "entity": "Promedio",
-      "annual_rate_percent": 67.27,
+      "annual_rate_percent": 73.37,
       "is_average": true
     },
     {
@@ -6263,7 +6263,7 @@
       "credit_type": "Préstamos a cuota fija de 31 a 90 días",
       "row_label": "Préstamos a cuota fija de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 77.58,
+      "annual_rate_percent": 77.39,
       "is_average": false
     },
     {
@@ -6317,7 +6317,7 @@
       "credit_type": "Préstamos a cuota fija de 31 a 90 días",
       "row_label": "Préstamos a cuota fija de 31 a 90 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 74.72,
+      "annual_rate_percent": 74.85,
       "is_average": false
     },
     {
@@ -6398,7 +6398,7 @@
       "credit_type": "Préstamos a cuota fija de 31 a 90 días",
       "row_label": "Préstamos a cuota fija de 31 a 90 días",
       "entity": "Compartamos",
-      "annual_rate_percent": 97.7,
+      "annual_rate_percent": 96.74,
       "is_average": false
     },
     {
@@ -6425,7 +6425,7 @@
       "credit_type": "Préstamos a cuota fija de 31 a 90 días",
       "row_label": "Préstamos a cuota fija de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 78.52,
+      "annual_rate_percent": 78.36,
       "is_average": true
     },
     {
@@ -6434,7 +6434,7 @@
       "credit_type": "Préstamos a cuota fija de 91 a 180 días",
       "row_label": "Préstamos a cuota fija de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 16.27,
+      "annual_rate_percent": 19.74,
       "is_average": false
     },
     {
@@ -6506,7 +6506,7 @@
       "credit_type": "Préstamos a cuota fija de 91 a 180 días",
       "row_label": "Préstamos a cuota fija de 91 a 180 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 69.67,
+      "annual_rate_percent": 69.66,
       "is_average": false
     },
     {
@@ -6587,7 +6587,7 @@
       "credit_type": "Préstamos a cuota fija de 91 a 180 días",
       "row_label": "Préstamos a cuota fija de 91 a 180 días",
       "entity": "Compartamos",
-      "annual_rate_percent": 111.79,
+      "annual_rate_percent": 111.82,
       "is_average": false
     },
     {
@@ -6614,7 +6614,7 @@
       "credit_type": "Préstamos a cuota fija de 91 a 180 días",
       "row_label": "Préstamos a cuota fija de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 109.15,
+      "annual_rate_percent": 109.24,
       "is_average": true
     },
     {
@@ -6623,7 +6623,7 @@
       "credit_type": "Préstamos a cuota fija de 181 a 360 días",
       "row_label": "Préstamos a cuota fija de 181 a 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 20.54,
+      "annual_rate_percent": 20.65,
       "is_average": false
     },
     {
@@ -6641,7 +6641,7 @@
       "credit_type": "Préstamos a cuota fija de 181 a 360 días",
       "row_label": "Préstamos a cuota fija de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 70.53,
+      "annual_rate_percent": 70.42,
       "is_average": false
     },
     {
@@ -6695,7 +6695,7 @@
       "credit_type": "Préstamos a cuota fija de 181 a 360 días",
       "row_label": "Préstamos a cuota fija de 181 a 360 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 61.61,
+      "annual_rate_percent": 61.64,
       "is_average": false
     },
     {
@@ -6776,7 +6776,7 @@
       "credit_type": "Préstamos a cuota fija de 181 a 360 días",
       "row_label": "Préstamos a cuota fija de 181 a 360 días",
       "entity": "Compartamos",
-      "annual_rate_percent": 53.01,
+      "annual_rate_percent": 52.9,
       "is_average": false
     },
     {
@@ -6794,7 +6794,7 @@
       "credit_type": "Préstamos a cuota fija de 181 a 360 días",
       "row_label": "Préstamos a cuota fija de 181 a 360 días",
       "entity": "Efectiva",
-      "annual_rate_percent": 45.25,
+      "annual_rate_percent": 45.32,
       "is_average": false
     },
     {
@@ -6803,7 +6803,7 @@
       "credit_type": "Préstamos a cuota fija de 181 a 360 días",
       "row_label": "Préstamos a cuota fija de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 61.39,
+      "annual_rate_percent": 61.36,
       "is_average": true
     },
     {
@@ -6812,7 +6812,7 @@
       "credit_type": "Préstamos a cuota fija a más de 360 días",
       "row_label": "Préstamos a cuota fija a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 18.13,
+      "annual_rate_percent": 18.09,
       "is_average": false
     },
     {
@@ -6830,7 +6830,7 @@
       "credit_type": "Préstamos a cuota fija a más de 360 días",
       "row_label": "Préstamos a cuota fija a más de 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 59.07,
+      "annual_rate_percent": 58.88,
       "is_average": false
     },
     {
@@ -6875,7 +6875,7 @@
       "credit_type": "Préstamos a cuota fija a más de 360 días",
       "row_label": "Préstamos a cuota fija a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 22.17,
+      "annual_rate_percent": 22.12,
       "is_average": false
     },
     {
@@ -6884,7 +6884,7 @@
       "credit_type": "Préstamos a cuota fija a más de 360 días",
       "row_label": "Préstamos a cuota fija a más de 360 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 50.88,
+      "annual_rate_percent": 50.94,
       "is_average": false
     },
     {
@@ -6965,7 +6965,7 @@
       "credit_type": "Préstamos a cuota fija a más de 360 días",
       "row_label": "Préstamos a cuota fija a más de 360 días",
       "entity": "Compartamos",
-      "annual_rate_percent": 34.68,
+      "annual_rate_percent": 34.73,
       "is_average": false
     },
     {
@@ -6983,7 +6983,7 @@
       "credit_type": "Préstamos a cuota fija a más de 360 días",
       "row_label": "Préstamos a cuota fija a más de 360 días",
       "entity": "Efectiva",
-      "annual_rate_percent": 41.89,
+      "annual_rate_percent": 41.82,
       "is_average": false
     },
     {
@@ -6992,7 +6992,7 @@
       "credit_type": "Préstamos a cuota fija a más de 360 días",
       "row_label": "Préstamos a cuota fija a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 39.79,
+      "annual_rate_percent": 39.76,
       "is_average": true
     },
     {
@@ -7001,7 +7001,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "BBVA",
-      "annual_rate_percent": 57.44,
+      "annual_rate_percent": 57.67,
       "is_average": false
     },
     {
@@ -7010,7 +7010,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Bancom",
-      "annual_rate_percent": 15.11,
+      "annual_rate_percent": 15.08,
       "is_average": false
     },
     {
@@ -7019,7 +7019,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Crédito",
-      "annual_rate_percent": 60.73,
+      "annual_rate_percent": 60.83,
       "is_average": false
     },
     {
@@ -7028,7 +7028,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Pichincha",
-      "annual_rate_percent": 40.48,
+      "annual_rate_percent": 40.66,
       "is_average": false
     },
     {
@@ -7037,7 +7037,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "BIF",
-      "annual_rate_percent": 25.62,
+      "annual_rate_percent": 25.89,
       "is_average": false
     },
     {
@@ -7046,7 +7046,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Scotiabank",
-      "annual_rate_percent": 53.41,
+      "annual_rate_percent": 53.7,
       "is_average": false
     },
     {
@@ -7064,7 +7064,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Interbank",
-      "annual_rate_percent": 59.14,
+      "annual_rate_percent": 59.26,
       "is_average": false
     },
     {
@@ -7073,7 +7073,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Mibanco",
-      "annual_rate_percent": 54.16,
+      "annual_rate_percent": 54.14,
       "is_average": false
     },
     {
@@ -7082,7 +7082,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "GNB",
-      "annual_rate_percent": 17.71,
+      "annual_rate_percent": 17.88,
       "is_average": false
     },
     {
@@ -7091,7 +7091,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Falabella",
-      "annual_rate_percent": 81.88,
+      "annual_rate_percent": 81.8,
       "is_average": false
     },
     {
@@ -7109,7 +7109,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Ripley",
-      "annual_rate_percent": 82.79,
+      "annual_rate_percent": 82.88,
       "is_average": false
     },
     {
@@ -7118,7 +7118,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Alfin",
-      "annual_rate_percent": 51.76,
+      "annual_rate_percent": 51.92,
       "is_average": false
     },
     {
@@ -7154,7 +7154,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Compartamos",
-      "annual_rate_percent": 36.41,
+      "annual_rate_percent": 36.43,
       "is_average": false
     },
     {
@@ -7163,7 +7163,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Santander Cons. Bank",
-      "annual_rate_percent": 50.12,
+      "annual_rate_percent": 50.43,
       "is_average": false
     },
     {
@@ -7172,7 +7172,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Efectiva",
-      "annual_rate_percent": 69.07,
+      "annual_rate_percent": 69.1,
       "is_average": false
     },
     {
@@ -7181,7 +7181,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Promedio",
-      "annual_rate_percent": 60.28,
+      "annual_rate_percent": 60.53,
       "is_average": true
     },
     {
@@ -7190,7 +7190,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "BBVA",
-      "annual_rate_percent": 78.85,
+      "annual_rate_percent": 78.86,
       "is_average": false
     },
     {
@@ -7217,7 +7217,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Pichincha",
-      "annual_rate_percent": 48.34,
+      "annual_rate_percent": 48.31,
       "is_average": false
     },
     {
@@ -7226,7 +7226,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "BIF",
-      "annual_rate_percent": 61.88,
+      "annual_rate_percent": 62.22,
       "is_average": false
     },
     {
@@ -7235,7 +7235,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Scotiabank",
-      "annual_rate_percent": 65.65,
+      "annual_rate_percent": 65.74,
       "is_average": false
     },
     {
@@ -7253,7 +7253,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Interbank",
-      "annual_rate_percent": 69.08,
+      "annual_rate_percent": 69.2,
       "is_average": false
     },
     {
@@ -7271,7 +7271,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "GNB",
-      "annual_rate_percent": 34.56,
+      "annual_rate_percent": 34.43,
       "is_average": false
     },
     {
@@ -7280,7 +7280,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Falabella",
-      "annual_rate_percent": 88.34,
+      "annual_rate_percent": 88.14,
       "is_average": false
     },
     {
@@ -7298,7 +7298,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Ripley",
-      "annual_rate_percent": 101.65,
+      "annual_rate_percent": 101.56,
       "is_average": false
     },
     {
@@ -7352,7 +7352,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Santander Cons. Bank",
-      "annual_rate_percent": 100.95,
+      "annual_rate_percent": 101.07,
       "is_average": false
     },
     {
@@ -7370,7 +7370,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Promedio",
-      "annual_rate_percent": 75.19,
+      "annual_rate_percent": 75.3,
       "is_average": true
     },
     {
@@ -7451,7 +7451,7 @@
       "credit_type": "Préstamos Revolventes",
       "row_label": "Préstamos Revolventes",
       "entity": "Mibanco",
-      "annual_rate_percent": 62.83,
+      "annual_rate_percent": 62.65,
       "is_average": false
     },
     {
@@ -7532,7 +7532,7 @@
       "credit_type": "Préstamos Revolventes",
       "row_label": "Préstamos Revolventes",
       "entity": "Compartamos",
-      "annual_rate_percent": 89.1,
+      "annual_rate_percent": 89.11,
       "is_average": false
     },
     {
@@ -7559,7 +7559,7 @@
       "credit_type": "Préstamos Revolventes",
       "row_label": "Préstamos Revolventes",
       "entity": "Promedio",
-      "annual_rate_percent": 13.36,
+      "annual_rate_percent": 13.43,
       "is_average": true
     },
     {
@@ -7568,7 +7568,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "BBVA",
-      "annual_rate_percent": 11.85,
+      "annual_rate_percent": 11.9,
       "is_average": false
     },
     {
@@ -7586,7 +7586,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "Crédito",
-      "annual_rate_percent": 11.15,
+      "annual_rate_percent": 11.18,
       "is_average": false
     },
     {
@@ -7604,7 +7604,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "BIF",
-      "annual_rate_percent": 13.19,
+      "annual_rate_percent": 13.22,
       "is_average": false
     },
     {
@@ -7613,7 +7613,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.95,
+      "annual_rate_percent": 6.92,
       "is_average": false
     },
     {
@@ -7739,7 +7739,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "Efectiva",
-      "annual_rate_percent": 69.32,
+      "annual_rate_percent": 69.23,
       "is_average": false
     },
     {
@@ -7748,7 +7748,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "Promedio",
-      "annual_rate_percent": 15.71,
+      "annual_rate_percent": 15.93,
       "is_average": true
     },
     {
@@ -7757,7 +7757,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 21.09,
+      "annual_rate_percent": 21.12,
       "is_average": false
     },
     {
@@ -7766,7 +7766,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Bancom",
-      "annual_rate_percent": 28.62,
+      "annual_rate_percent": 27.74,
       "is_average": false
     },
     {
@@ -7775,7 +7775,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 90.97,
+      "annual_rate_percent": 90.94,
       "is_average": false
     },
     {
@@ -7802,7 +7802,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 24.92,
+      "annual_rate_percent": 24.79,
       "is_average": false
     },
     {
@@ -7820,7 +7820,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 28.51,
+      "annual_rate_percent": 28.58,
       "is_average": false
     },
     {
@@ -7829,7 +7829,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 68.62,
+      "annual_rate_percent": 68.76,
       "is_average": false
     },
     {
@@ -7847,7 +7847,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Falabella",
-      "annual_rate_percent": 37.64,
+      "annual_rate_percent": 37.79,
       "is_average": false
     },
     {
@@ -7865,7 +7865,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Ripley",
-      "annual_rate_percent": 60.19,
+      "annual_rate_percent": 60.44,
       "is_average": false
     },
     {
@@ -7874,7 +7874,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Alfin",
-      "annual_rate_percent": 56.38,
+      "annual_rate_percent": 56.58,
       "is_average": false
     },
     {
@@ -7910,7 +7910,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Compartamos",
-      "annual_rate_percent": 49.95,
+      "annual_rate_percent": 49.84,
       "is_average": false
     },
     {
@@ -7928,7 +7928,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Efectiva",
-      "annual_rate_percent": 82.72,
+      "annual_rate_percent": 82.69,
       "is_average": false
     },
     {
@@ -7937,7 +7937,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 83.92,
+      "annual_rate_percent": 83.86,
       "is_average": true
     },
     {
@@ -7946,6 +7946,42 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "BBVA",
+      "annual_rate_percent": 17.27,
+      "is_average": false
+    },
+    {
+      "currency": "PEN",
+      "category": "Consumo",
+      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "entity": "Bancom",
+      "annual_rate_percent": 14.93,
+      "is_average": false
+    },
+    {
+      "currency": "PEN",
+      "category": "Consumo",
+      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "entity": "Crédito",
+      "annual_rate_percent": 22.67,
+      "is_average": false
+    },
+    {
+      "currency": "PEN",
+      "category": "Consumo",
+      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "entity": "Pichincha",
+      "annual_rate_percent": 13.5,
+      "is_average": false
+    },
+    {
+      "currency": "PEN",
+      "category": "Consumo",
+      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "entity": "BIF",
       "annual_rate_percent": 17.24,
       "is_average": false
     },
@@ -7954,44 +7990,8 @@
       "category": "Consumo",
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "entity": "Bancom",
-      "annual_rate_percent": 14.96,
-      "is_average": false
-    },
-    {
-      "currency": "PEN",
-      "category": "Consumo",
-      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "entity": "Crédito",
-      "annual_rate_percent": 22.5,
-      "is_average": false
-    },
-    {
-      "currency": "PEN",
-      "category": "Consumo",
-      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "entity": "Pichincha",
-      "annual_rate_percent": 13.49,
-      "is_average": false
-    },
-    {
-      "currency": "PEN",
-      "category": "Consumo",
-      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "entity": "BIF",
-      "annual_rate_percent": 17.13,
-      "is_average": false
-    },
-    {
-      "currency": "PEN",
-      "category": "Consumo",
-      "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
-      "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 18.45,
+      "annual_rate_percent": 18.51,
       "is_average": false
     },
     {
@@ -8009,7 +8009,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 17.86,
+      "annual_rate_percent": 17.89,
       "is_average": false
     },
     {
@@ -8018,7 +8018,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Mibanco",
-      "annual_rate_percent": 35.92,
+      "annual_rate_percent": 35.91,
       "is_average": false
     },
     {
@@ -8027,7 +8027,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "GNB",
-      "annual_rate_percent": 12.23,
+      "annual_rate_percent": 12.37,
       "is_average": false
     },
     {
@@ -8036,7 +8036,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Falabella",
-      "annual_rate_percent": 28.66,
+      "annual_rate_percent": 28.72,
       "is_average": false
     },
     {
@@ -8054,7 +8054,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Ripley",
-      "annual_rate_percent": 34.88,
+      "annual_rate_percent": 34.6,
       "is_average": false
     },
     {
@@ -8063,7 +8063,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Alfin",
-      "annual_rate_percent": 51.59,
+      "annual_rate_percent": 51.74,
       "is_average": false
     },
     {
@@ -8099,7 +8099,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Compartamos",
-      "annual_rate_percent": 35.19,
+      "annual_rate_percent": 35.22,
       "is_average": false
     },
     {
@@ -8108,7 +8108,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Santander Cons. Bank",
-      "annual_rate_percent": 45.49,
+      "annual_rate_percent": 45.6,
       "is_average": false
     },
     {
@@ -8117,7 +8117,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Efectiva",
-      "annual_rate_percent": 68.69,
+      "annual_rate_percent": 68.75,
       "is_average": false
     },
     {
@@ -8126,7 +8126,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 25.37,
+      "annual_rate_percent": 25.59,
       "is_average": true
     },
     {
@@ -8144,7 +8144,7 @@
       "credit_type": "Créditos pignoraticios",
       "row_label": "Créditos pignoraticios",
       "entity": "Bancom",
-      "annual_rate_percent": 54.89,
+      "annual_rate_percent": 54.86,
       "is_average": false
     },
     {
@@ -8315,7 +8315,7 @@
       "credit_type": "Créditos pignoraticios",
       "row_label": "Créditos pignoraticios",
       "entity": "Promedio",
-      "annual_rate_percent": 54.89,
+      "annual_rate_percent": 54.86,
       "is_average": true
     },
     {
@@ -8324,7 +8324,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "BBVA",
-      "annual_rate_percent": 7.68,
+      "annual_rate_percent": 7.67,
       "is_average": false
     },
     {
@@ -8342,7 +8342,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "Crédito",
-      "annual_rate_percent": 8.09,
+      "annual_rate_percent": 8.08,
       "is_average": false
     },
     {
@@ -8360,7 +8360,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "BIF",
-      "annual_rate_percent": 7.88,
+      "annual_rate_percent": 7.87,
       "is_average": false
     },
     {
@@ -8387,7 +8387,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "Interbank",
-      "annual_rate_percent": 7.6,
+      "annual_rate_percent": 7.61,
       "is_average": false
     },
     {
@@ -8396,7 +8396,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "Mibanco",
-      "annual_rate_percent": 13.82,
+      "annual_rate_percent": 13.87,
       "is_average": false
     },
     {
@@ -8513,7 +8513,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "BBVA",
-      "annual_rate_percent": 7.68,
+      "annual_rate_percent": 7.67,
       "is_average": false
     },
     {
@@ -8531,7 +8531,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "Crédito",
-      "annual_rate_percent": 8.09,
+      "annual_rate_percent": 8.08,
       "is_average": false
     },
     {
@@ -8549,7 +8549,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "BIF",
-      "annual_rate_percent": 7.88,
+      "annual_rate_percent": 7.87,
       "is_average": false
     },
     {
@@ -8576,7 +8576,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "Interbank",
-      "annual_rate_percent": 7.6,
+      "annual_rate_percent": 7.61,
       "is_average": false
     },
     {
@@ -8585,7 +8585,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "Mibanco",
-      "annual_rate_percent": 13.82,
+      "annual_rate_percent": 13.87,
       "is_average": false
     },
     {
@@ -8702,6 +8702,87 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "BBVA",
+      "annual_rate_percent": 5.09,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "Bancom",
+      "annual_rate_percent": null,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "Crédito",
+      "annual_rate_percent": 4.71,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "Pichincha",
+      "annual_rate_percent": 7.12,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "BIF",
+      "annual_rate_percent": 6.27,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "Scotiabank",
+      "annual_rate_percent": 5.32,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "Citibank",
+      "annual_rate_percent": null,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "Interbank",
+      "annual_rate_percent": 6.16,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "Mibanco",
+      "annual_rate_percent": null,
+      "is_average": false
+    },
+    {
+      "currency": "FOREIGN",
+      "category": "Corporativos",
+      "credit_type": null,
+      "row_label": "Corporativos",
+      "entity": "GNB",
       "annual_rate_percent": 5.1,
       "is_average": false
     },
@@ -8710,87 +8791,6 @@
       "category": "Corporativos",
       "credit_type": null,
       "row_label": "Corporativos",
-      "entity": "Bancom",
-      "annual_rate_percent": null,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "Crédito",
-      "annual_rate_percent": 4.7,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "Pichincha",
-      "annual_rate_percent": 7.03,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "BIF",
-      "annual_rate_percent": 6.46,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "Scotiabank",
-      "annual_rate_percent": 4.92,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "Citibank",
-      "annual_rate_percent": null,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "Interbank",
-      "annual_rate_percent": 5.93,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "Mibanco",
-      "annual_rate_percent": null,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
-      "entity": "GNB",
-      "annual_rate_percent": 5.14,
-      "is_average": false
-    },
-    {
-      "currency": "FOREIGN",
-      "category": "Corporativos",
-      "credit_type": null,
-      "row_label": "Corporativos",
       "entity": "Falabella",
       "annual_rate_percent": null,
       "is_average": false
@@ -8801,7 +8801,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Santander",
-      "annual_rate_percent": 7.23,
+      "annual_rate_percent": 7.22,
       "is_average": false
     },
     {
@@ -8882,7 +8882,7 @@
       "credit_type": null,
       "row_label": "Corporativos",
       "entity": "Promedio",
-      "annual_rate_percent": 5.24,
+      "annual_rate_percent": 5.29,
       "is_average": true
     },
     {
@@ -8909,7 +8909,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 4.87,
+      "annual_rate_percent": 4.88,
       "is_average": false
     },
     {
@@ -8927,7 +8927,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 6.21,
+      "annual_rate_percent": 5.72,
       "is_average": false
     },
     {
@@ -8936,7 +8936,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 4.67,
+      "annual_rate_percent": 4.69,
       "is_average": false
     },
     {
@@ -8990,7 +8990,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Santander",
-      "annual_rate_percent": 8.45,
+      "annual_rate_percent": 8.63,
       "is_average": false
     },
     {
@@ -9071,7 +9071,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 5.49,
+      "annual_rate_percent": 5.48,
       "is_average": true
     },
     {
@@ -9179,7 +9179,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Santander",
-      "annual_rate_percent": 6.94,
+      "annual_rate_percent": 6.55,
       "is_average": false
     },
     {
@@ -9260,7 +9260,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.07,
+      "annual_rate_percent": 5.0,
       "is_average": true
     },
     {
@@ -9287,7 +9287,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 4.51,
+      "annual_rate_percent": 4.57,
       "is_average": false
     },
     {
@@ -9296,7 +9296,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.17,
+      "annual_rate_percent": 6.3,
       "is_average": false
     },
     {
@@ -9305,7 +9305,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BIF",
-      "annual_rate_percent": 4.2,
+      "annual_rate_percent": 4.21,
       "is_average": false
     },
     {
@@ -9368,7 +9368,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Santander",
-      "annual_rate_percent": 6.28,
+      "annual_rate_percent": 6.31,
       "is_average": false
     },
     {
@@ -9413,7 +9413,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BCI",
-      "annual_rate_percent": 5.28,
+      "annual_rate_percent": 5.27,
       "is_average": false
     },
     {
@@ -9449,7 +9449,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 4.94,
+      "annual_rate_percent": 4.95,
       "is_average": true
     },
     {
@@ -9458,7 +9458,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 5.94,
+      "annual_rate_percent": 5.9,
       "is_average": false
     },
     {
@@ -9476,7 +9476,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 4.9,
+      "annual_rate_percent": 4.93,
       "is_average": false
     },
     {
@@ -9494,7 +9494,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BIF",
-      "annual_rate_percent": 5.31,
+      "annual_rate_percent": 5.22,
       "is_average": false
     },
     {
@@ -9503,7 +9503,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 4.24,
+      "annual_rate_percent": 5.35,
       "is_average": false
     },
     {
@@ -9539,7 +9539,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "GNB",
-      "annual_rate_percent": 5.01,
+      "annual_rate_percent": 4.86,
       "is_average": false
     },
     {
@@ -9557,7 +9557,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Santander",
-      "annual_rate_percent": 7.36,
+      "annual_rate_percent": 7.48,
       "is_average": false
     },
     {
@@ -9602,7 +9602,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BCI",
-      "annual_rate_percent": 5.79,
+      "annual_rate_percent": 5.81,
       "is_average": false
     },
     {
@@ -9638,7 +9638,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.01,
+      "annual_rate_percent": 5.27,
       "is_average": true
     },
     {
@@ -9665,7 +9665,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 3.94,
+      "annual_rate_percent": 3.93,
       "is_average": false
     },
     {
@@ -9692,7 +9692,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 4.48,
+      "annual_rate_percent": 4.34,
       "is_average": false
     },
     {
@@ -9827,7 +9827,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 4.27,
+      "annual_rate_percent": 4.25,
       "is_average": true
     },
     {
@@ -9836,7 +9836,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 5.72,
+      "annual_rate_percent": 5.73,
       "is_average": false
     },
     {
@@ -9881,7 +9881,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.11,
+      "annual_rate_percent": 6.12,
       "is_average": false
     },
     {
@@ -9899,7 +9899,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 8.24,
+      "annual_rate_percent": 7.55,
       "is_average": false
     },
     {
@@ -10016,7 +10016,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 6.54,
+      "annual_rate_percent": 6.6,
       "is_average": true
     },
     {
@@ -10025,7 +10025,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "BBVA",
-      "annual_rate_percent": 7.06,
+      "annual_rate_percent": 7.1,
       "is_average": false
     },
     {
@@ -10034,7 +10034,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Bancom",
-      "annual_rate_percent": 7.1,
+      "annual_rate_percent": 7.22,
       "is_average": false
     },
     {
@@ -10052,7 +10052,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.7,
+      "annual_rate_percent": 6.72,
       "is_average": false
     },
     {
@@ -10061,7 +10061,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "BIF",
-      "annual_rate_percent": 7.0,
+      "annual_rate_percent": 7.06,
       "is_average": false
     },
     {
@@ -10070,7 +10070,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Scotiabank",
-      "annual_rate_percent": 5.71,
+      "annual_rate_percent": 5.81,
       "is_average": false
     },
     {
@@ -10088,7 +10088,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Interbank",
-      "annual_rate_percent": 6.97,
+      "annual_rate_percent": 7.03,
       "is_average": false
     },
     {
@@ -10106,7 +10106,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "GNB",
-      "annual_rate_percent": 6.49,
+      "annual_rate_percent": 6.55,
       "is_average": false
     },
     {
@@ -10124,7 +10124,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Santander",
-      "annual_rate_percent": 7.63,
+      "annual_rate_percent": 7.66,
       "is_average": false
     },
     {
@@ -10169,7 +10169,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "BCI",
-      "annual_rate_percent": 6.94,
+      "annual_rate_percent": 6.64,
       "is_average": false
     },
     {
@@ -10205,7 +10205,7 @@
       "credit_type": null,
       "row_label": "Grandes Empresas",
       "entity": "Promedio",
-      "annual_rate_percent": 6.54,
+      "annual_rate_percent": 6.56,
       "is_average": true
     },
     {
@@ -10214,7 +10214,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BBVA",
-      "annual_rate_percent": 7.13,
+      "annual_rate_percent": 7.23,
       "is_average": false
     },
     {
@@ -10232,7 +10232,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 6.72,
+      "annual_rate_percent": 6.7,
       "is_average": false
     },
     {
@@ -10241,7 +10241,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Pichincha",
-      "annual_rate_percent": 7.56,
+      "annual_rate_percent": 7.59,
       "is_average": false
     },
     {
@@ -10250,7 +10250,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 6.54,
+      "annual_rate_percent": 6.45,
       "is_average": false
     },
     {
@@ -10259,7 +10259,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 5.7,
+      "annual_rate_percent": 5.69,
       "is_average": false
     },
     {
@@ -10277,7 +10277,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 6.53,
+      "annual_rate_percent": 6.64,
       "is_average": false
     },
     {
@@ -10295,7 +10295,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "GNB",
-      "annual_rate_percent": 7.85,
+      "annual_rate_percent": 8.0,
       "is_average": false
     },
     {
@@ -10313,7 +10313,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Santander",
-      "annual_rate_percent": 8.53,
+      "annual_rate_percent": 7.57,
       "is_average": false
     },
     {
@@ -10394,7 +10394,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 6.69,
+      "annual_rate_percent": 6.72,
       "is_average": true
     },
     {
@@ -10403,7 +10403,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "BBVA",
-      "annual_rate_percent": 7.99,
+      "annual_rate_percent": 7.81,
       "is_average": false
     },
     {
@@ -10421,7 +10421,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.44,
+      "annual_rate_percent": 5.45,
       "is_average": false
     },
     {
@@ -10430,7 +10430,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 5.44,
+      "annual_rate_percent": 5.31,
       "is_average": false
     },
     {
@@ -10439,7 +10439,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "BIF",
-      "annual_rate_percent": 6.89,
+      "annual_rate_percent": 6.85,
       "is_average": false
     },
     {
@@ -10448,7 +10448,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 5.64,
+      "annual_rate_percent": 5.61,
       "is_average": false
     },
     {
@@ -10466,7 +10466,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.09,
+      "annual_rate_percent": 7.1,
       "is_average": false
     },
     {
@@ -10502,7 +10502,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Santander",
-      "annual_rate_percent": 6.47,
+      "annual_rate_percent": 6.5,
       "is_average": false
     },
     {
@@ -10592,7 +10592,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BBVA",
-      "annual_rate_percent": 6.55,
+      "annual_rate_percent": 6.62,
       "is_average": false
     },
     {
@@ -10601,7 +10601,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Bancom",
-      "annual_rate_percent": 7.1,
+      "annual_rate_percent": 7.25,
       "is_average": false
     },
     {
@@ -10619,7 +10619,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.04,
+      "annual_rate_percent": 6.08,
       "is_average": false
     },
     {
@@ -10628,7 +10628,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BIF",
-      "annual_rate_percent": 8.43,
+      "annual_rate_percent": 8.48,
       "is_average": false
     },
     {
@@ -10637,7 +10637,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.11,
+      "annual_rate_percent": 6.16,
       "is_average": false
     },
     {
@@ -10655,7 +10655,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.38,
+      "annual_rate_percent": 7.33,
       "is_average": false
     },
     {
@@ -10673,7 +10673,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "GNB",
-      "annual_rate_percent": 6.3,
+      "annual_rate_percent": 6.32,
       "is_average": false
     },
     {
@@ -10691,7 +10691,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Santander",
-      "annual_rate_percent": 6.68,
+      "annual_rate_percent": 6.73,
       "is_average": false
     },
     {
@@ -10736,7 +10736,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BCI",
-      "annual_rate_percent": 6.25,
+      "annual_rate_percent": 6.09,
       "is_average": false
     },
     {
@@ -10772,7 +10772,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 6.71,
+      "annual_rate_percent": 6.72,
       "is_average": true
     },
     {
@@ -10781,7 +10781,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 7.38,
+      "annual_rate_percent": 7.4,
       "is_average": false
     },
     {
@@ -10799,7 +10799,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 6.02,
+      "annual_rate_percent": 6.05,
       "is_average": false
     },
     {
@@ -10808,7 +10808,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.38,
+      "annual_rate_percent": 6.69,
       "is_average": false
     },
     {
@@ -10817,7 +10817,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BIF",
-      "annual_rate_percent": 7.44,
+      "annual_rate_percent": 7.46,
       "is_average": false
     },
     {
@@ -10826,7 +10826,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 5.74,
+      "annual_rate_percent": 6.13,
       "is_average": false
     },
     {
@@ -10844,7 +10844,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.84,
+      "annual_rate_percent": 7.75,
       "is_average": false
     },
     {
@@ -10862,7 +10862,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "GNB",
-      "annual_rate_percent": 6.05,
+      "annual_rate_percent": 6.06,
       "is_average": false
     },
     {
@@ -10880,7 +10880,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Santander",
-      "annual_rate_percent": 7.72,
+      "annual_rate_percent": 7.74,
       "is_average": false
     },
     {
@@ -10961,7 +10961,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 6.48,
+      "annual_rate_percent": 6.55,
       "is_average": true
     },
     {
@@ -10970,7 +10970,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 6.1,
+      "annual_rate_percent": 6.02,
       "is_average": false
     },
     {
@@ -10988,7 +10988,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 6.23,
+      "annual_rate_percent": 6.31,
       "is_average": false
     },
     {
@@ -11006,7 +11006,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 5.64,
+      "annual_rate_percent": 6.96,
       "is_average": false
     },
     {
@@ -11033,7 +11033,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.53,
+      "annual_rate_percent": 7.47,
       "is_average": false
     },
     {
@@ -11150,7 +11150,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 7.72,
+      "annual_rate_percent": 7.79,
       "is_average": true
     },
     {
@@ -11159,7 +11159,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 6.93,
+      "annual_rate_percent": 6.97,
       "is_average": false
     },
     {
@@ -11177,7 +11177,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.26,
+      "annual_rate_percent": 7.51,
       "is_average": false
     },
     {
@@ -11186,7 +11186,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Pichincha",
-      "annual_rate_percent": 6.75,
+      "annual_rate_percent": 6.76,
       "is_average": false
     },
     {
@@ -11195,7 +11195,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 6.53,
+      "annual_rate_percent": 6.58,
       "is_average": false
     },
     {
@@ -11339,7 +11339,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 7.06,
+      "annual_rate_percent": 7.1,
       "is_average": true
     },
     {
@@ -11348,7 +11348,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "BBVA",
-      "annual_rate_percent": 9.37,
+      "annual_rate_percent": 9.29,
       "is_average": false
     },
     {
@@ -11366,7 +11366,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Crédito",
-      "annual_rate_percent": 6.76,
+      "annual_rate_percent": 6.77,
       "is_average": false
     },
     {
@@ -11384,7 +11384,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "BIF",
-      "annual_rate_percent": 7.99,
+      "annual_rate_percent": 8.0,
       "is_average": false
     },
     {
@@ -11393,7 +11393,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.95,
+      "annual_rate_percent": 6.96,
       "is_average": false
     },
     {
@@ -11411,7 +11411,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Interbank",
-      "annual_rate_percent": 8.99,
+      "annual_rate_percent": 9.05,
       "is_average": false
     },
     {
@@ -11429,7 +11429,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "GNB",
-      "annual_rate_percent": 5.76,
+      "annual_rate_percent": 7.65,
       "is_average": false
     },
     {
@@ -11447,7 +11447,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Santander",
-      "annual_rate_percent": 9.4,
+      "annual_rate_percent": 9.44,
       "is_average": false
     },
     {
@@ -11528,7 +11528,7 @@
       "credit_type": null,
       "row_label": "Medianas Empresas",
       "entity": "Promedio",
-      "annual_rate_percent": 7.35,
+      "annual_rate_percent": 7.38,
       "is_average": true
     },
     {
@@ -11537,7 +11537,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BBVA",
-      "annual_rate_percent": 9.21,
+      "annual_rate_percent": 9.22,
       "is_average": false
     },
     {
@@ -11555,7 +11555,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 8.61,
+      "annual_rate_percent": 8.59,
       "is_average": false
     },
     {
@@ -11573,7 +11573,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 11.99,
+      "annual_rate_percent": 12.08,
       "is_average": false
     },
     {
@@ -11582,7 +11582,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.06,
+      "annual_rate_percent": 8.07,
       "is_average": false
     },
     {
@@ -11636,7 +11636,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Santander",
-      "annual_rate_percent": 10.25,
+      "annual_rate_percent": 10.29,
       "is_average": false
     },
     {
@@ -11789,7 +11789,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.04,
+      "annual_rate_percent": 7.36,
       "is_average": false
     },
     {
@@ -11807,7 +11807,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "GNB",
-      "annual_rate_percent": 5.1,
+      "annual_rate_percent": null,
       "is_average": false
     },
     {
@@ -11825,7 +11825,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Santander",
-      "annual_rate_percent": 6.37,
+      "annual_rate_percent": 6.36,
       "is_average": false
     },
     {
@@ -11906,7 +11906,7 @@
       "credit_type": "Préstamos hasta 30 días",
       "row_label": "Préstamos hasta 30 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.61,
+      "annual_rate_percent": 5.65,
       "is_average": true
     },
     {
@@ -11915,7 +11915,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BBVA",
-      "annual_rate_percent": 8.74,
+      "annual_rate_percent": 8.19,
       "is_average": false
     },
     {
@@ -11933,7 +11933,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.19,
+      "annual_rate_percent": 5.2,
       "is_average": false
     },
     {
@@ -11951,7 +11951,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BIF",
-      "annual_rate_percent": 9.71,
+      "annual_rate_percent": 9.7,
       "is_average": false
     },
     {
@@ -11960,7 +11960,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 7.81,
+      "annual_rate_percent": 7.92,
       "is_average": false
     },
     {
@@ -11978,7 +11978,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Interbank",
-      "annual_rate_percent": 9.78,
+      "annual_rate_percent": 9.98,
       "is_average": false
     },
     {
@@ -12014,7 +12014,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Santander",
-      "annual_rate_percent": 10.31,
+      "annual_rate_percent": 10.37,
       "is_average": false
     },
     {
@@ -12122,7 +12122,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.99,
+      "annual_rate_percent": 7.97,
       "is_average": false
     },
     {
@@ -12140,7 +12140,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BIF",
-      "annual_rate_percent": 7.27,
+      "annual_rate_percent": 7.25,
       "is_average": false
     },
     {
@@ -12167,7 +12167,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Interbank",
-      "annual_rate_percent": 8.84,
+      "annual_rate_percent": 8.85,
       "is_average": false
     },
     {
@@ -12203,7 +12203,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Santander",
-      "annual_rate_percent": 8.23,
+      "annual_rate_percent": 8.21,
       "is_average": false
     },
     {
@@ -12284,7 +12284,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 7.75,
+      "annual_rate_percent": 7.76,
       "is_average": true
     },
     {
@@ -12293,7 +12293,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 10.77,
+      "annual_rate_percent": 10.99,
       "is_average": false
     },
     {
@@ -12311,7 +12311,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.89,
+      "annual_rate_percent": 7.83,
       "is_average": false
     },
     {
@@ -12329,7 +12329,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 9.15,
+      "annual_rate_percent": null,
       "is_average": false
     },
     {
@@ -12338,7 +12338,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 9.39,
+      "annual_rate_percent": 9.53,
       "is_average": false
     },
     {
@@ -12356,7 +12356,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 11.56,
+      "annual_rate_percent": 11.8,
       "is_average": false
     },
     {
@@ -12473,7 +12473,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 8.33,
+      "annual_rate_percent": 8.32,
       "is_average": true
     },
     {
@@ -12482,7 +12482,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 9.69,
+      "annual_rate_percent": 9.75,
       "is_average": false
     },
     {
@@ -12500,7 +12500,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 6.92,
+      "annual_rate_percent": 6.97,
       "is_average": false
     },
     {
@@ -12527,7 +12527,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.74,
+      "annual_rate_percent": 6.7,
       "is_average": false
     },
     {
@@ -12545,7 +12545,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 9.54,
+      "annual_rate_percent": 9.06,
       "is_average": false
     },
     {
@@ -12563,7 +12563,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "GNB",
-      "annual_rate_percent": null,
+      "annual_rate_percent": 7.95,
       "is_average": false
     },
     {
@@ -12662,7 +12662,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 7.53,
+      "annual_rate_percent": 7.56,
       "is_average": true
     },
     {
@@ -12671,7 +12671,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "BBVA",
-      "annual_rate_percent": 10.9,
+      "annual_rate_percent": 10.94,
       "is_average": false
     },
     {
@@ -12689,7 +12689,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Crédito",
-      "annual_rate_percent": 7.98,
+      "annual_rate_percent": 8.07,
       "is_average": false
     },
     {
@@ -12707,7 +12707,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "BIF",
-      "annual_rate_percent": 10.47,
+      "annual_rate_percent": 10.51,
       "is_average": false
     },
     {
@@ -12716,7 +12716,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Scotiabank",
-      "annual_rate_percent": 6.78,
+      "annual_rate_percent": 6.72,
       "is_average": false
     },
     {
@@ -12734,7 +12734,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Interbank",
-      "annual_rate_percent": 11.0,
+      "annual_rate_percent": 11.09,
       "is_average": false
     },
     {
@@ -12851,7 +12851,7 @@
       "credit_type": null,
       "row_label": "Pequeñas Empresas",
       "entity": "Promedio",
-      "annual_rate_percent": 8.13,
+      "annual_rate_percent": 8.17,
       "is_average": true
     },
     {
@@ -12860,7 +12860,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BBVA",
-      "annual_rate_percent": 9.62,
+      "annual_rate_percent": 9.7,
       "is_average": false
     },
     {
@@ -12878,7 +12878,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 10.72,
+      "annual_rate_percent": 10.81,
       "is_average": false
     },
     {
@@ -12896,7 +12896,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "BIF",
-      "annual_rate_percent": 12.97,
+      "annual_rate_percent": 13.22,
       "is_average": false
     },
     {
@@ -12905,7 +12905,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Scotiabank",
-      "annual_rate_percent": 9.74,
+      "annual_rate_percent": 9.8,
       "is_average": false
     },
     {
@@ -12923,7 +12923,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 12.07,
+      "annual_rate_percent": 12.27,
       "is_average": false
     },
     {
@@ -13040,7 +13040,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 10.93,
+      "annual_rate_percent": 11.02,
       "is_average": true
     },
     {
@@ -13238,7 +13238,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BBVA",
-      "annual_rate_percent": 12.33,
+      "annual_rate_percent": 12.39,
       "is_average": false
     },
     {
@@ -13256,7 +13256,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.57,
+      "annual_rate_percent": 5.63,
       "is_average": false
     },
     {
@@ -13274,7 +13274,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "BIF",
-      "annual_rate_percent": 9.98,
+      "annual_rate_percent": 13.13,
       "is_average": false
     },
     {
@@ -13283,7 +13283,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.34,
+      "annual_rate_percent": 8.03,
       "is_average": false
     },
     {
@@ -13418,7 +13418,7 @@
       "credit_type": "Préstamos de 31 a 90 días",
       "row_label": "Préstamos de 31 a 90 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.98,
+      "annual_rate_percent": 6.08,
       "is_average": true
     },
     {
@@ -13427,7 +13427,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "BBVA",
-      "annual_rate_percent": 13.04,
+      "annual_rate_percent": 12.98,
       "is_average": false
     },
     {
@@ -13445,7 +13445,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Crédito",
-      "annual_rate_percent": 7.46,
+      "annual_rate_percent": 7.41,
       "is_average": false
     },
     {
@@ -13472,7 +13472,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 8.46,
+      "annual_rate_percent": 8.33,
       "is_average": false
     },
     {
@@ -13607,7 +13607,7 @@
       "credit_type": "Préstamos de 91 a 180 días",
       "row_label": "Préstamos de 91 a 180 días",
       "entity": "Promedio",
-      "annual_rate_percent": 8.21,
+      "annual_rate_percent": 8.19,
       "is_average": true
     },
     {
@@ -13634,7 +13634,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 6.8,
+      "annual_rate_percent": 6.75,
       "is_average": false
     },
     {
@@ -13661,7 +13661,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Scotiabank",
-      "annual_rate_percent": 5.93,
+      "annual_rate_percent": 5.87,
       "is_average": false
     },
     {
@@ -13679,7 +13679,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 11.46,
+      "annual_rate_percent": 12.26,
       "is_average": false
     },
     {
@@ -13796,7 +13796,7 @@
       "credit_type": "Préstamos de 181 a 360 días",
       "row_label": "Préstamos de 181 a 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 6.54,
+      "annual_rate_percent": 6.41,
       "is_average": true
     },
     {
@@ -13805,7 +13805,7 @@
       "credit_type": "Préstamos a más de 360 días",
       "row_label": "Préstamos a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 10.61,
+      "annual_rate_percent": 10.69,
       "is_average": false
     },
     {
@@ -13994,7 +13994,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "BBVA",
-      "annual_rate_percent": 33.25,
+      "annual_rate_percent": 33.2,
       "is_average": false
     },
     {
@@ -14012,7 +14012,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Crédito",
-      "annual_rate_percent": 23.5,
+      "annual_rate_percent": 23.47,
       "is_average": false
     },
     {
@@ -14057,7 +14057,7 @@
       "credit_type": null,
       "row_label": "Microempresas",
       "entity": "Interbank",
-      "annual_rate_percent": 16.82,
+      "annual_rate_percent": 17.67,
       "is_average": false
     },
     {
@@ -14183,7 +14183,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "BBVA",
-      "annual_rate_percent": 33.25,
+      "annual_rate_percent": 33.2,
       "is_average": false
     },
     {
@@ -14201,7 +14201,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Crédito",
-      "annual_rate_percent": 22.8,
+      "annual_rate_percent": 22.79,
       "is_average": false
     },
     {
@@ -14363,7 +14363,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Promedio",
-      "annual_rate_percent": 24.34,
+      "annual_rate_percent": 24.35,
       "is_average": true
     },
     {
@@ -14390,7 +14390,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Crédito",
-      "annual_rate_percent": 26.36,
+      "annual_rate_percent": 26.35,
       "is_average": false
     },
     {
@@ -14435,7 +14435,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Interbank",
-      "annual_rate_percent": 16.82,
+      "annual_rate_percent": 17.67,
       "is_average": false
     },
     {
@@ -14552,7 +14552,7 @@
       "credit_type": "Descuentos",
       "row_label": "Descuentos",
       "entity": "Promedio",
-      "annual_rate_percent": 25.6,
+      "annual_rate_percent": 25.55,
       "is_average": true
     },
     {
@@ -15695,7 +15695,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "BBVA",
-      "annual_rate_percent": 53.63,
+      "annual_rate_percent": 53.99,
       "is_average": false
     },
     {
@@ -15704,7 +15704,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Bancom",
-      "annual_rate_percent": 36.49,
+      "annual_rate_percent": 37.02,
       "is_average": false
     },
     {
@@ -15713,7 +15713,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Crédito",
-      "annual_rate_percent": 46.33,
+      "annual_rate_percent": 47.68,
       "is_average": false
     },
     {
@@ -15722,7 +15722,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Pichincha",
-      "annual_rate_percent": 47.04,
+      "annual_rate_percent": 46.98,
       "is_average": false
     },
     {
@@ -15731,7 +15731,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "BIF",
-      "annual_rate_percent": 46.84,
+      "annual_rate_percent": 47.35,
       "is_average": false
     },
     {
@@ -15740,7 +15740,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Scotiabank",
-      "annual_rate_percent": 62.35,
+      "annual_rate_percent": 62.44,
       "is_average": false
     },
     {
@@ -15758,7 +15758,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Interbank",
-      "annual_rate_percent": 60.01,
+      "annual_rate_percent": 60.0,
       "is_average": false
     },
     {
@@ -15776,7 +15776,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "GNB",
-      "annual_rate_percent": 15.59,
+      "annual_rate_percent": 14.95,
       "is_average": false
     },
     {
@@ -15875,7 +15875,7 @@
       "credit_type": null,
       "row_label": "Consumo",
       "entity": "Promedio",
-      "annual_rate_percent": 50.72,
+      "annual_rate_percent": 51.7,
       "is_average": true
     },
     {
@@ -15884,7 +15884,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "BBVA",
-      "annual_rate_percent": 65.91,
+      "annual_rate_percent": 65.9,
       "is_average": false
     },
     {
@@ -15893,7 +15893,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Bancom",
-      "annual_rate_percent": 36.49,
+      "annual_rate_percent": 37.02,
       "is_average": false
     },
     {
@@ -15911,7 +15911,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Pichincha",
-      "annual_rate_percent": 47.04,
+      "annual_rate_percent": 46.98,
       "is_average": false
     },
     {
@@ -15920,7 +15920,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "BIF",
-      "annual_rate_percent": 52.55,
+      "annual_rate_percent": 52.45,
       "is_average": false
     },
     {
@@ -15929,7 +15929,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Scotiabank",
-      "annual_rate_percent": 63.19,
+      "annual_rate_percent": 63.25,
       "is_average": false
     },
     {
@@ -15965,7 +15965,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "GNB",
-      "annual_rate_percent": 47.69,
+      "annual_rate_percent": 47.95,
       "is_average": false
     },
     {
@@ -16064,7 +16064,7 @@
       "credit_type": "Tarjetas de Crédito",
       "row_label": "Tarjetas de Crédito",
       "entity": "Promedio",
-      "annual_rate_percent": 60.26,
+      "annual_rate_percent": 60.27,
       "is_average": true
     },
     {
@@ -16280,7 +16280,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "Crédito",
-      "annual_rate_percent": 9.23,
+      "annual_rate_percent": 9.22,
       "is_average": false
     },
     {
@@ -16442,7 +16442,7 @@
       "credit_type": "Préstamos no Revolventes para automóviles",
       "row_label": "Préstamos no Revolventes para automóviles",
       "entity": "Promedio",
-      "annual_rate_percent": 8.81,
+      "annual_rate_percent": 8.8,
       "is_average": true
     },
     {
@@ -16451,7 +16451,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 5.56,
+      "annual_rate_percent": 5.5,
       "is_average": false
     },
     {
@@ -16469,7 +16469,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.2,
+      "annual_rate_percent": 5.38,
       "is_average": false
     },
     {
@@ -16631,7 +16631,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.37,
+      "annual_rate_percent": 5.45,
       "is_average": true
     },
     {
@@ -16640,7 +16640,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "BBVA",
-      "annual_rate_percent": 7.32,
+      "annual_rate_percent": 7.2,
       "is_average": false
     },
     {
@@ -16658,7 +16658,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Crédito",
-      "annual_rate_percent": 5.35,
+      "annual_rate_percent": 5.57,
       "is_average": false
     },
     {
@@ -16676,7 +16676,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "BIF",
-      "annual_rate_percent": 8.9,
+      "annual_rate_percent": 8.88,
       "is_average": false
     },
     {
@@ -16703,7 +16703,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Interbank",
-      "annual_rate_percent": 7.11,
+      "annual_rate_percent": 7.42,
       "is_average": false
     },
     {
@@ -16721,7 +16721,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "GNB",
-      "annual_rate_percent": 7.77,
+      "annual_rate_percent": 7.76,
       "is_average": false
     },
     {
@@ -16820,7 +16820,7 @@
       "credit_type": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "row_label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
       "entity": "Promedio",
-      "annual_rate_percent": 5.7,
+      "annual_rate_percent": 5.89,
       "is_average": true
     },
     {
@@ -17018,7 +17018,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "BBVA",
-      "annual_rate_percent": 7.66,
+      "annual_rate_percent": 7.65,
       "is_average": false
     },
     {
@@ -17036,7 +17036,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "Crédito",
-      "annual_rate_percent": 7.36,
+      "annual_rate_percent": 7.39,
       "is_average": false
     },
     {
@@ -17198,7 +17198,7 @@
       "credit_type": null,
       "row_label": "Hipotecarios",
       "entity": "Promedio",
-      "annual_rate_percent": 7.41,
+      "annual_rate_percent": 7.43,
       "is_average": true
     },
     {
@@ -17207,7 +17207,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "BBVA",
-      "annual_rate_percent": 7.66,
+      "annual_rate_percent": 7.65,
       "is_average": false
     },
     {
@@ -17225,7 +17225,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "Crédito",
-      "annual_rate_percent": 7.36,
+      "annual_rate_percent": 7.39,
       "is_average": false
     },
     {
@@ -17387,7 +17387,7 @@
       "credit_type": "Préstamos hipotecarios para vivienda",
       "row_label": "Préstamos hipotecarios para vivienda",
       "entity": "Promedio",
-      "annual_rate_percent": 7.41,
+      "annual_rate_percent": 7.43,
       "is_average": true
     }
   ]
